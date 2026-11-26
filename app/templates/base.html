@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}邻里便民 · 社区服务{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='vendor/bootstrap.min.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/site.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container d-flex justify-content-between align-items-center" aria-label="主导航">
+      <a class="brand" href="{{ url_for('main.index') }}"><span class="brand-mark" aria-hidden="true">邻</span> 邻里便民</a>
+      <span class="stage-label">社区服务平台</span>
+    </nav>
+  </header>
+  <main class="container py-5">{% block content %}{% endblock %}</main>
+  <footer class="container py-4 text-secondary">让社区服务更近一步</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+{
+  "started_at": "2026-11-26T23:07:25.362740+08:00",
+  "stage": "construction-lab01",
+  "business_implemented": false,
+  "version_context": "pre-commit working tree; see docs/git-history.txt for committed mapping",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "os": "Windows-10-10.0.26200-SP0",
+  "browsers": [
+    {
+      "name": "chrome",
+      "status": "passed",
+      "version": "157.0.8103.79",
+      "title": "邻里便民 · 社区服务",
+      "screenshot": "chrome-1366x768.png",
+      "viewport": {
+        "height": 612,
+        "width": 1340
+      },
+      "mobile_foundation_layout": "passed"
+    },
+    {
+      "name": "edge",
+      "status": "passed",
+      "version": "158.0.4370.33",
+      "title": "邻里便民 · 社区服务",
+      "screenshot": "edge-1366x768.png",
+      "viewport": {
+        "height": 624,
+        "width": 1332
+      }
+    },
+    {
+      "name": "firefox",
+      "status": "passed",
+      "version": "161.0",
+      "title": "邻里便民 · 社区服务",
+      "screenshot": "firefox-1366x768.png",
+      "viewport": {
+        "height": 683,
+        "width": 1366
+      }
+    }
+  ],
+  "http": {
+    "health": {
+      "status": 200,
+      "body": {
+        "database": "not_configured",
+        "scope": "application_liveness_only",
+        "stage": "construction-lab-01",
+        "status": "ok"
+      }
+    },
+    "home": {
+      "status": 200,
+      "six_modules": true
+    }
+  },
+  "command": [
+    "D:\\软件构造\\community-service-platform\\.venv\\Scripts\\python.exe",
+    "-m",
+    "flask",
+    "--app",
+    "app:create_app",
+    "run",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "5051",
+    "--no-debugger",
+    "--no-reload"
+  ],
+  "status": "passed",
+  "finished_at": "2026-11-26T23:08:54.229561+08:00"
+}

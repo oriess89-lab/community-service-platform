@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="welcome mb-5" aria-labelledby="welcome-title">
+  <div class="welcome-copy">
+    <p class="eyebrow">社区里的每一件小事，都值得被照顾</p>
+    <h1 id="welcome-title">便民服务，就在身边。</h1>
+    <p class="lead mt-3">查找社区服务，安排合适时间，让日常生活更从容。</p>
+    <p class="stage-note mt-4">平台建设中 · 服务功能将逐步开放</p>
+  </div>
+  <div class="welcome-art" aria-hidden="true"><div class="sun"></div><div class="house"><div class="window"></div><div class="door"></div></div><div class="plant"></div></div>
+</section>
+<section aria-labelledby="modules-title">
+  <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+    <h2 id="modules-title" class="h4 mb-0">社区服务，一处汇集</h2>
+    <span class="text-secondary">六大服务板块</span>
+  </div>
+  <div class="row g-4">
+    {% for name, prefix, label, description in modules %}
+    <div class="col-12 col-md-6 col-lg-4">
+      <article class="module-card h-100" data-module="{{ name }}">
+        <span class="module-symbol" aria-hidden="true">{{ label[0] }}</span>
+        <h3 class="h5 mt-3">{{ label }}</h3>
+        <p class="text-secondary mb-3">{{ description }}</p>
+        <span class="coming-soon">即将开放</span>
+      </article>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

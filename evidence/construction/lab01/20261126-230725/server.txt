@@ -1,0 +1,22 @@
+ * Serving Flask app 'app:create_app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5051
+Press CTRL+C to quit
+127.0.0.1 - - [26/Nov/2026 23:07:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:07:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:07:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:07:45] "GET /static/css/site.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:07:45] "GET /static/vendor/bootstrap.min.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:07:45] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 23:07:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:07:45] "GET /static/vendor/bootstrap.min.css HTTP/1.1" 304 -
+127.0.0.1 - - [26/Nov/2026 23:07:45] "GET /static/css/site.css HTTP/1.1" 304 -
+127.0.0.1 - - [26/Nov/2026 23:08:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:08:01] "GET /static/vendor/bootstrap.min.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:08:01] "GET /static/css/site.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:08:01] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 23:08:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:08:52] "GET /static/vendor/bootstrap.min.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:08:52] "GET /static/css/site.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 23:08:52] "GET /favicon.ico HTTP/1.1" 404 -

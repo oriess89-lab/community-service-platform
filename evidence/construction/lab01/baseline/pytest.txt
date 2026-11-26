@@ -1,0 +1,32 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\��������\community-service-platform\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\��������\community-service-platform
+configfile: pyproject.toml
+testpaths: tests
+plugins: locust-2.47.0, cov-7.1.0
+collecting ... collected 20 items
+
+tests/unit/test_database_guard.py::test_only_exact_isolated_target_is_allowed[testing-community_test-community_test_runner] PASSED [  5%]
+tests/unit/test_database_guard.py::test_only_exact_isolated_target_is_allowed[performance-community_perf-community_perf_runner] PASSED [ 10%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[mysql+pymysql://community_app@127.0.0.1:3306/community_dev-development-community_dev] PASSED [ 15%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[mysql+pymysql://community_app@127.0.0.1:3306/community_dev-testing-community_test] PASSED [ 20%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[mysql+pymysql://root@127.0.0.1:3306/community_test-testing-community_test] PASSED [ 25%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[mysql+pymysql://community_test_runner@remote:3306/community_test-testing-community_test] PASSED [ 30%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[mysql+pymysql://community_test_runner@127.0.0.1:3306/community_test-testing-community_dev] PASSED [ 35%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[mysql+pymysql://community_test_runner@127.0.0.1:3307/community_test-testing-community_test] PASSED [ 40%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[sqlite:///community_test-testing-community_test] PASSED [ 45%]
+tests/unit/test_foundation.py::test_home_contains_six_planned_modules_and_local_assets PASSED [ 50%]
+tests/unit/test_foundation.py::test_health_is_not_a_fake_database_readiness_check PASSED [ 55%]
+tests/unit/test_foundation.py::test_unimplemented_business_routes_remain_unimplemented PASSED [ 60%]
+tests/unit/test_foundation.py::test_csrf_is_enforced_on_a_real_post_endpoint PASSED [ 65%]
+tests/unit/test_foundation.py::test_db_check_does_not_claim_success_without_configuration PASSED [ 70%]
+tests/unit/test_foundation.py::test_independent_app_factories_do_not_share_config PASSED [ 75%]
+tests/unit/test_foundation.py::test_environment_selects_separate_database[development-DATABASE_URL-community_dev] PASSED [ 80%]
+tests/unit/test_foundation.py::test_environment_selects_separate_database[testing-TEST_DATABASE_URL-community_test] PASSED [ 85%]
+tests/unit/test_foundation.py::test_environment_selects_separate_database[performance-PERF_DATABASE_URL-community_perf] PASSED [ 90%]
+tests/unit/test_foundation.py::test_production_rejects_missing_secret PASSED [ 95%]
+tests/unit/test_foundation.py::test_short_idle_timeout_is_testing_only PASSED [100%]
+
+- generated xml file: D:\��������\community-service-platform\evidence\construction\lab01\baseline\junit.xml -
+============================= 20 passed in 0.33s ==============================

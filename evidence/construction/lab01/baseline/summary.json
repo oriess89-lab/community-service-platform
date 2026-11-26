@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-11-26T23:09:56.197522+08:00",
+  "source": "evidence\\construction\\lab01\\baseline\\junit.xml",
+  "source_sha256": "0ea465b6bc23f7db5477ed14262ba2d45c23b3a0d5657731f6cc666031f08509",
+  "tests": 20,
+  "failures_or_errors": 0,
+  "skipped": 0,
+  "passed": 20,
+  "junit_timestamp": "2026-11-26T23:06:55.585129+08:00",
+  "scope": "foundation_only; no business/MySQL/performance/security acceptance yet"
+}

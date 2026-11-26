@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+  "mysql: requires isolated MySQL test database",
+  "browser: requires actual browser and driver",
+  "performance: requires dedicated performance environment",
+]

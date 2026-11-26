@@ -1,0 +1,22 @@
+:root { --ink:#23483b; --muted:#63736b; --green:#356c52; --paper:#fcfbf6; --yellow:#f4ce71; }
+body { background:var(--paper); color:var(--ink); font:1rem/1.7 "Microsoft YaHei","PingFang SC",sans-serif; }
+.site-header { background:#fff; border-bottom:1px solid #e5eae2; padding:1.15rem 0; }
+.brand { color:var(--ink); text-decoration:none; font-weight:700; font-size:1.25rem; display:flex; align-items:center; gap:.5rem; }
+.brand-mark { background:var(--green); color:#fff; border-radius:.8rem; display:inline-grid; place-items:center; width:2.4rem; height:2.4rem; }
+.stage-label,.text-secondary { color:var(--muted)!important; }
+.welcome { background:#e8f0df; border-radius:1.8rem; padding:3.5rem; display:flex; align-items:center; justify-content:space-between; min-height:20rem; overflow:hidden; }
+.welcome h1 { font-weight:700; font-size:clamp(1.8rem,3.2vw,2.8rem); line-height:1.4; }
+.eyebrow { color:#496744; font-size:.95rem; }
+.lead { font-size:1.05rem; color:#496252; max-width:32rem; }
+.stage-note { background:#fff8dc; color:#67501d; padding:.5rem 1rem; border-radius:2rem; display:inline-block; font-size:.9rem; }
+.module-card { padding:1.6rem; background:#fff; border:1px solid #e2e8de; border-radius:1.2rem; }
+.module-symbol { display:inline-grid; place-items:center; background:#edf4e8; color:#356c52; width:2.5rem; height:2.5rem; border-radius:.8rem; font-size:1.1rem; font-weight:700; }
+.coming-soon { color:#63736b; font-size:.9rem; }
+.welcome-art { width:13rem; height:13rem; flex:0 0 13rem; position:relative; margin-left:1rem; }
+.sun { position:absolute; width:5.2rem; height:5.2rem; background:var(--yellow); border-radius:50%; right:0; top:0; }
+.house { width:8rem; height:7.5rem; position:absolute; bottom:0; left:1.5rem; background:#fffdf5; border-radius:.3rem; border-bottom:.5rem solid #bccaa5; }
+.house::before { content:""; position:absolute; width:6rem; height:6rem; background:#719065; top:-3rem; left:1rem; transform:rotate(45deg); border-radius:.7rem; }
+.window { width:2rem; height:2rem; background:#f4d789; position:absolute; top:1.5rem; left:1rem; border:.25rem solid #fdfbf2; }
+.door { position:absolute; width:2rem; height:4rem; bottom:0; right:1rem; background:#356c52; border-radius:.6rem .6rem 0 0; }
+.plant { position:absolute; width:3rem; height:5rem; background:#416e4d; bottom:0; right:.2rem; border-radius:80% 20% 70% 20%; }
+@media(max-width:767px) { .welcome { padding:1.7rem; } .welcome-art { display:none; } .stage-label { font-size:.875rem; } main.container { padding-top:1.75rem!important; } }

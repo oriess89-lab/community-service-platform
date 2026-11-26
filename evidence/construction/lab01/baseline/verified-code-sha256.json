@@ -1,0 +1,20 @@
+{
+  "app/__init__.py": "6d36188451cc18ee10029576d803e1e56d0d20524ad2eb84c613368f4ca4e7a0",
+  "app/blueprints/__init__.py": "2392fa04b2d5068cf0dd0e0aaad4cbacd4963954fbecdf658ef39c9e7a1ec9b3",
+  "app/blueprints/main.py": "fe9a0b2201ec3daa295a02653d51d2f2e6a042ece136abbd627a657b3daface9",
+  "app/cli/__init__.py": "89f02e51d171ccfbe41543107045a5463547c3a5f4d8d2ca910b3ce24384ed4c",
+  "app/config.py": "2ebe8267866b6a3828037d1733f993dd380b22ea34e60bb8aa7c9e88aa75f373",
+  "app/domain/__init__.py": "1b152190b7127a77b02c6b213c4f9fe265018782e25d2ab3038a5928296443a3",
+  "app/extensions.py": "2952f7745a643df1cfa28d7658650ac0795265b76051404f203f32518f77568e",
+  "app/models/__init__.py": "5b104bf80f77a752c3b39a4d61ca8c9cc5495618a2aee90ae5d53de64549d890",
+  "app/repositories/__init__.py": "ba515c47c0fdcdb7a970adb27f085db0bf235e81d7aa078b4608e0bd1c8addac",
+  "app/services/__init__.py": "bbd3f223673f978eb886d58e0a36bad9d803dced57e5fe30f4d4aa01041ed1fd",
+  "app/static/css/site.css": "ea820ba755dd37ecab70f7559c8469d61fc9400df639275670bb5694bc90b97c",
+  "app/static/vendor/BOOTSTRAP-LICENSE.txt": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+  "app/static/vendor/bootstrap.min.css": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede",
+  "app/templates/base.html": "4a16c2d1ef1cc78189e86f93dba07af543af8e2cf7c83db077fd86c2005e4e98",
+  "app/templates/index.html": "5f8fb533f9a0d3db1c890ca68064cbcd6df034bdb2b40e5949b5d6ac3309793b",
+  "tests/conftest.py": "99b5fa5559a2f773a92965b01ec7028da2607aad62adeaf13550494088f6eb0a",
+  "tests/unit/test_database_guard.py": "eb2aa805961258a1f19a21b0c435a82f4fbfb86cfab08459f4c9ecb422e78228",
+  "tests/unit/test_foundation.py": "eda40352855ad49244f372edb7b8fc6cbbd0f0b96e6dd1f61a7c7798ec1b20a5"
+}
