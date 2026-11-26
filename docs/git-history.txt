@@ -1,0 +1,9 @@
+真实提交历史快照，截至首次代码提交。之后的证据整理提交请用 git log --oneline 查看。
+
+commit 146fefadb190b549824340cdf1578a00408d1305
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-26T23:12:05+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-26T23:12:05+08:00
+
+    chore: 初始化社区便民服务平台与联合实验基线

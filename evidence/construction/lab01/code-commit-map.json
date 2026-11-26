@@ -1,0 +1,9 @@
+{
+  "verified_code_commit": "146fefadb190b549824340cdf1578a00408d1305",
+  "verification_run": "evidence/construction/lab01/20261126-230725/run.json",
+  "unit_test_result": "evidence/construction/lab01/baseline/junit.xml",
+  "code_sha256_manifest": "evidence/construction/lab01/baseline/verified-code-sha256.json",
+  "verified_files": 18,
+  "mismatched": [],
+  "explanation": "Verification happened in the pre-commit working tree. This later mapping verifies identical committed code bytes."
+}
