@@ -121,6 +121,10 @@ def main():
                          "source_text": " | ".join(cells[1:]), "source_paragraph": "", "source": f"docs/{filename}（用户已确认基线）",
                          "artifact": f"docs/{filename}", "planned_verification": "见验收条件及docs/test-plan.md",
                          "status": "基线已确认；业务实现及专项测试待后续阶段", "evidence": "", "report_section": "两课共享需求"})
+    override_path = ROOT / "docs/traceability-status.json"
+    overrides = json.loads(override_path.read_text(encoding="utf-8")) if override_path.exists() else {}
+    for row in rows:
+        row.update(overrides.get(row["requirement_id"], {}))
     with (ROOT / "docs/traceability.csv").open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()

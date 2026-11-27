@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-11-27T14:47:14.356364+08:00",
+  "repository": "oriess89-lab/community-service-platform",
+  "issues_enabled": true,
+  "permissions": {
+    "admin": true,
+    "maintain": true,
+    "push": true,
+    "triage": true,
+    "pull": true
+  },
+  "default_branch": "main",
+  "authenticated_account": "oriess89-lab",
+  "remote_before": "",
+  "local_commit": "2ababdc41da3534378a24b28cf7d33a40abb79fd",
+  "remote_commit": "2ababdc41da3534378a24b28cf7d33a40abb79fd",
+  "identical": true,
+  "issues_count": 0,
+  "status": "passed"
+}

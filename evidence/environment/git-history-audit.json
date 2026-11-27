@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-11-27T14:47:21.962517+08:00",
+  "commits_scanned": 2,
+  "unique_blobs_scanned": 71,
+  "historical_paths_scanned": 71,
+  "ignored_targets": [
+    ".env",
+    ".tools/gh/bin/gh.exe",
+    ".venv/Scripts/python.exe"
+  ],
+  "violations": [],
+  "status": "passed"
+}

@@ -1,0 +1,96 @@
+{
+  "recorded_at": "2026-11-27T14:46:04.559276+08:00",
+  "mode": "read_only",
+  "databases": [
+    {
+      "environment": "development",
+      "expected_database": "community_dev",
+      "expected_account": "community_app",
+      "cross_database": [
+        {
+          "database": "community_test",
+          "denied": true,
+          "mysql_error_code": 1044
+        },
+        {
+          "database": "community_perf",
+          "denied": true,
+          "mysql_error_code": 1044
+        }
+      ],
+      "actual_database": "community_dev",
+      "identity": "community_app@127.0.0.1",
+      "version": "8.0.43",
+      "charset": "utf8mb4",
+      "collation": "utf8mb4_0900_ai_ci",
+      "grants": [
+        "GRANT USAGE ON *.* TO `community_app`@`127.0.0.1`",
+        "GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, REFERENCES, INDEX, ALTER ON `community_dev`.* TO `community_app`@`127.0.0.1`"
+      ],
+      "permission_set_matches": true,
+      "grant_violations": [],
+      "select_1": 1,
+      "status": "passed"
+    },
+    {
+      "environment": "testing",
+      "expected_database": "community_test",
+      "expected_account": "community_test_runner",
+      "cross_database": [
+        {
+          "database": "community_dev",
+          "denied": true,
+          "mysql_error_code": 1044
+        },
+        {
+          "database": "community_perf",
+          "denied": true,
+          "mysql_error_code": 1044
+        }
+      ],
+      "actual_database": "community_test",
+      "identity": "community_test_runner@127.0.0.1",
+      "version": "8.0.43",
+      "charset": "utf8mb4",
+      "collation": "utf8mb4_0900_ai_ci",
+      "grants": [
+        "GRANT USAGE ON *.* TO `community_test_runner`@`127.0.0.1`",
+        "GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, INDEX, ALTER ON `community_test`.* TO `community_test_runner`@`127.0.0.1`"
+      ],
+      "permission_set_matches": true,
+      "grant_violations": [],
+      "select_1": 1,
+      "status": "passed"
+    },
+    {
+      "environment": "performance",
+      "expected_database": "community_perf",
+      "expected_account": "community_perf_runner",
+      "cross_database": [
+        {
+          "database": "community_dev",
+          "denied": true,
+          "mysql_error_code": 1044
+        },
+        {
+          "database": "community_test",
+          "denied": true,
+          "mysql_error_code": 1044
+        }
+      ],
+      "actual_database": "community_perf",
+      "identity": "community_perf_runner@127.0.0.1",
+      "version": "8.0.43",
+      "charset": "utf8mb4",
+      "collation": "utf8mb4_0900_ai_ci",
+      "grants": [
+        "GRANT USAGE ON *.* TO `community_perf_runner`@`127.0.0.1`",
+        "GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, INDEX, ALTER ON `community_perf`.* TO `community_perf_runner`@`127.0.0.1`"
+      ],
+      "permission_set_matches": true,
+      "grant_violations": [],
+      "select_1": 1,
+      "status": "passed"
+    }
+  ]
+}

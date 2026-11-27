@@ -4,7 +4,7 @@ C1-1,C,1,requirement,1. 阅读便民服务软件的需求描述，明确系统�
 C1-2,C,1,requirement,2. 理解增量开发过程与瀑布式开发过程的区别，说明本项目为何适合采用增量迭代方式开发。,36,2026秋-软件构造实验指导.docx,docs/development-process.md,阶段一文档审查/基础验证,第一阶段已落实，见验收记录,docs/stage01-acceptance.md;evidence/construction/lab01,构造实验1
 C1-3,C,1,requirement,3. 了解敏捷开发中 Scrum 方法的基本角色和活动，尝试用用户故事的形式描述便民服务软件的核心需求。,37,2026秋-软件构造实验指导.docx,docs/development-process.md;docs/user-stories.md,阶段一文档审查/基础验证,第一阶段已落实，见验收记录,docs/stage01-acceptance.md;evidence/construction/lab01,构造实验1
 C1-4,C,1,requirement,4. 搭建 Flask 项目的基础目录结构，合理组织应用代码、模板、静态资源和配置文件。项目结构应体现模块化思想，便于后续增量扩展。,38,2026秋-软件构造实验指导.docx,app/;README.md;docs/development-process.md,阶段一文档审查/基础验证,第一阶段已落实，见验收记录,docs/stage01-acceptance.md;evidence/construction/lab01,构造实验1
-C1-5,C,1,requirement,5. 初始化 Git 仓库，完成首次代码提交，建立提交规范。提交信息应清晰描述本次增量所完成的内容。,39,2026秋-软件构造实验指导.docx,docs/git-history.txt;.git/,阶段一文档审查/基础验证,第一阶段已落实，见验收记录,docs/stage01-acceptance.md;evidence/construction/lab01,构造实验1
+C1-5,C,1,requirement,5. 初始化 Git 仓库，完成首次代码提交，建立提交规范。提交信息应清晰描述本次增量所完成的内容。,39,2026秋-软件构造实验指导.docx,docs/git-history.txt;.git/,阶段一文档审查/基础验证,本地真实提交及正常远程同步已完成，HEAD一致,evidence/environment/git-history-audit.json;evidence/environment/github-sync/20261127-144714.json,构造实验1
 C1-6,C,1,requirement,6. 提交实验报告，内容包括：项目目录结构说明、开发过程选择理由、用户故事列表、首次提交记录。,40,2026秋-软件构造实验指导.docx,reports/construction/lab01.md,阶段一文档审查/基础验证,报告素材已完成，最终Word待汇编,docs/stage01-acceptance.md;evidence/construction/lab01,构造实验1
 C1-SUBMIT-1,C,1,submission,项目目录结构说明文档,42,2026秋-软件构造实验指导.docx,docs/development-process.md;README.md,阶段一文档审查/基础验证,第一阶段已落实，见验收记录,docs/stage01-acceptance.md;evidence/construction/lab01,构造实验1
 C1-SUBMIT-2,C,1,submission,用户故事列表,43,2026秋-软件构造实验指导.docx,docs/user-stories.md,阶段一文档审查/基础验证,第一阶段已落实，见验收记录,docs/stage01-acceptance.md;evidence/construction/lab01,构造实验1
@@ -161,7 +161,7 @@ NFR-SEC-01,joint,cross-stage,confirmed-baseline,用户确认/指导书测试项 
 NFR-UX-01,joint,cross-stage,confirmed-baseline,用户确认 | 暖白、柔绿、少量暖黄、圆角；统一导航、表单、按钮；成功/失败/加载反馈及防重复提交,,docs/requirements.md（用户已确认基线）,docs/requirements.md,见验收条件及docs/test-plan.md,基线已确认；业务实现及专项测试待后续阶段,,两课共享需求
 NFR-COMPAT-01,joint,cross-stage,confirmed-baseline,指导书 | Chrome/Edge/Firefox × 1920×1080、1366×768、375×667，保存实际执行结果,,docs/requirements.md（用户已确认基线）,docs/requirements.md,见验收条件及docs/test-plan.md,基线已确认；业务实现及专项测试待后续阶段,,两课共享需求
 NFR-PERF-01,joint,cross-stage,confirmed-baseline,指导书 | 50/100/200并发用户，查询与预约；平均≤3秒、错误率≤1%；保存平均/P90/吞吐量/错误率及原始数据,,docs/requirements.md（用户已确认基线）,docs/requirements.md,见验收条件及docs/test-plan.md,基线已确认；业务实现及专项测试待后续阶段,,两课共享需求
-NFR-TEST-01,joint,cross-stage,confirmed-baseline,指导书/用户确认 | 数据可复现、三环境隔离；核心语句覆盖建议≥80%；条件/路径覆盖独立分析,,docs/requirements.md（用户已确认基线）,docs/requirements.md,见验收条件及docs/test-plan.md,基线已确认；业务实现及专项测试待后续阶段,,两课共享需求
+NFR-TEST-01,joint,cross-stage,confirmed-baseline,指导书/用户确认 | 数据可复现、三环境隔离；核心语句覆盖建议≥80%；条件/路径覆盖独立分析,,docs/requirements.md（用户已确认基线）,docs/requirements.md,见验收条件及docs/test-plan.md,三库连接与权限隔离已验证；业务测试、覆盖率及并发待后续,evidence/environment/mysql-isolation.json,两课共享需求
 NFR-PROC-01,joint,cross-stage,confirmed-baseline,指导书/用户确认 | 真增量、真TDD、至少两种真实重构及全量回归；每阶段真实提交及同步证据,,docs/requirements.md（用户已确认基线）,docs/requirements.md,见验收条件及docs/test-plan.md,基线已确认；业务实现及专项测试待后续阶段,,两课共享需求
 US-01,joint,cross-stage,confirmed-baseline,访客注册为社区用户 | 合法资料创建账号；BR-01—03非法输入和重复资料均拒绝；密码哈希保存 | P0 | C3/C4,,docs/user-stories.md（用户已确认基线）,docs/user-stories.md,见验收条件及docs/test-plan.md,基线已确认；业务实现及专项测试待后续阶段,,两课共享需求
 US-02,joint,cross-stage,confirmed-baseline,用户登录、退出 | 正确凭据建立会话；错误凭据不登录；退出后受限操作被拒绝 | P0 | C4,,docs/user-stories.md（用户已确认基线）,docs/user-stories.md,见验收条件及docs/test-plan.md,基线已确认；业务实现及专项测试待后续阶段,,两课共享需求
