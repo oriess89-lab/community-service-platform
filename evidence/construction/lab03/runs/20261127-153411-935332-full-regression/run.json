@@ -1,0 +1,93 @@
+{
+  "recorded_at": "2026-11-27T15:34:22.912814+08:00",
+  "label": "full-regression",
+  "command": [
+    "D:\\软件构造\\community-service-platform\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-v",
+    "--junitxml=D:\\软件构造\\community-service-platform\\evidence\\construction\\lab03\\runs\\20261127-153411-935332-full-regression\\junit.xml",
+    "--cov=app",
+    "--cov-branch",
+    "--cov-report=json:D:\\软件构造\\community-service-platform\\evidence\\construction\\lab03\\runs\\20261127-153411-935332-full-regression\\coverage.json",
+    "--cov-report=html:D:\\软件构造\\community-service-platform\\evidence\\construction\\lab03\\runs\\20261127-153411-935332-full-regression\\htmlcov",
+    "--cov-report=term-missing"
+  ],
+  "parent_commit": "4f9d9c6c4f65915802f4af515353579cd43286e6",
+  "pytest_exit_code": 1,
+  "tests": 173,
+  "failures": 2,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 171,
+  "development_before": {
+    "identity": {
+      "database": "community_dev",
+      "account": "community_app@127.0.0.1",
+      "isolation": "READ-COMMITTED"
+    },
+    "counts": {
+      "announcements": 2,
+      "schema_versions": 1,
+      "service_categories": 2,
+      "users": 0,
+      "service_items": 3,
+      "booking_slots": 12,
+      "booking_records": 0,
+      "review_invitations": 0,
+      "reviews": 0
+    }
+  },
+  "development_after": {
+    "identity": {
+      "database": "community_dev",
+      "account": "community_app@127.0.0.1",
+      "isolation": "READ-COMMITTED"
+    },
+    "counts": {
+      "announcements": 2,
+      "schema_versions": 1,
+      "service_categories": 2,
+      "users": 0,
+      "service_items": 3,
+      "booking_slots": 12,
+      "booking_records": 0,
+      "review_invitations": 0,
+      "reviews": 0
+    }
+  },
+  "development_counts_unchanged": true,
+  "source_sha256": {
+    "app/config.py": "4bdaf3b997342e23cb6e0705e560ce4d902598b4f250d619dd3915bf3282f32f",
+    "app/extensions.py": "2952f7745a643df1cfa28d7658650ac0795265b76051404f203f32518f77568e",
+    "app/persistence.py": "eee62427028f4cbb8dfb135675c2b8516d6c570931ae882459d7ae5ad1451bf3",
+    "app/schema.py": "72467d46fa7307caa85ed8f47a693b82e77cc2c199c103dda967f0bf84765102",
+    "app/seed.py": "ee0a944222083c8b1b3b1e135d8972b944abc266cfcbde2f9b8fa4bbdcfb0e92",
+    "app/__init__.py": "486dead8b2884d82c1d46594b79cb63dc787c23d57fe405967e609e9f356fdbb",
+    "app/blueprints/main.py": "fe9a0b2201ec3daa295a02653d51d2f2e6a042ece136abbd627a657b3daface9",
+    "app/blueprints/__init__.py": "2392fa04b2d5068cf0dd0e0aaad4cbacd4963954fbecdf658ef39c9e7a1ec9b3",
+    "app/cli/__init__.py": "3755c3180834b35dbf1eb914f1ee38811e4fe3b92524814e2d3342197f20a52b",
+    "app/domain/booking.py": "88fa1a967a68df680baf315e04f675181dec5c565ffc11fa5f8d45f9285d6713",
+    "app/domain/users.py": "c20c71da04f2c5520e9d04f56e778c9189af26ba9dc2e66b021f4f2b0dcf38ce",
+    "app/domain/__init__.py": "e65954bf9b86402338c303ef3d3dcca2818cb697767dd001b6ec47a52aa45926",
+    "app/models/entities.py": "3e45c3ed93318cb7e2020599e6821b6376d3757a13760a7f18eb2162e3593927",
+    "app/models/__init__.py": "595a75f95dcd03baa7eb876f5b448b5e45e2846b6976232c098e074683d55641",
+    "app/repositories/data.py": "7cc864b9156437670a4d7fee505895fc722246ed8f0b4f8ff830c463adbaacef",
+    "app/repositories/__init__.py": "ba515c47c0fdcdb7a970adb27f085db0bf235e81d7aa078b4608e0bd1c8addac",
+    "app/services/booking.py": "7408e809a9d2692eabeab52e8a44cdbaaad97c907f537e52b31d190348c61bc3",
+    "app/services/users.py": "2b125f689b78ccdf5dc7d765a148a16001d5061ce06de36d71df6c44f29a8af3",
+    "app/services/__init__.py": "bbd3f223673f978eb886d58e0a36bad9d803dced57e5fe30f4d4aa01041ed1fd",
+    "tests/conftest.py": "99b5fa5559a2f773a92965b01ec7028da2607aad62adeaf13550494088f6eb0a",
+    "tests/__init__.py": "84f9a00665881b3a625656081e2ebd22380d3ba8d434b2667b6e0038d1b4534d",
+    "tests/cases/booking_cases.py": "928e059610b88ac848b69b865920c43e7a272c20f963a844b530b989fd589425",
+    "tests/cases/__init__.py": "d4925411ca7ee83176265d25dc2e935917d8a295f6b8a45534a506c3edafd5f5",
+    "tests/mysql/conftest.py": "a261fd7ab0da8c2b144a530ded3dd1b713bdbf3d5eed4ff5c813058b7aca1f3f",
+    "tests/mysql/test_concurrency.py": "50c867d60689e3a08d2ab7ca43435cd194f0e0cf58ea4174f9d994687b492976",
+    "tests/mysql/test_persistence.py": "37547aa43d7a78eda4ba195c9c2cb370f4ebe3b9cddc951d2f2cd687d40045b9",
+    "tests/mysql/__init__.py": "dfde19aaefda4c5cb8872f25d86b1cbc572250af11c1fcf5efcd8975df7b2837",
+    "tests/unit/test_booking.py": "2b01bb03db4033dcb1e4ea4726984f60c9023a6ba332056b30595f8935f6a1f1",
+    "tests/unit/test_booking_review.py": "8f321665552ceab6e87801539d4ca69bf1124ec2fad8e1f9adf4576f15c86fe9",
+    "tests/unit/test_database_guard.py": "eb2aa805961258a1f19a21b0c435a82f4fbfb86cfab08459f4c9ecb422e78228",
+    "tests/unit/test_foundation.py": "eda40352855ad49244f372edb7b8fc6cbbd0f0b96e6dd1f61a7c7798ec1b20a5"
+  }
+}

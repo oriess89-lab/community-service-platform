@@ -9,7 +9,7 @@ from sqlalchemy import select
 
 from app.domain.booking import (
     Actor, Contact, Reservation, Role, RuleViolation, Service, Status, TimeSlot,
-    validate_booking, validate_transition,
+    validate_booking, validate_contact, validate_transition,
 )
 from app.models import BookingRecord, BookingSlot, Review, ReviewInvitation, ServiceItem, User
 from app.repositories.data import BookingRepository
@@ -77,6 +77,11 @@ class BookingService:
             raise RuleViolation("INVALID_REQUEST_KEY")
         if not isinstance(contact, Contact):
             raise RuleViolation("CONTACT_REQUIRED")
+        validate_contact(contact)
+        if type(service_id) is not int or service_id <= 0:
+            raise RuleViolation("SERVICE_UNAVAILABLE")
+        if type(slot_id) is not int or slot_id <= 0:
+            raise RuleViolation("SLOT_UNAVAILABLE")
         # 规范化字符串不替代领域校验；非法类型交由领域规则拒绝。
         payload = {"service_id": service_id, "slot_id": slot_id,
                    "contact": {field: value.strip() if isinstance(value, str) else value

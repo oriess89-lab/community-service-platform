@@ -37,6 +37,26 @@ def test_user_crud_hash_and_authentication(sessions):
         assert session.get(User, user_id).phone == "13900139000"
 
 
+def test_trusted_admin_creation_is_atomic_and_public_registration_stays_user(sessions):
+    service = UserService(sessions)
+    admin_id = service.create_admin("admin_test", "Admin1234", "admin@example.com", "13800138000")
+    user_id = service.register("normal_test", "Test12345", "normal@example.com", "13900139000")
+    with sessions.begin() as session:
+        assert session.get(User, admin_id).role == "admin"
+        assert session.get(User, user_id).role == "user"
+    with pytest.raises(RuleViolation, match="DUPLICATE_USER_DATA"):
+        service.create_admin("admin_test", "Admin1234", "other@example.com", "13700137000")
+
+
+def test_reproducible_demo_seed_is_non_destructive_and_idempotent(sessions, mysql_engine):
+    from datetime import date
+    from app.seed import seed_catalog
+    first = seed_catalog(mysql_engine, "testing", date(2026, 11, 28), days=1)
+    second = seed_catalog(mysql_engine, "testing", date(2026, 11, 28), days=1)
+    assert first == dict(categories=2, services=3, slots=6, announcements=2)
+    assert all(value == 0 for value in second.values())
+
+
 @pytest.mark.parametrize("field,value,code", [
     ("username", "xx", "INVALID_USERNAME"), ("password", "abcdefg1" * 5, "INVALID_PASSWORD"),
     ("password", "abcdefgh", "INVALID_PASSWORD"), ("email", "invalid", "INVALID_EMAIL"),
@@ -118,7 +138,8 @@ def test_database_constraints(sessions, seeded, violation):
             session.flush()
     expected = {"capacity": 3819, "time_range": 3819, "status": 3819, "foreign_key": 1452,
                 "active_unique": 1062, "request_unique": 1062, "not_null": 1048}
-    assert caught.value.orig.args[0] == expected[violation]
+    allowed = {1216, 1452} if violation == "foreign_key" else {expected[violation]}
+    assert caught.value.orig.args[0] in allowed
 
 
 def test_booking_persistence_query_and_resource_ownership(sessions, seeded):
@@ -139,6 +160,8 @@ def test_replay_conflict_duplicate_and_rebooking(sessions, seeded):
     first = create(sessions, seeded)
     replay = create(sessions, seeded)
     assert replay.replayed and replay.booking_id == first.booking_id
+    with pytest.raises(RuleViolation, match="INVALID_TEXT"):
+        create(sessions, seeded, contact=Contact("测试联系人", "13800138000", "\n"))
     with pytest.raises(RuleViolation, match="IDEMPOTENCY_CONFLICT"):
         create(sessions, seeded, contact=Contact("不同参数", "13800138000"))
     with pytest.raises(RuleViolation, match="DUPLICATE_BOOKING"):

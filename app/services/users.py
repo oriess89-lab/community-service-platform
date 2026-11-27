@@ -28,6 +28,15 @@ class UserService:
                 return user.id
             return None
 
+    def create_admin(self, username, password, email, phone):
+        """仅供受信任本机CLI；公开注册始终不接收role。"""
+        values = registration_values(username, password, email, phone)
+        try:
+            with self.sessions.begin() as session:
+                return UserRepository(session).add(**values, role="admin").id
+        except IntegrityError:
+            raise RuleViolation("DUPLICATE_USER_DATA") from None
+
     def update_profile(self, actor_id, target_id, email, phone):
         values = normalize_profile(email, phone)
         try:

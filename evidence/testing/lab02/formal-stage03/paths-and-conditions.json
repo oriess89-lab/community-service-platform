@@ -1,0 +1,168 @@
+{
+  "recorded_at": "2026-11-27T15:39:33.374060+08:00",
+  "source_sha256": "08c5b170019c81aff5fef03cd57bd2885e0f76e68b60afbe22dc467fc3dc6bb9",
+  "function": "validate_capacity",
+  "function_lines": [
+    145,
+    155
+  ],
+  "decision_count": 4,
+  "nodes": 11,
+  "edges": 14,
+  "complexity": 5,
+  "calculation": "E-N+2P=14-11+2=5; decisions+1=4+1=5",
+  "paths": [
+    {
+      "id": "P1",
+      "input": [
+        -1,
+        0
+      ],
+      "expected": "INVALID_CAPACITY",
+      "actual": "INVALID_CAPACITY",
+      "executed_lines": [
+        147,
+        148
+      ],
+      "actual_decisions": [
+        true
+      ],
+      "expected_decisions": [
+        true
+      ],
+      "passed": true
+    },
+    {
+      "id": "P2",
+      "input": [
+        2,
+        -1
+      ],
+      "expected": "INVALID_OCCUPANCY",
+      "actual": "INVALID_OCCUPANCY",
+      "executed_lines": [
+        147,
+        149,
+        150
+      ],
+      "actual_decisions": [
+        false,
+        true
+      ],
+      "expected_decisions": [
+        false,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "id": "P3",
+      "input": [
+        2,
+        3
+      ],
+      "expected": "INCONSISTENT_CAPACITY",
+      "actual": "INCONSISTENT_CAPACITY",
+      "executed_lines": [
+        147,
+        149,
+        151,
+        152
+      ],
+      "actual_decisions": [
+        false,
+        false,
+        true
+      ],
+      "expected_decisions": [
+        false,
+        false,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "id": "P4",
+      "input": [
+        1,
+        1
+      ],
+      "expected": "SLOT_FULL",
+      "actual": "SLOT_FULL",
+      "executed_lines": [
+        147,
+        149,
+        151,
+        153,
+        154
+      ],
+      "actual_decisions": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "expected_decisions": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "id": "P5",
+      "input": [
+        1,
+        0
+      ],
+      "expected": 1,
+      "actual": 1,
+      "executed_lines": [
+        147,
+        149,
+        151,
+        153,
+        155
+      ],
+      "actual_decisions": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "expected_decisions": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "passed": true
+    }
+  ],
+  "helper_condition_evaluations": [
+    {
+      "input": "2",
+      "A_type_is_int": false,
+      "B_evaluated": false,
+      "B_nonnegative": null,
+      "actual_helper_result": false
+    },
+    {
+      "input": -1,
+      "A_type_is_int": true,
+      "B_evaluated": true,
+      "B_nonnegative": false,
+      "actual_helper_result": false
+    },
+    {
+      "input": 1,
+      "A_type_is_int": true,
+      "B_evaluated": true,
+      "B_nonnegative": true,
+      "actual_helper_result": true
+    }
+  ],
+  "infeasible_basic_paths": [],
+  "scope": "selected function decision-level graph; helper short circuit analyzed separately"
+}

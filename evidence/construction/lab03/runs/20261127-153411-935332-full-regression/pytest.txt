@@ -1,0 +1,264 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\软件构造\community-service-platform\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\软件构造\community-service-platform
+configfile: pyproject.toml
+testpaths: tests
+plugins: locust-2.47.0, cov-7.1.0
+collecting ... collected 173 items
+
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[last_seat] PASSED [  0%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[same_user] PASSED [  1%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[same_request] PASSED [  1%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[conflicting_request] PASSED [  2%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[complete_twice] PASSED [  2%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[reject_vs_create] PASSED [  3%]
+tests/mysql/test_persistence.py::test_user_crud_hash_and_authentication FAILED [  4%]
+tests/mysql/test_persistence.py::test_trusted_admin_creation_is_atomic_and_public_registration_stays_user PASSED [  4%]
+tests/mysql/test_persistence.py::test_reproducible_demo_seed_is_non_destructive_and_idempotent PASSED [  5%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[username-xx-INVALID_USERNAME] PASSED [  5%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[password-abcdefg1abcdefg1abcdefg1abcdefg1abcdefg1-INVALID_PASSWORD] PASSED [  6%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[password-abcdefgh-INVALID_PASSWORD] PASSED [  6%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[email-invalid-INVALID_EMAIL] PASSED [  7%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[phone-12800138000-INVALID_PHONE] PASSED [  8%]
+tests/mysql/test_persistence.py::test_duplicate_user_constraint_and_atomic_update PASSED [  8%]
+tests/mysql/test_persistence.py::test_deactivation_permissions_and_persisted_account_status PASSED [  9%]
+tests/mysql/test_persistence.py::test_profile_change_without_login_has_business_error PASSED [  9%]
+tests/mysql/test_persistence.py::test_catalog_crud_relationships_and_announcement PASSED [ 10%]
+tests/mysql/test_persistence.py::test_database_constraints[capacity] PASSED [ 10%]
+tests/mysql/test_persistence.py::test_database_constraints[time_range] PASSED [ 11%]
+tests/mysql/test_persistence.py::test_database_constraints[foreign_key] FAILED [ 12%]
+tests/mysql/test_persistence.py::test_database_constraints[status] PASSED [ 12%]
+tests/mysql/test_persistence.py::test_database_constraints[active_unique] PASSED [ 13%]
+tests/mysql/test_persistence.py::test_database_constraints[request_unique] PASSED [ 13%]
+tests/mysql/test_persistence.py::test_database_constraints[not_null] PASSED [ 14%]
+tests/mysql/test_persistence.py::test_booking_persistence_query_and_resource_ownership PASSED [ 15%]
+tests/mysql/test_persistence.py::test_replay_conflict_duplicate_and_rebooking PASSED [ 15%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[login-LOGIN_REQUIRED] PASSED [ 16%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[key-INVALID_REQUEST_KEY] PASSED [ 16%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[contact-CONTACT_REQUIRED] PASSED [ 17%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[service-SERVICE_UNAVAILABLE] PASSED [ 17%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[slot-SLOT_UNAVAILABLE] PASSED [ 18%]
+tests/mysql/test_persistence.py::test_catalog_to_booking_data_contract[service_down-SERVICE_UNAVAILABLE] PASSED [ 19%]
+tests/mysql/test_persistence.py::test_catalog_to_booking_data_contract[slot_down-SLOT_UNAVAILABLE] PASSED [ 19%]
+tests/mysql/test_persistence.py::test_catalog_to_booking_data_contract[mismatch-SLOT_SERVICE_MISMATCH] PASSED [ 20%]
+tests/mysql/test_persistence.py::test_completion_invitation_unique_review_and_capacity PASSED [ 20%]
+tests/mysql/test_persistence.py::test_database_invitation_and_review_uniqueness PASSED [ 21%]
+tests/mysql/test_persistence.py::test_review_score_contract[0] PASSED    [ 21%]
+tests/mysql/test_persistence.py::test_review_score_contract[6] PASSED    [ 22%]
+tests/mysql/test_persistence.py::test_review_score_contract[1.5] PASSED  [ 23%]
+tests/mysql/test_persistence.py::test_review_score_contract[True] PASSED [ 23%]
+tests/mysql/test_persistence.py::test_review_text_contract[None] PASSED  [ 24%]
+tests/mysql/test_persistence.py::test_review_text_contract[content1] PASSED [ 24%]
+tests/mysql/test_persistence.py::test_nonexistent_review_invitation_is_rejected PASSED [ 25%]
+tests/mysql/test_persistence.py::test_state_permissions_time_terminal_and_rejection_release PASSED [ 26%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_booking_flush] PASSED [ 26%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_status_flush] PASSED [ 27%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_invitation_flush] PASSED [ 27%]
+tests/mysql/test_persistence.py::test_cleanup_guard_and_cross_database_denial PASSED [ 28%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-01] PASSED [ 28%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-02] PASSED [ 29%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-03] PASSED [ 30%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-04] PASSED [ 30%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-05] PASSED [ 31%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-06] PASSED [ 31%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-07] PASSED [ 32%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-08] PASSED [ 32%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-09] PASSED [ 33%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-10] PASSED [ 34%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-11] PASSED [ 34%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-12] PASSED [ 35%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-13] PASSED [ 35%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-14] PASSED [ 36%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-15] PASSED [ 36%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-16] PASSED [ 37%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-17] PASSED [ 38%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-18] PASSED [ 38%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-19] PASSED [ 39%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-20] PASSED [ 39%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-21] PASSED [ 40%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-22] PASSED [ 41%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-23] PASSED [ 41%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-24] PASSED [ 42%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-25] PASSED [ 42%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-26] PASSED [ 43%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-27] PASSED [ 43%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-28] PASSED [ 44%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-29] PASSED [ 45%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-30] PASSED [ 45%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-31] PASSED [ 46%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-32] PASSED [ 46%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-33] PASSED [ 47%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-34] PASSED [ 47%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-35] PASSED [ 48%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-36] PASSED [ 49%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-37] PASSED [ 49%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-38] PASSED [ 50%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-39] PASSED [ 50%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-40] PASSED [ 51%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-01] PASSED        [ 52%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-02] PASSED        [ 52%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-03] PASSED        [ 53%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-04] PASSED        [ 53%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-05] PASSED        [ 54%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-06] PASSED        [ 54%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-07] PASSED        [ 55%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-08] PASSED        [ 56%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-09] PASSED        [ 56%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-10] PASSED        [ 57%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-11] PASSED        [ 57%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-12] PASSED        [ 58%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-13] PASSED        [ 58%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-14] PASSED        [ 59%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-15] PASSED        [ 60%]
+tests/unit/test_booking.py::test_status_occupancy[pending-1] PASSED      [ 60%]
+tests/unit/test_booking.py::test_status_occupancy[confirmed-1] PASSED    [ 61%]
+tests/unit/test_booking.py::test_status_occupancy[completed-1] PASSED    [ 61%]
+tests/unit/test_booking.py::test_status_occupancy[cancelled-0] PASSED    [ 62%]
+tests/unit/test_booking.py::test_status_occupancy[rejected-0] PASSED     [ 63%]
+tests/unit/test_booking.py::test_other_slot_does_not_consume_this_slot PASSED [ 63%]
+tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[records0] PASSED [ 64%]
+tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[records1] PASSED [ 64%]
+tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[None] PASSED [ 65%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-pending] PASSED [ 65%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-confirmed] PASSED [ 66%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-completed] PASSED [ 67%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-cancelled] PASSED [ 67%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-rejected] PASSED [ 68%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-pending] PASSED [ 68%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-confirmed] PASSED [ 69%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-completed] PASSED [ 69%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-cancelled] PASSED [ 70%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-rejected] PASSED [ 71%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-pending] PASSED [ 71%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-confirmed] PASSED [ 72%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-completed] PASSED [ 72%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-cancelled] PASSED [ 73%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-rejected] PASSED [ 73%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-pending] PASSED [ 74%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-confirmed] PASSED [ 75%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-completed] PASSED [ 75%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-cancelled] PASSED [ 76%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-rejected] PASSED [ 76%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-pending] PASSED [ 77%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-confirmed] PASSED [ 78%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-completed] PASSED [ 78%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-cancelled] PASSED [ 79%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-rejected] PASSED [ 79%]
+tests/unit/test_booking.py::test_owner_cancels_before_start[pending] PASSED [ 80%]
+tests/unit/test_booking.py::test_owner_cancels_before_start[confirmed] PASSED [ 80%]
+tests/unit/test_booking.py::test_user_cancellation_at_or_after_start_is_rejected[delta0] PASSED [ 81%]
+tests/unit/test_booking.py::test_user_cancellation_at_or_after_start_is_rejected[delta1] PASSED [ 82%]
+tests/unit/test_booking.py::test_cancelling_someone_elses_record_is_forbidden PASSED [ 82%]
+tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[confirmed] PASSED [ 83%]
+tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[completed] PASSED [ 83%]
+tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[rejected] PASSED [ 84%]
+tests/unit/test_booking.py::test_completion_before_start_is_rejected PASSED [ 84%]
+tests/unit/test_booking.py::test_completion_keeps_capacity_consumed PASSED [ 85%]
+tests/unit/test_booking_review.py::test_invalid_slot_identifier_is_rejected PASSED [ 86%]
+tests/unit/test_booking_review.py::test_invalid_count_target_is_rejected PASSED [ 86%]
+tests/unit/test_booking_review.py::test_transition_requires_matching_record_slot PASSED [ 87%]
+tests/unit/test_booking_review.py::test_transition_rejects_untyped_target PASSED [ 87%]
+tests/unit/test_booking_review.py::test_owner_cannot_cancel_completed_record PASSED [ 88%]
+tests/unit/test_database_guard.py::test_only_exact_isolated_target_is_allowed[testing-community_test-community_test_runner] PASSED [ 89%]
+tests/unit/test_database_guard.py::test_only_exact_isolated_target_is_allowed[performance-community_perf-community_perf_runner] PASSED [ 89%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[<redacted-database-url> PASSED [ 90%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[<redacted-database-url> PASSED [ 90%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[<redacted-database-url> PASSED [ 91%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[<redacted-database-url> PASSED [ 91%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[<redacted-database-url> PASSED [ 92%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[<redacted-database-url> PASSED [ 93%]
+tests/unit/test_database_guard.py::test_development_root_remote_and_mismatched_targets_are_rejected[sqlite:///community_test-testing-community_test] PASSED [ 93%]
+tests/unit/test_foundation.py::test_home_contains_six_planned_modules_and_local_assets PASSED [ 94%]
+tests/unit/test_foundation.py::test_health_is_not_a_fake_database_readiness_check PASSED [ 94%]
+tests/unit/test_foundation.py::test_unimplemented_business_routes_remain_unimplemented PASSED [ 95%]
+tests/unit/test_foundation.py::test_csrf_is_enforced_on_a_real_post_endpoint PASSED [ 95%]
+tests/unit/test_foundation.py::test_db_check_does_not_claim_success_without_configuration PASSED [ 96%]
+tests/unit/test_foundation.py::test_independent_app_factories_do_not_share_config PASSED [ 97%]
+tests/unit/test_foundation.py::test_environment_selects_separate_database[development-DATABASE_URL-community_dev] PASSED [ 97%]
+tests/unit/test_foundation.py::test_environment_selects_separate_database[testing-TEST_DATABASE_URL-community_test] PASSED [ 98%]
+tests/unit/test_foundation.py::test_environment_selects_separate_database[performance-PERF_DATABASE_URL-community_perf] PASSED [ 98%]
+tests/unit/test_foundation.py::test_production_rejects_missing_secret PASSED [ 99%]
+tests/unit/test_foundation.py::test_short_idle_timeout_is_testing_only PASSED [100%]
+
+================================== FAILURES ===================================
+___________________ test_user_crud_hash_and_authentication ____________________
+
+sessions = sessionmaker(class_='Session', bind=Engine(<redacted-database-url>), autoflush=True, expire_on_commit=False)
+
+    def test_user_crud_hash_and_authentication(sessions):
+        service = UserService(sessions)
+        user_id = service.register(" Resident_01 ", "Test12345", "RESIDENT01@example.com", "13800138000")
+>       assert service.authenticate("RESIDENT_01", "Test12345") == user_id
+E       AssertionError: assert None == 193
+E        +  where None = authenticate('RESIDENT_01', 'Test12345')
+E        +    where authenticate = <app.services.users.UserService object at 0x0000021A7BA07E50>.authenticate
+
+tests\mysql\test_persistence.py:27: AssertionError
+___________________ test_database_constraints[foreign_key] ____________________
+
+sessions = sessionmaker(class_='Session', bind=Engine(<redacted-database-url>), autoflush=True, expire_on_commit=False)
+seeded = {'users': [229, 230, 231, 232], 'admin': 228, 'service': 50, 'slot': 53, ...}
+violation = 'foreign_key'
+
+    @pytest.mark.parametrize("violation", ["capacity", "time_range", "foreign_key", "status", "active_unique", "request_unique", "not_null"])
+    def test_database_constraints(sessions, seeded, violation):
+        with pytest.raises(DBAPIError) as caught:
+            with sessions.begin() as session:
+                if violation == "not_null":
+                    session.get(User, seeded["users"][0]).email = None
+                elif violation in {"capacity", "time_range"}:
+                    slot = session.get(BookingSlot, seeded["slot"])
+                    if violation == "capacity":
+                        slot.capacity = -1
+                    else:
+                        slot.ends_at = slot.starts_at
+                else:
+                    base = dict(user_id=seeded["users"][0], slot_id=seeded["slot"], contact_name="测试", contact_phone="13800138000", request_hash="a" * 64)
+                    if violation == "foreign_key":
+                        base["user_id"] = 999999999
+                    session.add(BookingRecord(**base, status="unknown" if violation == "status" else "pending", request_key="request_key1"))
+                    session.flush()
+                    if violation in {"active_unique", "request_unique"}:
+                        session.add(BookingRecord(**base, status="cancelled" if violation == "request_unique" else "completed",
+                                                  request_key="request_key1" if violation == "request_unique" else "request_key2"))
+                session.flush()
+        expected = {"capacity": 3819, "time_range": 3819, "status": 3819, "foreign_key": 1452,
+                    "active_unique": 1062, "request_unique": 1062, "not_null": 1048}
+>       assert caught.value.orig.args[0] == expected[violation]
+E       assert 1216 == 1452
+
+tests\mysql\test_persistence.py:141: AssertionError
+- generated xml file: D:\软件构造\community-service-platform\evidence\construction\lab03\runs\20261127-153411-935332-full-regression\junit.xml -
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.11.9-final-0 _______________
+
+Name                           Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------
+app\__init__.py                   18      2      4      2    82%   13->16, 20-21
+app\blueprints\__init__.py         7      0      2      0   100%
+app\blueprints\main.py             9      0      0      0   100%
+app\cli\__init__.py               47     26      2      1    45%   12-18, 25-32, 41-48, 55-62
+app\config.py                     15      1      6      1    90%   15
+app\domain\__init__.py             0      0      0      0   100%
+app\domain\booking.py            153      0     66      0   100%
+app\domain\users.py               19      0      6      0   100%
+app\extensions.py                  9      1      0      0    89%   13
+app\models\__init__.py             2      0      0      0   100%
+app\models\entities.py            97      1      0      0    99%   33
+app\persistence.py                27      3      8      4    80%   18, 20->22, 25, 37
+app\repositories\__init__.py       0      0      0      0   100%
+app\repositories\data.py          55      3      0      0    95%   18, 21, 26
+app\schema.py                     20      6      6      3    65%   17, 20, 22-25
+app\seed.py                       38      1     20      1    97%   15
+app\services\__init__.py           0      0      0      0   100%
+app\services\booking.py          135      5     44      5    94%   49, 52, 60, 114, 166
+app\services\users.py             53      6      8      1    85%   24, 34-38
+--------------------------------------------------------------------------
+TOTAL                            704     55    172     18    91%
+Coverage HTML written to dir D:\软件构造\community-service-platform\evidence\construction\lab03\runs\20261127-153411-935332-full-regression\htmlcov
+Coverage JSON written to file D:\软件构造\community-service-platform\evidence\construction\lab03\runs\20261127-153411-935332-full-regression\coverage.json
+=========================== short test summary info ===========================
+FAILED tests/mysql/test_persistence.py::test_user_crud_hash_and_authentication
+FAILED tests/mysql/test_persistence.py::test_database_constraints[foreign_key]
+======================== 2 failed, 171 passed in 7.31s ========================

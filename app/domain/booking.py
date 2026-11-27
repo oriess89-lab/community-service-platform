@@ -129,7 +129,7 @@ def _validate_time_context(slot, now):
         raise RuleViolation("INVALID_TIME_RANGE")
 
 
-def _validate_contact(contact):
+def validate_contact(contact):
     if not isinstance(contact, Contact) or not isinstance(contact.name, str) or not contact.name.strip():
         raise RuleViolation("CONTACT_REQUIRED")
     if not isinstance(contact.phone, str) or re.fullmatch(r"1[3-9][0-9]{9}", contact.phone.strip()) is None:
@@ -180,7 +180,7 @@ def validate_booking(actor, service, slot, contact, records, now):
         raise RuleViolation("SLOT_SERVICE_MISMATCH")
     if now >= slot.starts_at:
         raise RuleViolation("SLOT_STARTED")
-    _validate_contact(contact)
+    validate_contact(contact)
     snapshot = _snapshot(records)
     occupied = _count_validated_snapshot(snapshot, slot.slot_id)
     remaining = validate_capacity(slot.capacity, occupied)

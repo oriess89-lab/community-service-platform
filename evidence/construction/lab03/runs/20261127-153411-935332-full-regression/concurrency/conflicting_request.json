@@ -1,0 +1,49 @@
+{
+  "recorded_at": "2026-11-27T15:34:17.603184+08:00",
+  "scenario": "conflicting_request",
+  "holder_connection": 69,
+  "transactions": [
+    {
+      "worker": 1,
+      "started": 186091.265,
+      "connection_id": 70,
+      "transaction_ready": 186091.265,
+      "lock_acquired": 186091.531,
+      "finished": 186091.531
+    },
+    {
+      "worker": 0,
+      "started": 186091.265,
+      "connection_id": 68,
+      "transaction_ready": 186091.265,
+      "finished": 186091.531
+    }
+  ],
+  "outcomes": [
+    {
+      "kind": "success",
+      "booking_id": 26,
+      "user_id": 179,
+      "slot_id": 37,
+      "status": "pending",
+      "replayed": false
+    },
+    {
+      "kind": "business_rejection",
+      "code": "IDEMPOTENCY_CONFLICT"
+    }
+  ],
+  "overlap_confirmed": true,
+  "final_records": [
+    {
+      "id": 26,
+      "user_id": 179,
+      "status": "pending",
+      "active_user_id": 179
+    }
+  ],
+  "record_count": 1,
+  "capacity": 3,
+  "consumed": 1,
+  "invitation_count": 0
+}
