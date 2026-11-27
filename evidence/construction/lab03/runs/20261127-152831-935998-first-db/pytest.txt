@@ -1,0 +1,880 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\软件构造\community-service-platform\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\软件构造\community-service-platform
+configfile: pyproject.toml
+plugins: locust-2.47.0, cov-7.1.0
+collecting ... collected 39 items
+
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[last_seat] PASSED [  2%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[same_user] PASSED [  5%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[same_request] PASSED [  7%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[conflicting_request] PASSED [ 10%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[complete_twice] PASSED [ 12%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[reject_vs_create] PASSED [ 15%]
+tests/mysql/test_persistence.py::test_user_crud_hash_and_authentication PASSED [ 17%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[username-xx-INVALID_USERNAME] PASSED [ 20%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[password-abcdefg1abcdefg1abcdefg1abcdefg1abcdefg1-INVALID_PASSWORD] PASSED [ 23%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[password-abcdefgh-INVALID_PASSWORD] PASSED [ 25%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[email-invalid-INVALID_EMAIL] PASSED [ 28%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[phone-12800138000-INVALID_PHONE] PASSED [ 30%]
+tests/mysql/test_persistence.py::test_duplicate_user_constraint_and_atomic_update PASSED [ 33%]
+tests/mysql/test_persistence.py::test_deactivation_permissions_and_persisted_account_status PASSED [ 35%]
+tests/mysql/test_persistence.py::test_profile_change_without_login_has_business_error FAILED [ 38%]
+tests/mysql/test_persistence.py::test_catalog_crud_relationships_and_announcement PASSED [ 41%]
+tests/mysql/test_persistence.py::test_database_constraints[capacity] FAILED [ 43%]
+tests/mysql/test_persistence.py::test_database_constraints[time_range] FAILED [ 46%]
+tests/mysql/test_persistence.py::test_database_constraints[foreign_key] PASSED [ 48%]
+tests/mysql/test_persistence.py::test_database_constraints[status] FAILED [ 51%]
+tests/mysql/test_persistence.py::test_database_constraints[active_unique] PASSED [ 53%]
+tests/mysql/test_persistence.py::test_database_constraints[request_unique] PASSED [ 56%]
+tests/mysql/test_persistence.py::test_booking_persistence_query_and_resource_ownership PASSED [ 58%]
+tests/mysql/test_persistence.py::test_replay_conflict_duplicate_and_rebooking PASSED [ 61%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[login-LOGIN_REQUIRED] PASSED [ 64%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[key-INVALID_REQUEST_KEY] PASSED [ 66%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[contact-CONTACT_REQUIRED] PASSED [ 69%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[service-SERVICE_UNAVAILABLE] PASSED [ 71%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[slot-SLOT_UNAVAILABLE] PASSED [ 74%]
+tests/mysql/test_persistence.py::test_completion_invitation_unique_review_and_capacity PASSED [ 76%]
+tests/mysql/test_persistence.py::test_review_score_contract[0] PASSED    [ 79%]
+tests/mysql/test_persistence.py::test_review_score_contract[6] PASSED    [ 82%]
+tests/mysql/test_persistence.py::test_review_score_contract[1.5] PASSED  [ 84%]
+tests/mysql/test_persistence.py::test_review_score_contract[True] PASSED [ 87%]
+tests/mysql/test_persistence.py::test_state_permissions_time_terminal_and_rejection_release PASSED [ 89%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_booking_flush] PASSED [ 92%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_status_flush] PASSED [ 94%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_invitation_flush] PASSED [ 97%]
+tests/mysql/test_persistence.py::test_cleanup_guard_and_cross_database_denial PASSED [100%]
+
+================================== FAILURES ===================================
+____________ test_profile_change_without_login_has_business_error _____________
+
+sessions = sessionmaker(class_='Session', bind=Engine(<redacted-database-url>), autoflush=True, expire_on_commit=False)
+seeded = {'users': [44, 45, 46, 47], 'admin': 43, 'service': 9, 'slot': 9, ...}
+
+    def test_profile_change_without_login_has_business_error(sessions, seeded):
+        with pytest.raises(RuleViolation, match="LOGIN_REQUIRED"):
+>           UserService(sessions).update_profile(None, seeded["users"][0], "new@example.com", "13800138000")
+
+tests\mysql\test_persistence.py:80: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+app\services\users.py:35: in update_profile
+    lock_users(session, [actor_id, target_id])
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+session = <sqlalchemy.orm.session.Session object at 0x000001E31C1CED90>
+user_ids = [None, 44]
+
+    def lock_users(session, user_ids):
+>       for user_id in sorted(set(user_ids)):
+                       ^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: '<' not supported between instances of 'int' and 'NoneType'
+
+app\services\booking.py:59: TypeError
+_____________________ test_database_constraints[capacity] _____________________
+
+self = <sqlalchemy.engine.base.Connection object at 0x000001E31C306D50>
+dialect = <sqlalchemy.dialects.mysql.pymysql.MySQLDialect_pymysql object at 0x000001E31C09DD90>
+context = <sqlalchemy.dialects.mysql.mysqldb.MySQLExecutionContext_mysqldb object at 0x000001E31BF2ED10>
+statement = <sqlalchemy.dialects.mysql.mysqldb.MySQLCompiler_mysqldb object at 0x000001E31BF2E410>
+parameters = [{'capacity': -1, 'booking_slots_id': 12}]
+
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Unpack[TupleAny]]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call.
+    
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+    
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+    
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+    
+        effective_parameters: Optional[_AnyExecuteParams]
+    
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+    
+        evt_handled: bool = False
+        try:
+            if self._has_events or self.engine._has_events:
+                for fn in self.dispatch.before_cursor_execute:
+                    str_statement, effective_parameters = fn(
+                        self,
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                        context.executemany,
+                    )
+    
+            if self._echo:
+                self._log_info(str_statement)
+    
+                stats = context._get_cache_stats()
+    
+                self._log_parameters(
+                    effective_parameters, stats, ismulti=context.executemany
+                )
+    
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+.venv\Lib\site-packages\pymysql\cursors.py:157: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\cursors.py:328: in _query
+    conn.query(q)
+.venv\Lib\site-packages\pymysql\connections.py:575: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:826: in _read_query_result
+    result.read()
+.venv\Lib\site-packages\pymysql\connections.py:1203: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:782: in _read_packet
+    packet.raise_for_error()
+.venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff\xeb\x0e#HY000Check constraint 'ck_slot_capacity' is violated."
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        if data[3] == 0x23:  # '#'
+            # sqlstate = data[4:9].decode()
+            # TODO: Append (sqlstate) in the error message. This will be come in next minor release.
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval)
+E       pymysql.err.OperationalError: (3819, "Check constraint 'ck_slot_capacity' is violated.")
+
+.venv\Lib\site-packages\pymysql\err.py:150: OperationalError
+
+The above exception was the direct cause of the following exception:
+
+sessions = sessionmaker(class_='Session', bind=Engine(<redacted-database-url>), autoflush=True, expire_on_commit=False)
+seeded = {'users': [54, 55, 56, 57], 'admin': 53, 'service': 12, 'slot': 12, ...}
+violation = 'capacity'
+
+    @pytest.mark.parametrize("violation", ["capacity", "time_range", "foreign_key", "status", "active_unique", "request_unique"])
+    def test_database_constraints(sessions, seeded, violation):
+        with pytest.raises(IntegrityError):
+            with sessions.begin() as session:
+                if violation in {"capacity", "time_range"}:
+                    slot = session.get(BookingSlot, seeded["slot"])
+                    if violation == "capacity":
+                        slot.capacity = -1
+                    else:
+                        slot.ends_at = slot.starts_at
+                else:
+                    base = dict(user_id=seeded["users"][0], slot_id=seeded["slot"], contact_name="测试", contact_phone="13800138000", request_hash="a" * 64)
+                    if violation == "foreign_key":
+                        base["user_id"] = 999999999
+                    session.add(BookingRecord(**base, status="unknown" if violation == "status" else "pending", request_key="request_key1"))
+                    session.flush()
+                    if violation in {"active_unique", "request_unique"}:
+                        session.add(BookingRecord(**base, status="cancelled" if violation == "request_unique" else "completed",
+                                                  request_key="request_key1" if violation == "request_unique" else "request_key2"))
+>               session.flush()
+
+tests\mysql\test_persistence.py:116: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4626: in flush
+    self._flush(objects)
+<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>:2: in _flush
+    return target(fn, self, objects=objects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\sqlalchemy\util\deprecations.py:281: in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4769: in _flush
+    with util.safe_reraise():
+.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py:166: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4730: in _flush
+    flush_context.execute()
+.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:467: in execute
+    rec.execute(self)
+.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:643: in execute
+    util.preloaded.orm_persistence._save_obj(
+.venv\Lib\site-packages\sqlalchemy\orm\persistence.py:84: in _save_obj
+    _emit_update_statements(
+.venv\Lib\site-packages\sqlalchemy\orm\persistence.py:929: in _emit_update_statements
+    c = connection.execute(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1494: in execute
+    return meth(
+.venv\Lib\site-packages\sqlalchemy\sql\elements.py:534: in _execute_on_connection
+    return connection._execute_clauseelement(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1714: in _execute_clauseelement
+    ret = self._execute_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1868: in _execute_context
+    return self._exec_single_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1996: in _exec_single_context
+    self._handle_dbapi_exception(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:2351: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: in _exec_single_context
+    self.dialect.do_execute(
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+.venv\Lib\site-packages\pymysql\cursors.py:157: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\cursors.py:328: in _query
+    conn.query(q)
+.venv\Lib\site-packages\pymysql\connections.py:575: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:826: in _read_query_result
+    result.read()
+.venv\Lib\site-packages\pymysql\connections.py:1203: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:782: in _read_packet
+    packet.raise_for_error()
+.venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff\xeb\x0e#HY000Check constraint 'ck_slot_capacity' is violated."
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        if data[3] == 0x23:  # '#'
+            # sqlstate = data[4:9].decode()
+            # TODO: Append (sqlstate) in the error message. This will be come in next minor release.
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval)
+E       sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (3819, "Check constraint 'ck_slot_capacity' is violated.")
+E       [SQL: UPDATE booking_slots SET capacity=%(capacity)s WHERE booking_slots.id = %(booking_slots_id)s]
+E       [SQL parameters hidden due to hide_parameters=True]
+E       (Background on this error at: https://sqlalche.me/e/21/e3q8)
+
+.venv\Lib\site-packages\pymysql\err.py:150: OperationalError
+____________________ test_database_constraints[time_range] ____________________
+
+self = <sqlalchemy.engine.base.Connection object at 0x000001E31DB54650>
+dialect = <sqlalchemy.dialects.mysql.pymysql.MySQLDialect_pymysql object at 0x000001E31C09DD90>
+context = <sqlalchemy.dialects.mysql.mysqldb.MySQLExecutionContext_mysqldb object at 0x000001E31DB563D0>
+statement = <sqlalchemy.dialects.mysql.mysqldb.MySQLCompiler_mysqldb object at 0x000001E31DB56550>
+parameters = [{'ends_at': datetime.datetime(2026, 11, 27, 9, 0), 'booking_slots_id': 13}]
+
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Unpack[TupleAny]]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call.
+    
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+    
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+    
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+    
+        effective_parameters: Optional[_AnyExecuteParams]
+    
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+    
+        evt_handled: bool = False
+        try:
+            if self._has_events or self.engine._has_events:
+                for fn in self.dispatch.before_cursor_execute:
+                    str_statement, effective_parameters = fn(
+                        self,
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                        context.executemany,
+                    )
+    
+            if self._echo:
+                self._log_info(str_statement)
+    
+                stats = context._get_cache_stats()
+    
+                self._log_parameters(
+                    effective_parameters, stats, ismulti=context.executemany
+                )
+    
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+.venv\Lib\site-packages\pymysql\cursors.py:157: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\cursors.py:328: in _query
+    conn.query(q)
+.venv\Lib\site-packages\pymysql\connections.py:575: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:826: in _read_query_result
+    result.read()
+.venv\Lib\site-packages\pymysql\connections.py:1203: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:782: in _read_packet
+    packet.raise_for_error()
+.venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff\xeb\x0e#HY000Check constraint 'ck_slot_time_range' is violated."
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        if data[3] == 0x23:  # '#'
+            # sqlstate = data[4:9].decode()
+            # TODO: Append (sqlstate) in the error message. This will be come in next minor release.
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval)
+E       pymysql.err.OperationalError: (3819, "Check constraint 'ck_slot_time_range' is violated.")
+
+.venv\Lib\site-packages\pymysql\err.py:150: OperationalError
+
+The above exception was the direct cause of the following exception:
+
+sessions = sessionmaker(class_='Session', bind=Engine(<redacted-database-url>), autoflush=True, expire_on_commit=False)
+seeded = {'users': [59, 60, 61, 62], 'admin': 58, 'service': 13, 'slot': 13, ...}
+violation = 'time_range'
+
+    @pytest.mark.parametrize("violation", ["capacity", "time_range", "foreign_key", "status", "active_unique", "request_unique"])
+    def test_database_constraints(sessions, seeded, violation):
+        with pytest.raises(IntegrityError):
+            with sessions.begin() as session:
+                if violation in {"capacity", "time_range"}:
+                    slot = session.get(BookingSlot, seeded["slot"])
+                    if violation == "capacity":
+                        slot.capacity = -1
+                    else:
+                        slot.ends_at = slot.starts_at
+                else:
+                    base = dict(user_id=seeded["users"][0], slot_id=seeded["slot"], contact_name="测试", contact_phone="13800138000", request_hash="a" * 64)
+                    if violation == "foreign_key":
+                        base["user_id"] = 999999999
+                    session.add(BookingRecord(**base, status="unknown" if violation == "status" else "pending", request_key="request_key1"))
+                    session.flush()
+                    if violation in {"active_unique", "request_unique"}:
+                        session.add(BookingRecord(**base, status="cancelled" if violation == "request_unique" else "completed",
+                                                  request_key="request_key1" if violation == "request_unique" else "request_key2"))
+>               session.flush()
+
+tests\mysql\test_persistence.py:116: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4626: in flush
+    self._flush(objects)
+<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>:2: in _flush
+    return target(fn, self, objects=objects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\sqlalchemy\util\deprecations.py:281: in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4769: in _flush
+    with util.safe_reraise():
+.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py:166: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4730: in _flush
+    flush_context.execute()
+.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:467: in execute
+    rec.execute(self)
+.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:643: in execute
+    util.preloaded.orm_persistence._save_obj(
+.venv\Lib\site-packages\sqlalchemy\orm\persistence.py:84: in _save_obj
+    _emit_update_statements(
+.venv\Lib\site-packages\sqlalchemy\orm\persistence.py:929: in _emit_update_statements
+    c = connection.execute(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1494: in execute
+    return meth(
+.venv\Lib\site-packages\sqlalchemy\sql\elements.py:534: in _execute_on_connection
+    return connection._execute_clauseelement(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1714: in _execute_clauseelement
+    ret = self._execute_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1868: in _execute_context
+    return self._exec_single_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1996: in _exec_single_context
+    self._handle_dbapi_exception(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:2351: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: in _exec_single_context
+    self.dialect.do_execute(
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+.venv\Lib\site-packages\pymysql\cursors.py:157: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\cursors.py:328: in _query
+    conn.query(q)
+.venv\Lib\site-packages\pymysql\connections.py:575: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:826: in _read_query_result
+    result.read()
+.venv\Lib\site-packages\pymysql\connections.py:1203: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:782: in _read_packet
+    packet.raise_for_error()
+.venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff\xeb\x0e#HY000Check constraint 'ck_slot_time_range' is violated."
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        if data[3] == 0x23:  # '#'
+            # sqlstate = data[4:9].decode()
+            # TODO: Append (sqlstate) in the error message. This will be come in next minor release.
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval)
+E       sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (3819, "Check constraint 'ck_slot_time_range' is violated.")
+E       [SQL: UPDATE booking_slots SET ends_at=%(ends_at)s WHERE booking_slots.id = %(booking_slots_id)s]
+E       [SQL parameters hidden due to hide_parameters=True]
+E       (Background on this error at: https://sqlalche.me/e/21/e3q8)
+
+.venv\Lib\site-packages\pymysql\err.py:150: OperationalError
+______________________ test_database_constraints[status] ______________________
+
+self = <sqlalchemy.engine.base.Connection object at 0x000001E31D305F90>
+dialect = <sqlalchemy.dialects.mysql.pymysql.MySQLDialect_pymysql object at 0x000001E31C09DD90>
+context = <sqlalchemy.dialects.mysql.mysqldb.MySQLExecutionContext_mysqldb object at 0x000001E31D306B50>
+statement = <sqlalchemy.dialects.mysql.mysqldb.MySQLCompiler_mysqldb object at 0x000001E31D78C090>
+parameters = [{'user_id': 69, 'slot_id': 15, 'status': 'unknown', 'contact_name': '测试', ...}]
+
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -> CursorResult[Unpack[TupleAny]]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call.
+    
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+    
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+    
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+    
+        effective_parameters: Optional[_AnyExecuteParams]
+    
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+    
+        evt_handled: bool = False
+        try:
+            if self._has_events or self.engine._has_events:
+                for fn in self.dispatch.before_cursor_execute:
+                    str_statement, effective_parameters = fn(
+                        self,
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                        context.executemany,
+                    )
+    
+            if self._echo:
+                self._log_info(str_statement)
+    
+                stats = context._get_cache_stats()
+    
+                self._log_parameters(
+                    effective_parameters, stats, ismulti=context.executemany
+                )
+    
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+>                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+.venv\Lib\site-packages\pymysql\cursors.py:157: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\cursors.py:328: in _query
+    conn.query(q)
+.venv\Lib\site-packages\pymysql\connections.py:575: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:826: in _read_query_result
+    result.read()
+.venv\Lib\site-packages\pymysql\connections.py:1203: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:782: in _read_packet
+    packet.raise_for_error()
+.venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff\xeb\x0e#HY000Check constraint 'ck_booking_status' is violated."
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        if data[3] == 0x23:  # '#'
+            # sqlstate = data[4:9].decode()
+            # TODO: Append (sqlstate) in the error message. This will be come in next minor release.
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval)
+E       pymysql.err.OperationalError: (3819, "Check constraint 'ck_booking_status' is violated.")
+
+.venv\Lib\site-packages\pymysql\err.py:150: OperationalError
+
+The above exception was the direct cause of the following exception:
+
+sessions = sessionmaker(class_='Session', bind=Engine(<redacted-database-url>), autoflush=True, expire_on_commit=False)
+seeded = {'users': [69, 70, 71, 72], 'admin': 68, 'service': 15, 'slot': 15, ...}
+violation = 'status'
+
+    @pytest.mark.parametrize("violation", ["capacity", "time_range", "foreign_key", "status", "active_unique", "request_unique"])
+    def test_database_constraints(sessions, seeded, violation):
+        with pytest.raises(IntegrityError):
+            with sessions.begin() as session:
+                if violation in {"capacity", "time_range"}:
+                    slot = session.get(BookingSlot, seeded["slot"])
+                    if violation == "capacity":
+                        slot.capacity = -1
+                    else:
+                        slot.ends_at = slot.starts_at
+                else:
+                    base = dict(user_id=seeded["users"][0], slot_id=seeded["slot"], contact_name="测试", contact_phone="13800138000", request_hash="a" * 64)
+                    if violation == "foreign_key":
+                        base["user_id"] = 999999999
+                    session.add(BookingRecord(**base, status="unknown" if violation == "status" else "pending", request_key="request_key1"))
+>                   session.flush()
+
+tests\mysql\test_persistence.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4626: in flush
+    self._flush(objects)
+<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>:2: in _flush
+    return target(fn, self, objects=objects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\sqlalchemy\util\deprecations.py:281: in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4769: in _flush
+    with util.safe_reraise():
+.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py:166: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+.venv\Lib\site-packages\sqlalchemy\orm\session.py:4730: in _flush
+    flush_context.execute()
+.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:467: in execute
+    rec.execute(self)
+.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py:643: in execute
+    util.preloaded.orm_persistence._save_obj(
+.venv\Lib\site-packages\sqlalchemy\orm\persistence.py:92: in _save_obj
+    _emit_insert_statements(
+.venv\Lib\site-packages\sqlalchemy\orm\persistence.py:1250: in _emit_insert_statements
+    result = connection.execute(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1494: in execute
+    return meth(
+.venv\Lib\site-packages\sqlalchemy\sql\elements.py:534: in _execute_on_connection
+    return connection._execute_clauseelement(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1714: in _execute_clauseelement
+    ret = self._execute_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1868: in _execute_context
+    return self._exec_single_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1996: in _exec_single_context
+    self._handle_dbapi_exception(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:2351: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: in _exec_single_context
+    self.dialect.do_execute(
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+.venv\Lib\site-packages\pymysql\cursors.py:157: in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\cursors.py:328: in _query
+    conn.query(q)
+.venv\Lib\site-packages\pymysql\connections.py:575: in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:826: in _read_query_result
+    result.read()
+.venv\Lib\site-packages\pymysql\connections.py:1203: in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\pymysql\connections.py:782: in _read_packet
+    packet.raise_for_error()
+.venv\Lib\site-packages\pymysql\protocol.py:219: in raise_for_error
+    err.raise_mysql_exception(self._data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+data = b"\xff\xeb\x0e#HY000Check constraint 'ck_booking_status' is violated."
+
+    def raise_mysql_exception(data):
+        errno = struct.unpack("<h", data[1:3])[0]
+        # https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol_basic_err_packet.html
+        # Error packet has optional sqlstate that is 5 bytes and starts with '#'.
+        if data[3] == 0x23:  # '#'
+            # sqlstate = data[4:9].decode()
+            # TODO: Append (sqlstate) in the error message. This will be come in next minor release.
+            errval = data[9:].decode("utf-8", "replace")
+        else:
+            errval = data[3:].decode("utf-8", "replace")
+        errorclass = error_map.get(errno)
+        if errorclass is None:
+            errorclass = InternalError if errno < 1000 else OperationalError
+>       raise errorclass(errno, errval)
+E       sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (3819, "Check constraint 'ck_booking_status' is violated.")
+E       [SQL: INSERT INTO booking_records (user_id, slot_id, status, contact_name, contact_phone, notes, request_key, request_hash, created_at) VALUES (%(user_id)s, %(slot_id)s, %(status)s, %(contact_name)s, %(contact_phone)s, %(notes)s, %(request_key)s, %(request_hash)s, %(created_at)s)]
+E       [SQL parameters hidden due to hide_parameters=True]
+E       (Background on this error at: https://sqlalche.me/e/21/e3q8)
+
+.venv\Lib\site-packages\pymysql\err.py:150: OperationalError
+- generated xml file: D:\软件构造\community-service-platform\evidence\construction\lab03\runs\20261127-152831-935998-first-db\junit.xml -
+=========================== short test summary info ===========================
+FAILED tests/mysql/test_persistence.py::test_profile_change_without_login_has_business_error
+FAILED tests/mysql/test_persistence.py::test_database_constraints[capacity]
+FAILED tests/mysql/test_persistence.py::test_database_constraints[time_range]
+FAILED tests/mysql/test_persistence.py::test_database_constraints[status] - s...
+======================== 4 failed, 35 passed in 6.70s =========================

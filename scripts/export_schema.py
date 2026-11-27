@@ -23,11 +23,13 @@ for table in db.metadata.sorted_tables:
                                     "computed": str(column.computed.sqltext) if column.computed is not None else None,
                                     "foreign_keys": [foreign.target_fullname for foreign in column.foreign_keys]}
                                    for column in table.columns],
-                       "constraints": [str(constraint) if constraint.__class__.__name__ == "CheckConstraint" else
-                                       {"type": type(constraint).__name__, "name": constraint.name, "columns": [column.name for column in constraint.columns]}
-                                       for constraint in table.constraints],
+                       "constraints": [{"type": type(constraint).__name__, "name": constraint.name,
+                                        "columns": [column.name for column in constraint.columns],
+                                        "expression": str(constraint.sqltext) if hasattr(constraint, "sqltext") else None}
+                                       for constraint in sorted(table.constraints, key=lambda item: (type(item).__name__, item.name or "", str(item)))],
                        "indexes": [{"name": index.name, "columns": [column.name for column in index.columns], "unique": index.unique} for index in table.indexes]})
-(ROOT / "database/schema_v001.sql").write_text("\n\n".join(sql) + "\n", encoding="utf-8")
+sql.append("INSERT INTO schema_versions (version, applied_at) VALUES (1, UTC_TIMESTAMP(6));")
+(ROOT / "database/schema_v001.sql").write_text("\n".join(line.rstrip() for line in "\n\n".join(sql).splitlines()) + "\n", encoding="utf-8")
 (ROOT / "database/data-dictionary.json").write_text(json.dumps(dictionary, ensure_ascii=False, indent=2), encoding="utf-8")
 markdown = ["# 数据字典 结构版本001", "", "自动从实际ORM元数据生成；业务含义、第三范式和约束分工见docs/lab03-database-design.md。", ""]
 for table in dictionary:

@@ -56,6 +56,8 @@ def require_user(session, user_id):
 
 
 def lock_users(session, user_ids):
+    if any(type(user_id) is not int or user_id <= 0 for user_id in user_ids):
+        raise RuleViolation("INVALID_ACTOR")
     for user_id in sorted(set(user_ids)):
         session.scalar(select(User).where(User.id == user_id).with_for_update().execution_options(populate_existing=True))
 

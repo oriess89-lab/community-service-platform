@@ -32,6 +32,7 @@ class UserService:
         values = normalize_profile(email, phone)
         try:
             with self.sessions.begin() as session:
+                require_user(session, actor_id)
                 lock_users(session, [actor_id, target_id])
                 actor = require_user(session, actor_id)
                 if actor.id != target_id and actor.role != "admin":
@@ -43,6 +44,7 @@ class UserService:
 
     def deactivate(self, actor_id, target_id):
         with self.sessions.begin() as session:
+            require_user(session, actor_id)
             lock_users(session, [actor_id, target_id])
             actor = require_user(session, actor_id)
             if actor.role != "admin":

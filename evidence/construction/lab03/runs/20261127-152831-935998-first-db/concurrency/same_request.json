@@ -1,0 +1,53 @@
+{
+  "recorded_at": "2026-11-27T15:28:38.932938+08:00",
+  "scenario": "same_request",
+  "holder_connection": 62,
+  "transactions": [
+    {
+      "worker": 1,
+      "started": 185752.609,
+      "connection_id": 64,
+      "transaction_ready": 185752.609,
+      "lock_acquired": 185752.859,
+      "finished": 185752.875
+    },
+    {
+      "worker": 0,
+      "started": 185752.609,
+      "connection_id": 63,
+      "transaction_ready": 185752.609,
+      "finished": 185752.875
+    }
+  ],
+  "outcomes": [
+    {
+      "kind": "success",
+      "booking_id": 3,
+      "user_id": 12,
+      "slot_id": 3,
+      "status": "pending",
+      "replayed": false
+    },
+    {
+      "kind": "success",
+      "booking_id": 3,
+      "user_id": 12,
+      "slot_id": 3,
+      "status": "pending",
+      "replayed": true
+    }
+  ],
+  "overlap_confirmed": true,
+  "final_records": [
+    {
+      "id": 3,
+      "user_id": 12,
+      "status": "pending",
+      "active_user_id": 12
+    }
+  ],
+  "record_count": 1,
+  "capacity": 3,
+  "consumed": 1,
+  "invitation_count": 0
+}
