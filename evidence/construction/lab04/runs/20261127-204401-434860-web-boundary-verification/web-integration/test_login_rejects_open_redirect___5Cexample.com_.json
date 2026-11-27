@@ -1,0 +1,16 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login?next=%2F%255Cexample.com",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login?next=%2F%255Cexample.com",
+    "status": 302,
+    "location": "/",
+    "server_session_present": true
+  }
+]

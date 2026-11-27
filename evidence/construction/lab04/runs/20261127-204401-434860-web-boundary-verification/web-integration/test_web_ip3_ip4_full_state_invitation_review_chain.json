@@ -1,0 +1,170 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=582&slot_id=604",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 302,
+    "location": "/",
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/admin",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/bookings",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/bookings",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/bookings/165/status",
+    "status": 302,
+    "location": "/admin/bookings",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/bookings",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/bookings/165/status",
+    "status": 302,
+    "location": "/admin/bookings",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 302,
+    "location": "/",
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/165",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/reviews",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/reviews/38",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/reviews/38",
+    "status": 302,
+    "location": "/reviews",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/reviews",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/reviews/38",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/reviews/38",
+    "status": 409,
+    "location": null,
+    "server_session_present": true
+  }
+]

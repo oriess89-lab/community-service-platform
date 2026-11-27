@@ -1,0 +1,9 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login?next=%2F%2F%5B",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  }
+]

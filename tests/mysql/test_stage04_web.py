@@ -13,7 +13,7 @@ from werkzeug.security import check_password_hash
 from app import create_app
 from app.domain.booking import Contact, Status
 from app.extensions import db
-from app.models import Announcement, BookingRecord, Review, ReviewInvitation, User
+from app.models import Announcement, BookingRecord, BookingSlot, Review, ReviewInvitation, ServiceItem, User
 from app.services.admin import AdminService
 from app.services.booking import BookingService
 
@@ -139,7 +139,7 @@ def test_csrf_and_post_only_mutations(web, sessions):
     assert web.get("/auth/profile").status_code == 302
 
 
-@pytest.mark.parametrize("next_value", ["https://example.com", "//example.com", "/%5Cexample.com", "/%0aLocation:evil"])
+@pytest.mark.parametrize("next_value", ["https://example.com", "//example.com", "/%5Cexample.com", "/%0aLocation:evil", "//[", "//[::1"])
 def test_login_rejects_open_redirect(web, next_value):
     from urllib.parse import quote
     assert web.login(next_value="?next=" + quote(next_value, safe="")).location == "/"
@@ -245,3 +245,33 @@ def test_admin_pages_and_conservative_slot_edit(web, sessions, seeded):
     assert web.post("/admin/users/%s/active" % seeded["users"][1], {"active": "1"}, "/admin/users").status_code == 302
     assert web.post("/admin/categories/new", {"name": "页面新增分类"}).status_code == 302
     assert web.post("/admin/announcements/new", {"title": "页面新增公告", "content": "真实提交", "published": "y"}).status_code == 302
+
+
+@pytest.mark.parametrize("scenario,code", [("missing_service", "SERVICE_UNAVAILABLE"), ("missing_slot", "SLOT_UNAVAILABLE"),
+                                         ("down_service", "SERVICE_UNAVAILABLE"), ("disabled_slot", "SLOT_UNAVAILABLE"),
+                                         ("mismatch", "SLOT_SERVICE_MISMATCH"), ("started", "SLOT_STARTED"), ("full", "SLOT_FULL")])
+def test_web_ip2_catalog_conflicts_do_not_write(web, sessions, seeded, scenario, code):
+    web.login()
+    data = {"service_id": seeded["service"], "slot_id": seeded["slot"], "request_key": "catalog_conflict01", "name": "测试住户", "phone": "13800138000"}
+    with sessions.begin() as session:
+        if scenario == "down_service":
+            session.get(ServiceItem, seeded["service"]).active = False
+        elif scenario == "disabled_slot":
+            session.get(BookingSlot, seeded["slot"]).active = False
+        elif scenario == "full":
+            session.get(BookingSlot, seeded["slot"]).capacity = 0
+        elif scenario == "mismatch":
+            service = session.get(ServiceItem, seeded["service"])
+            other = ServiceItem(category_id=service.category_id, name="其他服务", description="不匹配前置")
+            session.add(other); session.flush()
+            data["service_id"] = other.id
+    if scenario == "missing_service":
+        data["service_id"] = 99999999
+    elif scenario == "missing_slot":
+        data["slot_id"] = 99999999
+    elif scenario == "started":
+        web.clock["business"] = seeded["start"]
+    response = web.post("/bookings/new", data, page="/", headers={"Accept": "application/json"})
+    assert response.status_code == 409 and response.json["code"] == code
+    with sessions() as session:
+        assert session.scalar(select(func.count()).select_from(BookingRecord)) == 0

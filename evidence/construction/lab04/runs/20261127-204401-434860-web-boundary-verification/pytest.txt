@@ -1,0 +1,328 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\软件构造\community-service-platform\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\软件构造\community-service-platform
+configfile: pyproject.toml
+plugins: locust-2.47.0, cov-7.1.0
+collecting ... collected 84 items
+
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[last_seat] PASSED [  1%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[same_user] PASSED [  2%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[same_request] PASSED [  3%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[conflicting_request] PASSED [  4%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[complete_twice] PASSED [  5%]
+tests/mysql/test_concurrency.py::test_real_overlapping_mysql_transactions[reject_vs_create] PASSED [  7%]
+tests/mysql/test_environment_cli.py::test_test_configuration_and_cli_do_not_select_development PASSED [  8%]
+tests/mysql/test_environment_cli.py::test_environment_and_connected_identity_guards PASSED [  9%]
+tests/mysql/test_persistence.py::test_user_crud_hash_and_authentication PASSED [ 10%]
+tests/mysql/test_persistence.py::test_trusted_admin_creation_is_atomic_and_public_registration_stays_user PASSED [ 11%]
+tests/mysql/test_persistence.py::test_reproducible_demo_seed_is_non_destructive_and_idempotent PASSED [ 13%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[username-xx-INVALID_USERNAME] PASSED [ 14%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[password-abcdefg1abcdefg1abcdefg1abcdefg1abcdefg1-INVALID_PASSWORD] PASSED [ 15%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[password-abcdefgh-INVALID_PASSWORD] PASSED [ 16%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[email-invalid-INVALID_EMAIL] PASSED [ 17%]
+tests/mysql/test_persistence.py::test_registration_rejects_invalid_data_without_writes[phone-12800138000-INVALID_PHONE] PASSED [ 19%]
+tests/mysql/test_persistence.py::test_duplicate_user_constraint_and_atomic_update PASSED [ 20%]
+tests/mysql/test_persistence.py::test_deactivation_permissions_and_persisted_account_status PASSED [ 21%]
+tests/mysql/test_persistence.py::test_profile_change_without_login_has_business_error PASSED [ 22%]
+tests/mysql/test_persistence.py::test_catalog_crud_relationships_and_announcement PASSED [ 23%]
+tests/mysql/test_persistence.py::test_database_constraints[capacity] PASSED [ 25%]
+tests/mysql/test_persistence.py::test_database_constraints[time_range] PASSED [ 26%]
+tests/mysql/test_persistence.py::test_database_constraints[foreign_key] PASSED [ 27%]
+tests/mysql/test_persistence.py::test_database_constraints[status] PASSED [ 28%]
+tests/mysql/test_persistence.py::test_database_constraints[active_unique] PASSED [ 29%]
+tests/mysql/test_persistence.py::test_database_constraints[request_unique] PASSED [ 30%]
+tests/mysql/test_persistence.py::test_database_constraints[not_null] PASSED [ 32%]
+tests/mysql/test_persistence.py::test_booking_persistence_query_and_resource_ownership PASSED [ 33%]
+tests/mysql/test_persistence.py::test_replay_conflict_duplicate_and_rebooking PASSED [ 34%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[login-LOGIN_REQUIRED] PASSED [ 35%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[key-INVALID_REQUEST_KEY] PASSED [ 36%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[contact-CONTACT_REQUIRED] PASSED [ 38%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[service-SERVICE_UNAVAILABLE] PASSED [ 39%]
+tests/mysql/test_persistence.py::test_create_invalid_calls_are_business_rejections[slot-SLOT_UNAVAILABLE] PASSED [ 40%]
+tests/mysql/test_persistence.py::test_catalog_to_booking_data_contract[service_down-SERVICE_UNAVAILABLE] PASSED [ 41%]
+tests/mysql/test_persistence.py::test_catalog_to_booking_data_contract[slot_down-SLOT_UNAVAILABLE] PASSED [ 42%]
+tests/mysql/test_persistence.py::test_catalog_to_booking_data_contract[mismatch-SLOT_SERVICE_MISMATCH] PASSED [ 44%]
+tests/mysql/test_persistence.py::test_completion_invitation_unique_review_and_capacity PASSED [ 45%]
+tests/mysql/test_persistence.py::test_database_invitation_and_review_uniqueness PASSED [ 46%]
+tests/mysql/test_persistence.py::test_review_score_contract[0] PASSED    [ 47%]
+tests/mysql/test_persistence.py::test_review_score_contract[6] PASSED    [ 48%]
+tests/mysql/test_persistence.py::test_review_score_contract[1.5] PASSED  [ 50%]
+tests/mysql/test_persistence.py::test_review_score_contract[True] PASSED [ 51%]
+tests/mysql/test_persistence.py::test_review_text_contract[None] PASSED  [ 52%]
+tests/mysql/test_persistence.py::test_review_text_contract[content1] PASSED [ 53%]
+tests/mysql/test_persistence.py::test_nonexistent_review_invitation_is_rejected PASSED [ 54%]
+tests/mysql/test_persistence.py::test_state_permissions_time_terminal_and_rejection_release PASSED [ 55%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_booking_flush] PASSED [ 57%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_status_flush] PASSED [ 58%]
+tests/mysql/test_persistence.py::test_real_transaction_rollback[after_invitation_flush] PASSED [ 59%]
+tests/mysql/test_persistence.py::test_cleanup_guard_and_cross_database_denial PASSED [ 60%]
+tests/mysql/test_stage04_admin.py::test_admin_catalog_announcement_lifecycle_and_permission PASSED [ 61%]
+tests/mysql/test_stage04_admin.py::test_completed_capacity_history_immutable_and_deactivation PASSED [ 63%]
+tests/mysql/test_stage04_admin.py::test_downlisted_service_preserves_existing_cancellation PASSED [ 64%]
+tests/mysql/test_stage04_admin.py::test_invalid_management_inputs_rollback[change0-INVALID_CAPACITY] PASSED [ 65%]
+tests/mysql/test_stage04_admin.py::test_invalid_management_inputs_rollback[change1-INVALID_CAPACITY] PASSED [ 66%]
+tests/mysql/test_stage04_admin.py::test_invalid_management_inputs_rollback[change2-INVALID_TIME] PASSED [ 67%]
+tests/mysql/test_stage04_admin.py::test_invalid_management_inputs_rollback[change3-INVALID_TIME] PASSED [ 69%]
+tests/mysql/test_stage04_admin.py::test_administrator_cannot_disable_self_or_bypass_role PASSED [ 70%]
+tests/mysql/test_stage04_admin.py::test_overlapping_management_and_booking[reduce_capacity_vs_create] PASSED [ 71%]
+tests/mysql/test_stage04_admin.py::test_overlapping_management_and_booking[disable_slot_vs_create] PASSED [ 72%]
+tests/mysql/test_stage04_web.py::test_web_ip1_auth_identity_and_ip2_catalog_parameters PASSED [ 73%]
+tests/mysql/test_stage04_web.py::test_web_ip3_ip4_full_state_invitation_review_chain PASSED [ 75%]
+tests/mysql/test_stage04_web.py::test_csrf_and_post_only_mutations PASSED [ 76%]
+tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[https://example.com] PASSED [ 77%]
+tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[//example.com] PASSED [ 78%]
+tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[/%5Cexample.com] PASSED [ 79%]
+tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[/%0aLocation:evil] PASSED [ 80%]
+tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[//[] FAILED [ 82%]
+tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[//[::1] FAILED [ 83%]
+tests/mysql/test_stage04_web.py::test_safe_login_next_and_real_idle_expiry PASSED [ 84%]
+tests/mysql/test_stage04_web.py::test_disabled_account_revoked_and_restored PASSED [ 85%]
+tests/mysql/test_stage04_web.py::test_ownership_booking_invitation_lookup PASSED [ 86%]
+tests/mysql/test_stage04_web.py::test_booking_validation_replay_conflict_cancel_and_rebook PASSED [ 88%]
+tests/mysql/test_stage04_web.py::test_registration_profile_hash_duplicate_and_field_errors PASSED [ 89%]
+tests/mysql/test_stage04_web.py::test_search_escaping_news_visibility_and_friendly_errors PASSED [ 90%]
+tests/mysql/test_stage04_web.py::test_admin_pages_and_conservative_slot_edit PASSED [ 91%]
+tests/mysql/test_stage04_web.py::test_web_ip2_catalog_conflicts_do_not_write[missing_service-SERVICE_UNAVAILABLE] PASSED [ 92%]
+tests/mysql/test_stage04_web.py::test_web_ip2_catalog_conflicts_do_not_write[missing_slot-SLOT_UNAVAILABLE] PASSED [ 94%]
+tests/mysql/test_stage04_web.py::test_web_ip2_catalog_conflicts_do_not_write[down_service-SERVICE_UNAVAILABLE] PASSED [ 95%]
+tests/mysql/test_stage04_web.py::test_web_ip2_catalog_conflicts_do_not_write[disabled_slot-SLOT_UNAVAILABLE] PASSED [ 96%]
+tests/mysql/test_stage04_web.py::test_web_ip2_catalog_conflicts_do_not_write[mismatch-SLOT_SERVICE_MISMATCH] PASSED [ 97%]
+tests/mysql/test_stage04_web.py::test_web_ip2_catalog_conflicts_do_not_write[started-SLOT_STARTED] PASSED [ 98%]
+tests/mysql/test_stage04_web.py::test_web_ip2_catalog_conflicts_do_not_write[full-SLOT_FULL] PASSED [100%]
+
+================================== FAILURES ===================================
+____________________ test_login_rejects_open_redirect[//[] ____________________
+
+web = <tests.mysql.test_stage04_web.Web object at 0x000001EF4FD7CC90>
+next_value = '//['
+
+    @pytest.mark.parametrize("next_value", ["https://example.com", "//example.com", "/%5Cexample.com", "/%0aLocation:evil", "//[", "//[::1"])
+    def test_login_rejects_open_redirect(web, next_value):
+        from urllib.parse import quote
+>       assert web.login(next_value="?next=" + quote(next_value, safe="")).location == "/"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\mysql\test_stage04_web.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\mysql\test_stage04_web.py:49: in login
+    response = self.post(path, {"username": "fixture_0" if admin else "fixture_1", "password": "Fixture123"})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\mysql\test_stage04_web.py:43: in post
+    response = self.client.post(path, data={"csrf_token": token[1], **(data or {})}, headers=headers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\werkzeug\test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\testing.py:235: in open
+    response = super().open(
+.venv\Lib\site-packages\werkzeug\test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\werkzeug\test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\werkzeug\test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\blueprints\auth.py:42: in login
+    destination = safe_next(request.args.get("next"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\web\security.py:45: in safe_next
+    parsed = urlsplit(decoded)
+             ^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+url = '', scheme = '', allow_fragments = True
+
+    @functools.lru_cache(typed=True)
+    def urlsplit(url, scheme='', allow_fragments=True):
+        """Parse a URL into 5 components:
+        <scheme>://<netloc>/<path>?<query>#<fragment>
+    
+        The result is a named 5-tuple with fields corresponding to the
+        above. It is either a SplitResult or SplitResultBytes object,
+        depending on the type of the url parameter.
+    
+        The username, password, hostname, and port sub-components of netloc
+        can also be accessed as attributes of the returned object.
+    
+        The scheme argument provides the default value of the scheme
+        component when no scheme is found in url.
+    
+        If allow_fragments is False, no attempt is made to separate the
+        fragment component from the previous component, which can be either
+        path or query.
+    
+        Note that % escapes are not expanded.
+        """
+    
+        url, scheme, _coerce_result = _coerce_args(url, scheme)
+        # Only lstrip url as some applications rely on preserving trailing space.
+        # (https://url.spec.whatwg.org/#concept-basic-url-parser would strip both)
+        url = url.lstrip(_WHATWG_C0_CONTROL_OR_SPACE)
+        scheme = scheme.strip(_WHATWG_C0_CONTROL_OR_SPACE)
+    
+        for b in _UNSAFE_URL_BYTES_TO_REMOVE:
+            url = url.replace(b, "")
+            scheme = scheme.replace(b, "")
+    
+        allow_fragments = bool(allow_fragments)
+        netloc = query = fragment = ''
+        i = url.find(':')
+        if i > 0 and url[0].isascii() and url[0].isalpha():
+            for c in url[:i]:
+                if c not in scheme_chars:
+                    break
+            else:
+                scheme, url = url[:i].lower(), url[i+1:]
+        if url[:2] == '//':
+            netloc, url = _splitnetloc(url, 2)
+            if (('[' in netloc and ']' not in netloc) or
+                    (']' in netloc and '[' not in netloc)):
+>               raise ValueError("Invalid IPv6 URL")
+E               ValueError: Invalid IPv6 URL
+
+C:\Users\yyj\AppData\Local\Programs\Python\Python311\Lib\urllib\parse.py:497: ValueError
+__________________ test_login_rejects_open_redirect[//[::1] ___________________
+
+web = <tests.mysql.test_stage04_web.Web object at 0x000001EF4FAE88D0>
+next_value = '//[::1'
+
+    @pytest.mark.parametrize("next_value", ["https://example.com", "//example.com", "/%5Cexample.com", "/%0aLocation:evil", "//[", "//[::1"])
+    def test_login_rejects_open_redirect(web, next_value):
+        from urllib.parse import quote
+>       assert web.login(next_value="?next=" + quote(next_value, safe="")).location == "/"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\mysql\test_stage04_web.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\mysql\test_stage04_web.py:49: in login
+    response = self.post(path, {"username": "fixture_0" if admin else "fixture_1", "password": "Fixture123"})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\mysql\test_stage04_web.py:43: in post
+    response = self.client.post(path, data={"csrf_token": token[1], **(data or {})}, headers=headers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\werkzeug\test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\testing.py:235: in open
+    response = super().open(
+.venv\Lib\site-packages\werkzeug\test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\werkzeug\test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\werkzeug\test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\flask\app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\blueprints\auth.py:42: in login
+    destination = safe_next(request.args.get("next"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\web\security.py:45: in safe_next
+    parsed = urlsplit(decoded)
+             ^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+url = '', scheme = '', allow_fragments = True
+
+    @functools.lru_cache(typed=True)
+    def urlsplit(url, scheme='', allow_fragments=True):
+        """Parse a URL into 5 components:
+        <scheme>://<netloc>/<path>?<query>#<fragment>
+    
+        The result is a named 5-tuple with fields corresponding to the
+        above. It is either a SplitResult or SplitResultBytes object,
+        depending on the type of the url parameter.
+    
+        The username, password, hostname, and port sub-components of netloc
+        can also be accessed as attributes of the returned object.
+    
+        The scheme argument provides the default value of the scheme
+        component when no scheme is found in url.
+    
+        If allow_fragments is False, no attempt is made to separate the
+        fragment component from the previous component, which can be either
+        path or query.
+    
+        Note that % escapes are not expanded.
+        """
+    
+        url, scheme, _coerce_result = _coerce_args(url, scheme)
+        # Only lstrip url as some applications rely on preserving trailing space.
+        # (https://url.spec.whatwg.org/#concept-basic-url-parser would strip both)
+        url = url.lstrip(_WHATWG_C0_CONTROL_OR_SPACE)
+        scheme = scheme.strip(_WHATWG_C0_CONTROL_OR_SPACE)
+    
+        for b in _UNSAFE_URL_BYTES_TO_REMOVE:
+            url = url.replace(b, "")
+            scheme = scheme.replace(b, "")
+    
+        allow_fragments = bool(allow_fragments)
+        netloc = query = fragment = ''
+        i = url.find(':')
+        if i > 0 and url[0].isascii() and url[0].isalpha():
+            for c in url[:i]:
+                if c not in scheme_chars:
+                    break
+            else:
+                scheme, url = url[:i].lower(), url[i+1:]
+        if url[:2] == '//':
+            netloc, url = _splitnetloc(url, 2)
+            if (('[' in netloc and ']' not in netloc) or
+                    (']' in netloc and '[' not in netloc)):
+>               raise ValueError("Invalid IPv6 URL")
+E               ValueError: Invalid IPv6 URL
+
+C:\Users\yyj\AppData\Local\Programs\Python\Python311\Lib\urllib\parse.py:497: ValueError
+============================== warnings summary ===============================
+tests/mysql/test_stage04_web.py::test_web_ip3_ip4_full_state_invitation_review_chain
+tests/mysql/test_stage04_web.py::test_web_ip3_ip4_full_state_invitation_review_chain
+tests/mysql/test_stage04_web.py::test_web_ip3_ip4_full_state_invitation_review_chain
+tests/mysql/test_stage04_web.py::test_web_ip3_ip4_full_state_invitation_review_chain
+  D:\软件构造\community-service-platform\.venv\Lib\site-packages\wtforms\fields\core.py:427: DeprecationWarning: Passing SelectField choices as tuples is deprecated and will be removed in wtforms 3.4. Please use SelectChoice instead.
+    return self.field_class(*self.args, **kw)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: D:\软件构造\community-service-platform\evidence\construction\lab04\runs\20261127-204401-434860-web-boundary-verification\junit.xml -
+=========================== short test summary info ===========================
+FAILED tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[//[]
+FAILED tests/mysql/test_stage04_web.py::test_login_rejects_open_redirect[//[::1]
+================== 2 failed, 82 passed, 4 warnings in 14.53s ==================
