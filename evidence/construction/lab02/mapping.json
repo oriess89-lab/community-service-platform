@@ -1,0 +1,69 @@
+{
+  "recorded_at": "2026-11-27T14:58:51.149290+08:00",
+  "phases": {
+    "red": {
+      "code_commit": "dc5664e4119a14005c7b853c3b1b05bfb8ab5a3f",
+      "source_sha256": "f4619b475466ff195ec97bbe75cbb6ba041e8aefc6ceb525415ea098e39f29db",
+      "tests": 99,
+      "passed": 0,
+      "failures": 99,
+      "errors": 0,
+      "source": "evidence/construction/lab02/red/run.json"
+    },
+    "green": {
+      "code_commit": "a8d2e21f74bb46b54a9170b33326afcf8ad56747",
+      "source_sha256": "025439fbd83c1e400e627d12e141edc6f3f887a634d24c7a587af690a308eaba",
+      "tests": 99,
+      "passed": 99,
+      "failures": 0,
+      "errors": 0,
+      "source": "evidence/construction/lab02/green/run.json"
+    },
+    "refactor": {
+      "code_commit": "070e873bb4172c08223e07ee647c05402b01dc77",
+      "source_sha256": "88fa1a967a68df680baf315e04f675181dec5c565ffc11fa5f8d45f9285d6713",
+      "tests": 119,
+      "passed": 119,
+      "failures": 0,
+      "errors": 0,
+      "source": "evidence/construction/lab02/refactor/run.json"
+    },
+    "review": {
+      "code_commit": "070e873bb4172c08223e07ee647c05402b01dc77",
+      "source_sha256": "88fa1a967a68df680baf315e04f675181dec5c565ffc11fa5f8d45f9285d6713",
+      "tests": 124,
+      "passed": 124,
+      "failures": 0,
+      "errors": 0,
+      "source": "evidence/construction/lab02/review/run.json"
+    }
+  },
+  "current_code_sha256": "88fa1a967a68df680baf315e04f675181dec5c565ffc11fa5f8d45f9285d6713",
+  "whitebox_function": {
+    "name": "validate_capacity",
+    "line": 145,
+    "end_line": 155,
+    "decision_nodes": 4,
+    "nodes": 11,
+    "edges": 14,
+    "cyclomatic_complexity": 5
+  },
+  "current_coverage_totals": {
+    "covered_lines": 153,
+    "num_statements": 153,
+    "percent_covered": 100.0,
+    "percent_covered_display": "100",
+    "missing_lines": 0,
+    "excluded_lines": 0,
+    "percent_statements_covered": 100.0,
+    "percent_statements_covered_display": "100",
+    "num_branches": 66,
+    "num_partial_branches": 0,
+    "covered_branches": 66,
+    "missing_branches": 0,
+    "percent_branches_covered": 100.0,
+    "percent_branches_covered_display": "100"
+  },
+  "review_test_sha256": "8f321665552ceab6e87801539d4ca69bf1124ec2fad8e1f9adf4576f15c86fe9",
+  "scope": "current pure-rule snapshot, not final application coverage/condition/path statistics"
+}

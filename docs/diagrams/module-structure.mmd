@@ -1,0 +1,15 @@
+flowchart TB
+  Factory[应用工厂 已实现] --> Main[首页与存活检查 已实现]
+  Factory --> Auth[用户管理 空Blueprint]
+  Factory --> Catalog[服务查询 空Blueprint]
+  Factory --> Booking[在线预约 空Blueprint]
+  Factory --> News[公告资讯 空Blueprint]
+  Factory --> Feedback[反馈评价 空Blueprint]
+  Factory --> Admin[后台管理 空Blueprint]
+  Booking -. 后续业务服务调用 .-> Rules[预约领域规则 已实现]
+  Admin -. 后续状态操作 .-> Rules
+  Auth -. 提供身份快照 .-> Booking
+  Catalog -. 提供服务时段快照 .-> Booking
+  Admin -. 完成后邀请 .-> Feedback
+  Rules -. 后续由事务服务应用决策 .-> Persistence[ORM 数据访问 规划中]
+  Tests[当前规则测试 已实现] --> Rules

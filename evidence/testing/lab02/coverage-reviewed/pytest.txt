@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0
+rootdir: D:\软件构造\community-service-platform
+configfile: pyproject.toml
+plugins: locust-2.47.0, cov-7.1.0
+collected 104 items
+
+tests\unit\test_booking.py ............................................. [ 43%]
+......................................................                   [ 95%]
+tests\unit\test_booking_review.py .....                                  [100%]
+
+- generated xml file: D:\软件构造\community-service-platform\evidence\testing\lab02\coverage-reviewed\junit.xml -
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.11.9-final-0 _______________
+
+Name                    Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------
+app\domain\booking.py     153      0     66      0   100%
+-------------------------------------------------------------------
+TOTAL                     153      0     66      0   100%
+Coverage HTML written to dir evidence/testing/lab02/coverage-reviewed/htmlcov
+Coverage JSON written to file evidence/testing/lab02/coverage-reviewed/coverage.json
+============================= 104 passed in 0.67s =============================

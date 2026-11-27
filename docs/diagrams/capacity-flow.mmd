@@ -1,0 +1,15 @@
+flowchart TD
+  A[入口] --> B{容量是否非法}
+  B -- 是 --> C[INVALID_CAPACITY]
+  B -- 否 --> D{占用数是否非法}
+  D -- 是 --> E[INVALID_OCCUPANCY]
+  D -- 否 --> F{占用数大于容量}
+  F -- 是 --> G[INCONSISTENT_CAPACITY]
+  F -- 否 --> H{占用数等于容量}
+  H -- 是 --> I[SLOT_FULL]
+  H -- 否 --> J[返回 容量减占用数]
+  C --> K[出口]
+  E --> K
+  G --> K
+  I --> K
+  J --> K

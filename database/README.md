@@ -2,6 +2,8 @@
 
 本阶段只准备数据库配置工具，不创建业务表。领域模型、业务约束和示例数据在构造实验三实施。
 
+2026年11月27日本机已由用户完成初始化，随后三库连接和权限隔离只读验证全部通过，见evidence/environment/mysql-isolation.json。现有环境无需重跑初始化，不覆盖.env、不重置密码。以下步骤只供新环境首次配置参考。
+
 三个目标为 `community_dev`、`community_test`、`community_perf`，编码统一 utf8mb4。账号分别为 `community_app`、`community_test_runner`、`community_perf_runner`，限定从 127.0.0.1 连接，权限仅限各自数据库。应用不使用 root。开发账号不授予 DROP；测试与性能账号的 DROP 仅限各自数据库，以便后续建立可复现的测试结构。
 
 ## 在自己的终端操作

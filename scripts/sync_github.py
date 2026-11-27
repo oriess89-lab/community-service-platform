@@ -39,10 +39,11 @@ def main():
         if isinstance(error, subprocess.CalledProcessError):
             report["exit_code"] = error.returncode
             # 不将可能包含凭据的外部命令错误正文写入公开证据。
-    target = ROOT / "evidence/environment/github-sync"
-    target.mkdir(exist_ok=True)
+    target = ROOT / "evidence/environment/local-verification/github-sync"
+    target.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d-%H%M%S")
     (target / f"{stamp}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    (target / "latest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0 if report["status"] == "passed" else 1
 

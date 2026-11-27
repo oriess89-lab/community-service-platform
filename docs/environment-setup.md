@@ -2,6 +2,8 @@
 
 项目虚拟环境位于.venv，便携工具位于被忽略的.tools。无需在聊天中提供任何密码、Token或Cookie。数据库操作见database/README.md。
 
+2026年11月27日已验证用户现有keyring认证有效、仓库可push、Issues启用，并完成首次正常同步；不需要重新登录或创建Token。下面认证步骤仅供新环境参考。最新推送一致性凭证位于evidence/environment/local-verification/github-sync。
+
 ## GitHub浏览器认证
 
 GitHub CLI下载到.tools/gh，实际路径可在evidence/environment/github-cli-install.json查询。常见路径为`.\.tools\gh\bin\gh.exe`。

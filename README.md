@@ -2,7 +2,7 @@
 
 本项目用于软件构造与软件质量保证与测试两门课程的联合实验。两门课程使用同一套系统和真实增量历史，各形成一份包含五次实验的 Word 报告。
 
-当前为构造实验一：提供可启动的 Flask 基础工程、六模块边界、已确认需求和测试管理材料。注册、查询、预约等业务尚未实现；首页明确标注建设中。数据库未配置时可启动，不代表已通过数据库连接验证。
+当前已完成构造实验二：在基础工程上新增纯Python预约规则及真实TDD证据，六模块页面仍待后续实验实现，首页保持建设中。三库账号连接与授权隔离已只读验证；尚无业务表、ORM持久化或事务并发实现。
 
 ## 环境与安装
 
@@ -44,6 +44,11 @@ MySQL 初始化与本机密码输入步骤见 [数据库说明](database/README.
 - [构造实验一报告素材](reports/construction/lab01.md)
 - [测试实验五前期素材](reports/testing/lab05-management.md)
 - [阶段一验收记录](docs/stage01-acceptance.md)
+- [阶段二验收记录](docs/stage02-acceptance.md)
+- [模块结构与耦合设计](docs/lab02-module-design.md)
+- [TDD与回归证据](docs/lab02-tdd.md)
+- [黑盒设计及执行范围](docs/lab02-blackbox.md)
+- [白盒准备](docs/lab02-whitebox.md)
 
 ## 增量与安全约束
 

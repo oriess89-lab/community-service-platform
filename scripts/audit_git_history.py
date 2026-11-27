@@ -53,7 +53,11 @@ def main():
     report = {"recorded_at": datetime.now(timezone(timedelta(hours=8))).isoformat(),
               "commits_scanned": len(revisions), "unique_blobs_scanned": len(scanned), "historical_paths_scanned": len(paths),
               "ignored_targets": ignored, "violations": violations, "status": "passed" if not violations and len(ignored) == 3 else "failed"}
-    (ROOT / "evidence/environment/git-history-audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    target = ROOT / "evidence/environment/local-verification/git-audit"
+    target.mkdir(parents=True, exist_ok=True)
+    stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d-%H%M%S")
+    (target / f"{stamp}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    (target / "latest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0 if report["status"] == "passed" else 1
 

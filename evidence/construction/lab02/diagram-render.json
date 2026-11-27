@@ -1,0 +1,14 @@
+[
+  {
+    "source": "docs/diagrams/module-structure.svg",
+    "image": "docs/diagrams/module-structure.png",
+    "width": 1220,
+    "height": 650
+  },
+  {
+    "source": "docs/diagrams/capacity-flow.svg",
+    "image": "docs/diagrams/capacity-flow.png",
+    "width": 920,
+    "height": 880
+  }
+]

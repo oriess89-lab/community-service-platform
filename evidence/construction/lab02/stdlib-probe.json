@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "capacity_result": 1,
+  "completed_occupancy": 1,
+  "flask_loaded": false,
+  "sqlalchemy_loaded": false,
+  "command_mode": "python -I -S; source loaded directly with stdlib importlib"
+}

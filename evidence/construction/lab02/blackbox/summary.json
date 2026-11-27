@@ -1,0 +1,7 @@
+{
+  "recorded_at": "2026-11-27T14:54:24.875548+08:00",
+  "code_commit": "070e873bb4172c08223e07ee647c05402b01dc77",
+  "cases": 55,
+  "passed": 55,
+  "scope": "pure rule black-box execution; not browser/network/transaction/concurrency testing"
+}

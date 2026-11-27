@@ -4,7 +4,162 @@
     "evidence": "evidence/environment/git-history-audit.json;evidence/environment/github-sync/20261127-144731.json"
   },
   "NFR-TEST-01": {
-    "status": "三库连接与权限隔离已验证；业务测试、覆盖率及并发待后续",
-    "evidence": "evidence/environment/mysql-isolation.json"
+    "status": "三库隔离及纯核心当前覆盖快照已验证；完整系统测试待后续",
+    "evidence": "evidence/environment/mysql-isolation.json;evidence/testing/lab02/coverage-reviewed"
+  },
+  "C2-1": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-module-design.md;docs/diagrams/module-structure.png",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-2": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-module-design.md",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-3": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-module-design.md;app/domain/booking.py",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-4": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-tdd.md;evidence/construction/lab02/mapping.json",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-5": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-blackbox.md;evidence/construction/lab02/blackbox/execution.csv",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-6": {
+    "status": "真实增量提交完成；正常远程同步凭证见本机latest.json",
+    "artifact": "docs/lab02-tdd.md;evidence/environment/local-verification/github-sync/latest.json",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-7": {
+    "status": "实验二完整报告素材已完成；最终合并Word待汇编",
+    "artifact": "reports/construction/lab02.md",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-PURPOSE-1": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-module-design.md;docs/lab02-tdd.md",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-SUBMIT-1": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-module-design.md;docs/diagrams/module-structure.png",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-SUBMIT-2": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-module-design.md;app/domain/booking.py",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-SUBMIT-3": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "evidence/construction/lab02/blackbox/execution.csv;evidence/construction/lab02/review/run.json",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-SUBMIT-4": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "docs/lab02-tdd.md",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "C2-SUBMIT-5": {
+    "status": "实验二本阶段已完成，详见阶段验收",
+    "artifact": "reports/construction/lab02.md",
+    "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
+  },
+  "T1-2": {
+    "status": "页面黑盒设计完成；尚未执行，实际结果留空",
+    "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"
+  },
+  "T1-3": {
+    "status": "页面黑盒设计完成；尚未执行，实际结果留空",
+    "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"
+  },
+  "T1-4": {
+    "status": "页面黑盒设计完成；尚未执行，实际结果留空",
+    "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"
+  },
+  "T2-1": {
+    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
+    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
+    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+  },
+  "T2-2": {
+    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
+    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
+    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+  },
+  "T2-3": {
+    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
+    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
+    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+  },
+  "T2-4": {
+    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
+    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
+    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+  },
+  "T2-5": {
+    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
+    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
+    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+  },
+  "T2-6": {
+    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
+    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
+    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+  },
+  "BR-05": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "BR-06": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "BR-07": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "BR-08": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "BR-09": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "BR-10": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "US-05": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "US-07": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "US-10": {
+    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
+    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
+    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+  },
+  "BR-11": {
+    "status": "仅状态决策标志已实现；邀请写入/唯一性/事务仍待后续"
   }
 }

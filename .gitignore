@@ -18,5 +18,6 @@ instance/
 .vscode/
 reports/qa/
 evidence/private/
+evidence/environment/local-verification/
 evidence/**/browser-profile*/
 dist/
