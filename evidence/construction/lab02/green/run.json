@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-11-27T14:51:16.547161+08:00",
+  "phase": "green",
+  "command": [
+    "D:\\软件构造\\community-service-platform\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-v",
+    "tests/unit/test_booking.py",
+    "--junitxml=D:\\软件构造\\community-service-platform\\evidence\\construction\\lab02\\green\\junit.xml"
+  ],
+  "pytest_exit_code": 0,
+  "parent_commit": "dc5664e4119a14005c7b853c3b1b05bfb8ab5a3f",
+  "tests": 99,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 99,
+  "source_sha256": {
+    "app/domain/booking.py": "025439fbd83c1e400e627d12e141edc6f3f887a634d24c7a587af690a308eaba",
+    "tests/unit/test_booking.py": "2b01bb03db4033dcb1e4ea4726984f60c9023a6ba332056b30595f8935f6a1f1",
+    "tests/cases/booking_cases.py": "928e059610b88ac848b69b865920c43e7a272c20f963a844b530b989fd589425"
+  },
+  "scope": "pure Python rules, no database transactions/concurrency/browser claims"
+}
