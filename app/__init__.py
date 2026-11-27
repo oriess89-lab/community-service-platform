@@ -1,4 +1,4 @@
-"""应用工厂：阶段一只装配基础设施，不创建业务表或数据。"""
+"""应用工厂只装配；表结构由明确的schema命令初始化，不在启动时写数据库。"""
 
 from flask import Flask
 
@@ -17,6 +17,7 @@ def create_app(test_config=None):
     login_manager.init_app(app)
     # 未配置数据库时仍能审查基础工程；这里不使用 SQLite 冒充 MySQL。
     if app.config.get("SQLALCHEMY_DATABASE_URI"):
+        from app import models  # 注册映射，不执行DDL或数据写入
         db.init_app(app)
     register_blueprints(app)
 

@@ -1,0 +1,729 @@
+[
+  {
+    "table": "announcements",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "title",
+        "type": "VARCHAR(160)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "content",
+        "type": "TEXT",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "published",
+        "type": "BOOL",
+        "nullable": false,
+        "primary_key": false,
+        "default": "1",
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      }
+    ],
+    "indexes": [
+      {
+        "name": "ix_announcements_created_at",
+        "columns": [
+          "created_at"
+        ],
+        "unique": false
+      }
+    ]
+  },
+  {
+    "table": "schema_versions",
+    "columns": [
+      {
+        "name": "version",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "applied_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "version"
+        ]
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "table": "service_categories",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR(80)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      {
+        "type": "UniqueConstraint",
+        "name": null,
+        "columns": [
+          "name"
+        ]
+      },
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "table": "users",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "username",
+        "type": "VARCHAR(20)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "email",
+        "type": "VARCHAR(254)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "phone",
+        "type": "VARCHAR(11)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "password_hash",
+        "type": "VARCHAR(255)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "role",
+        "type": "VARCHAR(16)",
+        "nullable": false,
+        "primary_key": false,
+        "default": "user",
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "active",
+        "type": "BOOL",
+        "nullable": false,
+        "primary_key": false,
+        "default": "1",
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      },
+      {
+        "type": "UniqueConstraint",
+        "name": null,
+        "columns": [
+          "email"
+        ]
+      },
+      {
+        "type": "UniqueConstraint",
+        "name": null,
+        "columns": [
+          "username"
+        ]
+      },
+      {
+        "type": "UniqueConstraint",
+        "name": null,
+        "columns": [
+          "phone"
+        ]
+      },
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFAC690>, name='ck_user_role', table=Table('users', MetaData(), Column('id', Integer(), table=<users>, primary_key=True, nullable=False), Column('username', String(length=20), table=<users>, nullable=False), Column('email', String(length=254), table=<users>, nullable=False), Column('phone', String(length=11), table=<users>, nullable=False), Column('password_hash', String(length=255), table=<users>, nullable=False), Column('role', String(length=16), table=<users>, nullable=False, default=ScalarElementColumnDefault('user'), server_default=DefaultClause('user', for_update=False)), Column('active', Boolean(), table=<users>, nullable=False, default=ScalarElementColumnDefault(True), server_default=DefaultClause(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CF7FF50>, for_update=False)), Column('created_at', DATETIME(fsp=6), table=<users>, nullable=False, default=CallableColumnDefault(<function utc_now at 0x000001EC7CF8AFC0>)), schema=None))"
+    ],
+    "indexes": []
+  },
+  {
+    "table": "service_items",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "category_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": [
+          "service_categories.id"
+        ]
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR(100)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "active",
+        "type": "BOOL",
+        "nullable": false,
+        "primary_key": false,
+        "default": "1",
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      {
+        "type": "ForeignKeyConstraint",
+        "name": null,
+        "columns": [
+          "category_id"
+        ]
+      },
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      }
+    ],
+    "indexes": [
+      {
+        "name": "ix_service_items_category_id",
+        "columns": [
+          "category_id"
+        ],
+        "unique": false
+      }
+    ]
+  },
+  {
+    "table": "booking_slots",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "service_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": [
+          "service_items.id"
+        ]
+      },
+      {
+        "name": "starts_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "ends_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "capacity",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "active",
+        "type": "BOOL",
+        "nullable": false,
+        "primary_key": false,
+        "default": "1",
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFD5090>, name='ck_slot_capacity', table=Table('booking_slots', MetaData(), Column('id', Integer(), table=<booking_slots>, primary_key=True, nullable=False), Column('service_id', Integer(), ForeignKey('service_items.id'), table=<booking_slots>, nullable=False), Column('starts_at', DATETIME(fsp=6), table=<booking_slots>, nullable=False), Column('ends_at', DATETIME(fsp=6), table=<booking_slots>, nullable=False), Column('capacity', Integer(), table=<booking_slots>, nullable=False), Column('active', Boolean(), table=<booking_slots>, nullable=False, default=ScalarElementColumnDefault(True), server_default=DefaultClause(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFD4990>, for_update=False)), schema=None))",
+      {
+        "type": "ForeignKeyConstraint",
+        "name": null,
+        "columns": [
+          "service_id"
+        ]
+      },
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      },
+      {
+        "type": "UniqueConstraint",
+        "name": "uq_service_slot_time",
+        "columns": [
+          "service_id",
+          "starts_at",
+          "ends_at"
+        ]
+      },
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFD5050>, name='ck_slot_time_range', table=Table('booking_slots', MetaData(), Column('id', Integer(), table=<booking_slots>, primary_key=True, nullable=False), Column('service_id', Integer(), ForeignKey('service_items.id'), table=<booking_slots>, nullable=False), Column('starts_at', DATETIME(fsp=6), table=<booking_slots>, nullable=False), Column('ends_at', DATETIME(fsp=6), table=<booking_slots>, nullable=False), Column('capacity', Integer(), table=<booking_slots>, nullable=False), Column('active', Boolean(), table=<booking_slots>, nullable=False, default=ScalarElementColumnDefault(True), server_default=DefaultClause(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFD4990>, for_update=False)), schema=None))"
+    ],
+    "indexes": [
+      {
+        "name": "ix_slot_service_start",
+        "columns": [
+          "service_id",
+          "starts_at"
+        ],
+        "unique": false
+      }
+    ]
+  },
+  {
+    "table": "booking_records",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "user_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": [
+          "users.id"
+        ]
+      },
+      {
+        "name": "slot_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": [
+          "booking_slots.id"
+        ]
+      },
+      {
+        "name": "status",
+        "type": "VARCHAR(16)",
+        "nullable": false,
+        "primary_key": false,
+        "default": "pending",
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "contact_name",
+        "type": "VARCHAR(255)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "contact_phone",
+        "type": "VARCHAR(11)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "notes",
+        "type": "VARCHAR(500)",
+        "nullable": false,
+        "primary_key": false,
+        "default": "",
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "request_key",
+        "type": "VARCHAR(64) COLLATE ascii_bin",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "request_hash",
+        "type": "VARCHAR(64) COLLATE ascii_bin",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "active_user_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "primary_key": false,
+        "default": null,
+        "computed": "CASE WHEN status IN ('pending','confirmed','completed') THEN user_id ELSE NULL END",
+        "foreign_keys": []
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFE1650>, name='ck_booking_status', table=Table('booking_records', MetaData(), Column('id', Integer(), table=<booking_records>, primary_key=True, nullable=False), Column('user_id', Integer(), ForeignKey('users.id'), table=<booking_records>, nullable=False), Column('slot_id', Integer(), ForeignKey('booking_slots.id'), table=<booking_records>, nullable=False), Column('status', String(length=16), table=<booking_records>, nullable=False, default=ScalarElementColumnDefault('pending'), server_default=DefaultClause('pending', for_update=False)), Column('contact_name', String(length=255), table=<booking_records>, nullable=False), Column('contact_phone', String(length=11), table=<booking_records>, nullable=False), Column('notes', String(length=500), table=<booking_records>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('request_key', String(length=64, collation='ascii_bin'), table=<booking_records>, nullable=False), Column('request_hash', String(length=64, collation='ascii_bin'), table=<booking_records>, nullable=False), Column('active_user_id', Integer(), table=<booking_records>, server_default=Computed(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFE0890>, persisted=True)), Column('created_at', DATETIME(fsp=6), table=<booking_records>, nullable=False, default=CallableColumnDefault(<function utc_now at 0x000001EC7CFDC9A0>)), schema=None))",
+      {
+        "type": "UniqueConstraint",
+        "name": "uq_active_user_slot",
+        "columns": [
+          "slot_id",
+          "active_user_id"
+        ]
+      },
+      {
+        "type": "ForeignKeyConstraint",
+        "name": null,
+        "columns": [
+          "user_id"
+        ]
+      },
+      {
+        "type": "ForeignKeyConstraint",
+        "name": null,
+        "columns": [
+          "slot_id"
+        ]
+      },
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFE1490>, name='ck_request_key_length', table=Table('booking_records', MetaData(), Column('id', Integer(), table=<booking_records>, primary_key=True, nullable=False), Column('user_id', Integer(), ForeignKey('users.id'), table=<booking_records>, nullable=False), Column('slot_id', Integer(), ForeignKey('booking_slots.id'), table=<booking_records>, nullable=False), Column('status', String(length=16), table=<booking_records>, nullable=False, default=ScalarElementColumnDefault('pending'), server_default=DefaultClause('pending', for_update=False)), Column('contact_name', String(length=255), table=<booking_records>, nullable=False), Column('contact_phone', String(length=11), table=<booking_records>, nullable=False), Column('notes', String(length=500), table=<booking_records>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('request_key', String(length=64, collation='ascii_bin'), table=<booking_records>, nullable=False), Column('request_hash', String(length=64, collation='ascii_bin'), table=<booking_records>, nullable=False), Column('active_user_id', Integer(), table=<booking_records>, server_default=Computed(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7CFE0890>, persisted=True)), Column('created_at', DATETIME(fsp=6), table=<booking_records>, nullable=False, default=CallableColumnDefault(<function utc_now at 0x000001EC7CFDC9A0>)), schema=None))",
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      },
+      {
+        "type": "UniqueConstraint",
+        "name": "uq_user_request",
+        "columns": [
+          "user_id",
+          "request_key"
+        ]
+      }
+    ],
+    "indexes": [
+      {
+        "name": "ix_booking_slot_status",
+        "columns": [
+          "slot_id",
+          "status"
+        ],
+        "unique": false
+      },
+      {
+        "name": "ix_booking_user_created",
+        "columns": [
+          "user_id",
+          "created_at"
+        ],
+        "unique": false
+      }
+    ]
+  },
+  {
+    "table": "review_invitations",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "booking_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": [
+          "booking_records.id"
+        ]
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      {
+        "type": "UniqueConstraint",
+        "name": null,
+        "columns": [
+          "booking_id"
+        ]
+      },
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      },
+      {
+        "type": "ForeignKeyConstraint",
+        "name": null,
+        "columns": [
+          "booking_id"
+        ]
+      }
+    ],
+    "indexes": []
+  },
+  {
+    "table": "reviews",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": true,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "invitation_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": [
+          "review_invitations.id"
+        ]
+      },
+      {
+        "name": "score",
+        "type": "INTEGER",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "content",
+        "type": "VARCHAR(500)",
+        "nullable": false,
+        "primary_key": false,
+        "default": "",
+        "computed": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "nullable": false,
+        "primary_key": false,
+        "default": null,
+        "computed": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      {
+        "type": "PrimaryKeyConstraint",
+        "name": null,
+        "columns": [
+          "id"
+        ]
+      },
+      {
+        "type": "ForeignKeyConstraint",
+        "name": null,
+        "columns": [
+          "invitation_id"
+        ]
+      },
+      {
+        "type": "UniqueConstraint",
+        "name": null,
+        "columns": [
+          "invitation_id"
+        ]
+      },
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001EC7D003B50>, name='ck_review_score', table=Table('reviews', MetaData(), Column('id', Integer(), table=<reviews>, primary_key=True, nullable=False), Column('invitation_id', Integer(), ForeignKey('review_invitations.id'), table=<reviews>, nullable=False), Column('score', Integer(), table=<reviews>, nullable=False), Column('content', String(length=500), table=<reviews>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('created_at', DATETIME(fsp=6), table=<reviews>, nullable=False, default=CallableColumnDefault(<function utc_now at 0x000001EC7CFDFC40>)), schema=None))"
+    ],
+    "indexes": []
+  }
+]
