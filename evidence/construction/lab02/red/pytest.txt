@@ -1,0 +1,2908 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\软件构造\community-service-platform\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\软件构造\community-service-platform
+configfile: pyproject.toml
+plugins: locust-2.47.0, cov-7.1.0
+collecting ... collected 99 items
+
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-01] FAILED [  1%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-02] FAILED [  2%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-03] FAILED [  3%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-04] FAILED [  4%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-05] FAILED [  5%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-06] FAILED [  6%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-07] FAILED [  7%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-08] FAILED [  8%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-09] FAILED [  9%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-10] FAILED [ 10%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-11] FAILED [ 11%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-12] FAILED [ 12%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-13] FAILED [ 13%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-14] FAILED [ 14%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-15] FAILED [ 15%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-16] FAILED [ 16%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-17] FAILED [ 17%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-18] FAILED [ 18%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-19] FAILED [ 19%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-20] FAILED [ 20%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-21] FAILED [ 21%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-22] FAILED [ 22%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-23] FAILED [ 23%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-24] FAILED [ 24%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-25] FAILED [ 25%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-26] FAILED [ 26%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-27] FAILED [ 27%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-28] FAILED [ 28%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-29] FAILED [ 29%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-30] FAILED [ 30%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-31] FAILED [ 31%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-32] FAILED [ 32%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-33] FAILED [ 33%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-34] FAILED [ 34%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-35] FAILED [ 35%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-36] FAILED [ 36%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-37] FAILED [ 37%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-38] FAILED [ 38%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-39] FAILED [ 39%]
+tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-40] FAILED [ 40%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-01] FAILED        [ 41%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-02] FAILED        [ 42%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-03] FAILED        [ 43%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-04] FAILED        [ 44%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-05] FAILED        [ 45%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-06] FAILED        [ 46%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-07] FAILED        [ 47%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-08] FAILED        [ 48%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-09] FAILED        [ 49%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-10] FAILED        [ 50%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-11] FAILED        [ 51%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-12] FAILED        [ 52%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-13] FAILED        [ 53%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-14] FAILED        [ 54%]
+tests/unit/test_booking.py::test_capacity_contract[CAP-15] FAILED        [ 55%]
+tests/unit/test_booking.py::test_status_occupancy[pending-1] FAILED      [ 56%]
+tests/unit/test_booking.py::test_status_occupancy[confirmed-1] FAILED    [ 57%]
+tests/unit/test_booking.py::test_status_occupancy[completed-1] FAILED    [ 58%]
+tests/unit/test_booking.py::test_status_occupancy[cancelled-0] FAILED    [ 59%]
+tests/unit/test_booking.py::test_status_occupancy[rejected-0] FAILED     [ 60%]
+tests/unit/test_booking.py::test_other_slot_does_not_consume_this_slot FAILED [ 61%]
+tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[records0] FAILED [ 62%]
+tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[records1] FAILED [ 63%]
+tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[None] FAILED [ 64%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-pending] FAILED [ 65%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-confirmed] FAILED [ 66%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-completed] FAILED [ 67%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-cancelled] FAILED [ 68%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-rejected] FAILED [ 69%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-pending] FAILED [ 70%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-confirmed] FAILED [ 71%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-completed] FAILED [ 72%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-cancelled] FAILED [ 73%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-rejected] FAILED [ 74%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-pending] FAILED [ 75%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-confirmed] FAILED [ 76%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-completed] FAILED [ 77%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-cancelled] FAILED [ 78%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-rejected] FAILED [ 79%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-pending] FAILED [ 80%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-confirmed] FAILED [ 81%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-completed] FAILED [ 82%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-cancelled] FAILED [ 83%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-rejected] FAILED [ 84%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-pending] FAILED [ 85%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-confirmed] FAILED [ 86%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-completed] FAILED [ 87%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-cancelled] FAILED [ 88%]
+tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-rejected] FAILED [ 89%]
+tests/unit/test_booking.py::test_owner_cancels_before_start[pending] FAILED [ 90%]
+tests/unit/test_booking.py::test_owner_cancels_before_start[confirmed] FAILED [ 91%]
+tests/unit/test_booking.py::test_user_cancellation_at_or_after_start_is_rejected[delta0] FAILED [ 92%]
+tests/unit/test_booking.py::test_user_cancellation_at_or_after_start_is_rejected[delta1] FAILED [ 93%]
+tests/unit/test_booking.py::test_cancelling_someone_elses_record_is_forbidden FAILED [ 94%]
+tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[confirmed] FAILED [ 95%]
+tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[completed] FAILED [ 96%]
+tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[rejected] FAILED [ 97%]
+tests/unit/test_booking.py::test_completion_before_start_is_rejected FAILED [ 98%]
+tests/unit/test_booking.py::test_completion_keeps_capacity_consumed FAILED [100%]
+
+================================== FAILURES ===================================
+_______________ test_booking_equivalence_and_boundaries[BB-01] ________________
+
+case_id = 'BB-01', description = '有效类/合法基准', changes = {}, error = None
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+                validate_booking(**inputs)
+            assert caught.value.code == error
+        else:
+>           decision = validate_booking(**inputs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-02] ________________
+
+case_id = 'BB-02', description = '无效类/未登录', changes = {'actor': None}
+error = 'LOGIN_REQUIRED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = None, service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-03] ________________
+
+case_id = 'BB-03', description = '无效类/账号停用'
+changes = {'actor': {'active': False}}, error = 'ACCOUNT_DISABLED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=False)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-04] ________________
+
+case_id = 'BB-04', description = '无效类/服务不存在', changes = {'service': None}
+error = 'SERVICE_UNAVAILABLE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True), service = None
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-05] ________________
+
+case_id = 'BB-05', description = '无效类/服务下架'
+changes = {'service': {'active': False}}, error = 'SERVICE_UNAVAILABLE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=False)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-06] ________________
+
+case_id = 'BB-06', description = '无效类/时段不存在', changes = {'slot': None}
+error = 'SLOT_UNAVAILABLE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True), slot = None
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-07] ________________
+
+case_id = 'BB-07', description = '无效类/时段停用'
+changes = {'slot': {'active': False}}, error = 'SLOT_UNAVAILABLE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....e.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=False)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-08] ________________
+
+case_id = 'BB-08', description = '无效类/时段不属于服务'
+changes = {'slot': {'service_id': 2}}, error = 'SLOT_SERVICE_MISMATCH'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=2, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-09] ________________
+
+case_id = 'BB-09', description = '时间边界/开始前1微秒'
+changes = {'now': datetime.datetime(2026, 11, 27, 15, 59, 59, 999999, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))}
+error = None
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+                validate_booking(**inputs)
+            assert caught.value.code == error
+        else:
+>           decision = validate_booking(**inputs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 59, 59, 999999, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-10] ________________
+
+case_id = 'BB-10', description = '时间边界/恰好开始'
+changes = {'now': datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))}
+error = 'SLOT_STARTED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-11] ________________
+
+case_id = 'BB-11', description = '时间边界/开始后1微秒'
+changes = {'now': datetime.datetime(2026, 11, 27, 16, 0, 0, 1, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))}
+error = 'SLOT_STARTED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 16, 0, 0, 1, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-12] ________________
+
+case_id = 'BB-12', description = '无效类/已过期'
+changes = {'now': datetime.datetime(2026, 11, 27, 18, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))}
+error = 'SLOT_STARTED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 18, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-13] ________________
+
+case_id = 'BB-13', description = '容量边界/零容量', changes = {'slot': {'capacity': 0}}
+error = 'SLOT_FULL'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=0, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-14] ________________
+
+case_id = 'BB-14', description = '容量边界/剩一名额'
+changes = {'slot': {'capacity': 1}}, error = None
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+                validate_booking(**inputs)
+            assert caught.value.code == error
+        else:
+>           decision = validate_booking(**inputs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=1, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-15] ________________
+
+case_id = 'BB-15', description = '容量边界/恰好满额'
+changes = {'slot': {'capacity': 1}, 'records': [(2, 'pending')]}
+error = 'SLOT_FULL'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=1, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=2, slot_id=10, status=<Status.PENDING: 'pending'>),)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-16] ________________
+
+case_id = 'BB-16', description = '无效类/负容量', changes = {'slot': {'capacity': -1}}
+error = 'INVALID_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....e.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=-1, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-17] ________________
+
+case_id = 'BB-17', description = '无效类/布尔容量'
+changes = {'slot': {'capacity': True}}, error = 'INVALID_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=True, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-18] ________________
+
+case_id = 'BB-18', description = '无效类/重复待处理'
+changes = {'records': [(1, 'pending')]}, error = 'DUPLICATE_BOOKING'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>),)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-19] ________________
+
+case_id = 'BB-19', description = '无效类/重复已确认'
+changes = {'records': [(1, 'confirmed')]}, error = 'DUPLICATE_BOOKING'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>),)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-20] ________________
+
+case_id = 'BB-20', description = '无效类/完成仍消耗'
+changes = {'slot': {'capacity': 1}, 'records': [(2, 'completed')]}
+error = 'SLOT_FULL'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=1, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=2, slot_id=10, status=<Status.COMPLETED: 'completed'>),)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-21] ________________
+
+case_id = 'BB-21', description = '有效类/取消后可重约'
+changes = {'records': [(1, 'cancelled')]}, error = None
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+                validate_booking(**inputs)
+            assert caught.value.code == error
+        else:
+>           decision = validate_booking(**inputs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CANCELLED: 'cancelled'>),)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-22] ________________
+
+case_id = 'BB-22', description = '有效类/拒绝后可重约'
+changes = {'records': [(1, 'rejected')]}, error = None
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+                validate_booking(**inputs)
+            assert caught.value.code == error
+        else:
+>           decision = validate_booking(**inputs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.REJECTED: 'rejected'>),)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-23] ________________
+
+case_id = 'BB-23', description = '无效类/缺联系人'
+changes = {'contact': {'name': '  '}}, error = 'CONTACT_REQUIRED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='  ', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-24] ________________
+
+case_id = 'BB-24', description = '无效类/缺手机号'
+changes = {'contact': {'phone': ''}}, error = 'INVALID_PHONE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-25] ________________
+
+case_id = 'BB-25', description = '手机号边界/10位'
+changes = {'contact': {'phone': '1380013800'}}, error = 'INVALID_PHONE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='1380013800', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-26] ________________
+
+case_id = 'BB-26', description = '手机号边界/12位'
+changes = {'contact': {'phone': '138001380000'}}, error = 'INVALID_PHONE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='138001380000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-27] ________________
+
+case_id = 'BB-27', description = '无效类/错误手机号段'
+changes = {'contact': {'phone': '12800138000'}}, error = 'INVALID_PHONE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='12800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-28] ________________
+
+case_id = 'BB-28', description = '备注边界/500字符'
+changes = {'contact': {'notes': '测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测...测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测'}}
+error = None
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+                validate_booking(**inputs)
+            assert caught.value.code == error
+        else:
+>           decision = validate_booking(**inputs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测...测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测')
+records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-29] ________________
+
+case_id = 'BB-29', description = '备注边界/501字符'
+changes = {'contact': {'notes': '测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测...测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测'}}
+error = 'NOTES_TOO_LONG'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测...测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测测')
+records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-30] ________________
+
+case_id = 'BB-30', description = '有效类/联系人首尾空白'
+changes = {'contact': {'name': ' 测试用户 ', 'phone': ' 13800138000 '}}
+error = None
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+                validate_booking(**inputs)
+            assert caught.value.code == error
+        else:
+>           decision = validate_booking(**inputs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name=' 测试用户 ', phone=' 13800138000 ', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-31] ________________
+
+case_id = 'BB-31', description = '无效类/文本控制字符'
+changes = {'contact': {'notes': '备注\x00'}}, error = 'INVALID_TEXT'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='备注\x00')
+records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-32] ________________
+
+case_id = 'BB-32', description = '无效类/非字符串联系人'
+changes = {'contact': {'name': 12}}, error = 'CONTACT_REQUIRED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name=12, phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-33] ________________
+
+case_id = 'BB-33', description = '无效类/无时区时钟'
+changes = {'now': datetime.datetime(2026, 11, 27, 15, 0)}
+error = 'INVALID_TIME'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0)
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-34] ________________
+
+case_id = 'BB-34', description = '无效类/起止相等'
+changes = {'slot': {'ends_at': datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))}}
+error = 'INVALID_TIME_RANGE'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-35] ________________
+
+case_id = 'BB-35', description = '无效类/占用超过容量'
+changes = {'slot': {'capacity': 1}, 'records': [(2, 'pending'), (3, 'completed')]}
+error = 'INCONSISTENT_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=1, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=2, slot_id=10, status=<Status.PENDING: 'pending'>), Reservation(reservation_id=2, user_id=3, slot_id=10, status=<Status.COMPLETED: 'completed'>))
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-36] ________________
+
+case_id = 'BB-36', description = '无效类/重复已完成'
+changes = {'records': [(1, 'completed')]}, error = 'DUPLICATE_BOOKING'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes='')
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.COMPLETED: 'completed'>),)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-37] ________________
+
+case_id = 'BB-37', description = '无效类/缺整个联系对象', changes = {'contact': None}
+error = 'CONTACT_REQUIRED'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = None, records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-38] ________________
+
+case_id = 'BB-38', description = '无效类/非法用户ID'
+changes = {'actor': {'user_id': 0}}, error = 'INVALID_ACTOR'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=0, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-39] ________________
+
+case_id = 'BB-39', description = '无效类/未知角色'
+changes = {'actor': {'role': 'root'}}, error = 'INVALID_ACTOR'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role='root', active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=''), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________ test_booking_equivalence_and_boundaries[BB-40] ________________
+
+case_id = 'BB-40', description = '无效类/非字符串备注'
+changes = {'contact': {'notes': None}}, error = 'INVALID_TEXT'
+
+    @pytest.mark.parametrize("case_id,description,changes,error", BOOKING_CASES, ids=[case[0] for case in BOOKING_CASES])
+    def test_booking_equivalence_and_boundaries(case_id, description, changes, error):
+        inputs = baseline(changes)
+        before = repr(inputs)
+        if error:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_booking(**inputs)
+
+tests\unit\test_booking.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+service = Service(service_id=1, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+contact = Contact(name='测试用户', phone='13800138000', notes=None), records = ()
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_booking(actor, service, slot, contact, records, now):
+        """无副作用地校验预约，返回一个名额的决策，不写数据库。"""
+>       raise NotImplementedError("booking behavior not implemented yet")
+E       NotImplementedError: booking behavior not implemented yet
+
+app\domain\booking.py:91: NotImplementedError
+_______________________ test_capacity_contract[CAP-01] ________________________
+
+case_id = 'CAP-01', capacity = 2, occupied = 0, expected = 2
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+                validate_capacity(capacity, occupied)
+            assert caught.value.code == expected
+        else:
+>           assert validate_capacity(capacity, occupied) == expected
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:50: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 2, occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-02] ________________________
+
+case_id = 'CAP-02', capacity = 1, occupied = 0, expected = 1
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+                validate_capacity(capacity, occupied)
+            assert caught.value.code == expected
+        else:
+>           assert validate_capacity(capacity, occupied) == expected
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:50: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 1, occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-03] ________________________
+
+case_id = 'CAP-03', capacity = 1, occupied = 1, expected = 'SLOT_FULL'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 1, occupied = 1
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-04] ________________________
+
+case_id = 'CAP-04', capacity = 0, occupied = 0, expected = 'SLOT_FULL'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 0, occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-05] ________________________
+
+case_id = 'CAP-05', capacity = -1, occupied = 0, expected = 'INVALID_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = -1, occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-06] ________________________
+
+case_id = 'CAP-06', capacity = True, occupied = 0, expected = 'INVALID_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = True, occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-07] ________________________
+
+case_id = 'CAP-07', capacity = 1.5, occupied = 0, expected = 'INVALID_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 1.5, occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-08] ________________________
+
+case_id = 'CAP-08', capacity = '2', occupied = 0, expected = 'INVALID_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = '2', occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-09] ________________________
+
+case_id = 'CAP-09', capacity = 2, occupied = -1, expected = 'INVALID_OCCUPANCY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 2, occupied = -1
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-10] ________________________
+
+case_id = 'CAP-10', capacity = 2, occupied = True
+expected = 'INVALID_OCCUPANCY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 2, occupied = True
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-11] ________________________
+
+case_id = 'CAP-11', capacity = 2, occupied = '1', expected = 'INVALID_OCCUPANCY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 2, occupied = '1'
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-12] ________________________
+
+case_id = 'CAP-12', capacity = 2, occupied = 3
+expected = 'INCONSISTENT_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 2, occupied = 3
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-13] ________________________
+
+case_id = 'CAP-13', capacity = 1000000000, occupied = 999999999, expected = 1
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+                validate_capacity(capacity, occupied)
+            assert caught.value.code == expected
+        else:
+>           assert validate_capacity(capacity, occupied) == expected
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:50: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 1000000000, occupied = 999999999
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-14] ________________________
+
+case_id = 'CAP-14', capacity = None, occupied = 0, expected = 'INVALID_CAPACITY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = None, occupied = 0
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+_______________________ test_capacity_contract[CAP-15] ________________________
+
+case_id = 'CAP-15', capacity = 2, occupied = None
+expected = 'INVALID_OCCUPANCY'
+
+    @pytest.mark.parametrize("case_id,capacity,occupied,expected", CAPACITY_CASES, ids=[case[0] for case in CAPACITY_CASES])
+    def test_capacity_contract(case_id, capacity, occupied, expected):
+        if isinstance(expected, str):
+            with pytest.raises(RuleViolation) as caught:
+>               validate_capacity(capacity, occupied)
+
+tests\unit\test_booking.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+capacity = 2, occupied = None
+
+    def validate_capacity(capacity, occupied):
+        """返回提交前剩余容量；无空位或非法容量抛RuleViolation。"""
+>       raise NotImplementedError("capacity behavior not implemented yet")
+E       NotImplementedError: capacity behavior not implemented yet
+
+app\domain\booking.py:81: NotImplementedError
+______________________ test_status_occupancy[pending-1] _______________________
+
+status = <Status.PENDING: 'pending'>, expected = 1
+
+    @pytest.mark.parametrize("status,expected", [(Status.PENDING, 1), (Status.CONFIRMED, 1), (Status.COMPLETED, 1),
+                                               (Status.CANCELLED, 0), (Status.REJECTED, 0)])
+    def test_status_occupancy(status, expected):
+>       assert count_occupied((Reservation(1, 1, 10, status),), 10) == expected
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>),)
+slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+_____________________ test_status_occupancy[confirmed-1] ______________________
+
+status = <Status.CONFIRMED: 'confirmed'>, expected = 1
+
+    @pytest.mark.parametrize("status,expected", [(Status.PENDING, 1), (Status.CONFIRMED, 1), (Status.COMPLETED, 1),
+                                               (Status.CANCELLED, 0), (Status.REJECTED, 0)])
+    def test_status_occupancy(status, expected):
+>       assert count_occupied((Reservation(1, 1, 10, status),), 10) == expected
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>),)
+slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+_____________________ test_status_occupancy[completed-1] ______________________
+
+status = <Status.COMPLETED: 'completed'>, expected = 1
+
+    @pytest.mark.parametrize("status,expected", [(Status.PENDING, 1), (Status.CONFIRMED, 1), (Status.COMPLETED, 1),
+                                               (Status.CANCELLED, 0), (Status.REJECTED, 0)])
+    def test_status_occupancy(status, expected):
+>       assert count_occupied((Reservation(1, 1, 10, status),), 10) == expected
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.COMPLETED: 'completed'>),)
+slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+_____________________ test_status_occupancy[cancelled-0] ______________________
+
+status = <Status.CANCELLED: 'cancelled'>, expected = 0
+
+    @pytest.mark.parametrize("status,expected", [(Status.PENDING, 1), (Status.CONFIRMED, 1), (Status.COMPLETED, 1),
+                                               (Status.CANCELLED, 0), (Status.REJECTED, 0)])
+    def test_status_occupancy(status, expected):
+>       assert count_occupied((Reservation(1, 1, 10, status),), 10) == expected
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CANCELLED: 'cancelled'>),)
+slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+______________________ test_status_occupancy[rejected-0] ______________________
+
+status = <Status.REJECTED: 'rejected'>, expected = 0
+
+    @pytest.mark.parametrize("status,expected", [(Status.PENDING, 1), (Status.CONFIRMED, 1), (Status.COMPLETED, 1),
+                                               (Status.CANCELLED, 0), (Status.REJECTED, 0)])
+    def test_status_occupancy(status, expected):
+>       assert count_occupied((Reservation(1, 1, 10, status),), 10) == expected
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.REJECTED: 'rejected'>),)
+slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+_________________ test_other_slot_does_not_consume_this_slot __________________
+
+    def test_other_slot_does_not_consume_this_slot():
+>       assert count_occupied((Reservation(1, 1, 20, Status.COMPLETED),), 10) == 0
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=20, status=<Status.COMPLETED: 'completed'>),)
+slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+_________________ test_corrupt_snapshot_is_rejected[records0] _________________
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status='unknown'),)
+
+    @pytest.mark.parametrize("records", [(Reservation(1, 1, 10, "unknown"),), (object(),), None])
+    def test_corrupt_snapshot_is_rejected(records):
+        with pytest.raises(RuleViolation) as caught:
+>           count_occupied(records, 10)
+
+tests\unit\test_booking.py:66: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (Reservation(reservation_id=1, user_id=1, slot_id=10, status='unknown'),)
+slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+_________________ test_corrupt_snapshot_is_rejected[records1] _________________
+
+records = (<object object at 0x00000223BE4D6BA0>,)
+
+    @pytest.mark.parametrize("records", [(Reservation(1, 1, 10, "unknown"),), (object(),), None])
+    def test_corrupt_snapshot_is_rejected(records):
+        with pytest.raises(RuleViolation) as caught:
+>           count_occupied(records, 10)
+
+tests\unit\test_booking.py:66: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = (<object object at 0x00000223BE4D6BA0>,), slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+___________________ test_corrupt_snapshot_is_rejected[None] ___________________
+
+records = None
+
+    @pytest.mark.parametrize("records", [(Reservation(1, 1, 10, "unknown"),), (object(),), None])
+    def test_corrupt_snapshot_is_rejected(records):
+        with pytest.raises(RuleViolation) as caught:
+>           count_occupied(records, 10)
+
+tests\unit\test_booking.py:66: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = None, slot_id = 10
+
+    def count_occupied(records, slot_id):
+        """计算待处理、已确认、已完成的消耗名额。"""
+>       raise NotImplementedError("occupancy behavior not implemented yet")
+E       NotImplementedError: occupancy behavior not implemented yet
+
+app\domain\booking.py:86: NotImplementedError
+_____________ test_admin_state_transition_matrix[pending-pending] _____________
+
+source = <Status.PENDING: 'pending'>, target = <Status.PENDING: 'pending'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.PENDING: 'pending'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[pending-confirmed] ____________
+
+source = <Status.CONFIRMED: 'confirmed'>, target = <Status.PENDING: 'pending'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.PENDING: 'pending'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[pending-completed] ____________
+
+source = <Status.COMPLETED: 'completed'>, target = <Status.PENDING: 'pending'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.COMPLETED: 'completed'>)
+target = <Status.PENDING: 'pending'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[pending-cancelled] ____________
+
+source = <Status.CANCELLED: 'cancelled'>, target = <Status.PENDING: 'pending'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CANCELLED: 'cancelled'>)
+target = <Status.PENDING: 'pending'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[pending-rejected] _____________
+
+source = <Status.REJECTED: 'rejected'>, target = <Status.PENDING: 'pending'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.REJECTED: 'rejected'>)
+target = <Status.PENDING: 'pending'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[confirmed-pending] ____________
+
+source = <Status.PENDING: 'pending'>, target = <Status.CONFIRMED: 'confirmed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+                validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+            assert caught.value.code == "INVALID_TRANSITION"
+        else:
+>           decision = validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.CONFIRMED: 'confirmed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[confirmed-confirmed] ___________
+
+source = <Status.CONFIRMED: 'confirmed'>
+target = <Status.CONFIRMED: 'confirmed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.CONFIRMED: 'confirmed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[confirmed-completed] ___________
+
+source = <Status.COMPLETED: 'completed'>
+target = <Status.CONFIRMED: 'confirmed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.COMPLETED: 'completed'>)
+target = <Status.CONFIRMED: 'confirmed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[confirmed-cancelled] ___________
+
+source = <Status.CANCELLED: 'cancelled'>
+target = <Status.CONFIRMED: 'confirmed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CANCELLED: 'cancelled'>)
+target = <Status.CONFIRMED: 'confirmed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[confirmed-rejected] ____________
+
+source = <Status.REJECTED: 'rejected'>, target = <Status.CONFIRMED: 'confirmed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.REJECTED: 'rejected'>)
+target = <Status.CONFIRMED: 'confirmed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[completed-pending] ____________
+
+source = <Status.PENDING: 'pending'>, target = <Status.COMPLETED: 'completed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[completed-confirmed] ___________
+
+source = <Status.CONFIRMED: 'confirmed'>
+target = <Status.COMPLETED: 'completed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+                validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+            assert caught.value.code == "INVALID_TRANSITION"
+        else:
+>           decision = validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[completed-completed] ___________
+
+source = <Status.COMPLETED: 'completed'>
+target = <Status.COMPLETED: 'completed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.COMPLETED: 'completed'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[completed-cancelled] ___________
+
+source = <Status.CANCELLED: 'cancelled'>
+target = <Status.COMPLETED: 'completed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CANCELLED: 'cancelled'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[completed-rejected] ____________
+
+source = <Status.REJECTED: 'rejected'>, target = <Status.COMPLETED: 'completed'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.REJECTED: 'rejected'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[cancelled-pending] ____________
+
+source = <Status.PENDING: 'pending'>, target = <Status.CANCELLED: 'cancelled'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[cancelled-confirmed] ___________
+
+source = <Status.CONFIRMED: 'confirmed'>
+target = <Status.CANCELLED: 'cancelled'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+                validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+            assert caught.value.code == "INVALID_TRANSITION"
+        else:
+>           decision = validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[cancelled-completed] ___________
+
+source = <Status.COMPLETED: 'completed'>
+target = <Status.CANCELLED: 'cancelled'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.COMPLETED: 'completed'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[cancelled-cancelled] ___________
+
+source = <Status.CANCELLED: 'cancelled'>
+target = <Status.CANCELLED: 'cancelled'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CANCELLED: 'cancelled'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[cancelled-rejected] ____________
+
+source = <Status.REJECTED: 'rejected'>, target = <Status.CANCELLED: 'cancelled'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.REJECTED: 'rejected'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[rejected-pending] _____________
+
+source = <Status.PENDING: 'pending'>, target = <Status.REJECTED: 'rejected'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+                validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+            assert caught.value.code == "INVALID_TRANSITION"
+        else:
+>           decision = validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.REJECTED: 'rejected'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[rejected-confirmed] ____________
+
+source = <Status.CONFIRMED: 'confirmed'>, target = <Status.REJECTED: 'rejected'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.REJECTED: 'rejected'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[rejected-completed] ____________
+
+source = <Status.COMPLETED: 'completed'>, target = <Status.REJECTED: 'rejected'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.COMPLETED: 'completed'>)
+target = <Status.REJECTED: 'rejected'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________ test_admin_state_transition_matrix[rejected-cancelled] ____________
+
+source = <Status.CANCELLED: 'cancelled'>, target = <Status.REJECTED: 'rejected'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CANCELLED: 'cancelled'>)
+target = <Status.REJECTED: 'rejected'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_admin_state_transition_matrix[rejected-rejected] ____________
+
+source = <Status.REJECTED: 'rejected'>, target = <Status.REJECTED: 'rejected'>
+
+    @pytest.mark.parametrize("source", list(Status))
+    @pytest.mark.parametrize("target", list(Status))
+    def test_admin_state_transition_matrix(source, target):
+        allowed = {(Status.PENDING, Status.CONFIRMED), (Status.PENDING, Status.REJECTED),
+                   (Status.CONFIRMED, Status.COMPLETED), (Status.CONFIRMED, Status.CANCELLED)}
+        slot = baseline()["slot"]
+        record = Reservation(1, 1, 10, source)
+        if (source, target) not in allowed:
+            with pytest.raises(RuleViolation) as caught:
+>               validate_transition(record, target, Actor(2, Role.ADMIN), slot, slot.starts_at)
+
+tests\unit\test_booking.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.REJECTED: 'rejected'>)
+target = <Status.REJECTED: 'rejected'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+__________________ test_owner_cancels_before_start[pending] ___________________
+
+source = <Status.PENDING: 'pending'>
+
+    @pytest.mark.parametrize("source", [Status.PENDING, Status.CONFIRMED])
+    def test_owner_cancels_before_start(source):
+>       decision = validate_transition(Reservation(1, 1, 10, source), Status.CANCELLED,
+                                       Actor(1), baseline()["slot"], NOW)
+
+tests\unit\test_booking.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+_________________ test_owner_cancels_before_start[confirmed] __________________
+
+source = <Status.CONFIRMED: 'confirmed'>
+
+    @pytest.mark.parametrize("source", [Status.PENDING, Status.CONFIRMED])
+    def test_owner_cancels_before_start(source):
+>       decision = validate_transition(Reservation(1, 1, 10, source), Status.CANCELLED,
+                                       Actor(1), baseline()["slot"], NOW)
+
+tests\unit\test_booking.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+________ test_user_cancellation_at_or_after_start_is_rejected[delta0] _________
+
+delta = datetime.timedelta(0)
+
+    @pytest.mark.parametrize("delta", [timedelta(0), timedelta(microseconds=1)])
+    def test_user_cancellation_at_or_after_start_is_rejected(delta):
+        slot = baseline()["slot"]
+        with pytest.raises(RuleViolation) as caught:
+>           validate_transition(Reservation(1, 1, 10), Status.CANCELLED, Actor(1), slot, slot.starts_at + delta)
+
+tests\unit\test_booking.py:99: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+________ test_user_cancellation_at_or_after_start_is_rejected[delta1] _________
+
+delta = datetime.timedelta(microseconds=1)
+
+    @pytest.mark.parametrize("delta", [timedelta(0), timedelta(microseconds=1)])
+    def test_user_cancellation_at_or_after_start_is_rejected(delta):
+        slot = baseline()["slot"]
+        with pytest.raises(RuleViolation) as caught:
+>           validate_transition(Reservation(1, 1, 10), Status.CANCELLED, Actor(1), slot, slot.starts_at + delta)
+
+tests\unit\test_booking.py:99: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, 0, 1, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+______________ test_cancelling_someone_elses_record_is_forbidden ______________
+
+    def test_cancelling_someone_elses_record_is_forbidden():
+        with pytest.raises(RuleViolation) as caught:
+>           validate_transition(Reservation(1, 2, 10), Status.CANCELLED, Actor(1), baseline()["slot"], NOW)
+
+tests\unit\test_booking.py:105: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=2, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.CANCELLED: 'cancelled'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_user_cannot_perform_admin_transition[confirmed] _____________
+
+target = <Status.CONFIRMED: 'confirmed'>
+
+    @pytest.mark.parametrize("target", [Status.CONFIRMED, Status.COMPLETED, Status.REJECTED])
+    def test_user_cannot_perform_admin_transition(target):
+        with pytest.raises(RuleViolation) as caught:
+>           validate_transition(Reservation(1, 1, 10), target, Actor(1), baseline()["slot"], NOW)
+
+tests\unit\test_booking.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.CONFIRMED: 'confirmed'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+____________ test_user_cannot_perform_admin_transition[completed] _____________
+
+target = <Status.COMPLETED: 'completed'>
+
+    @pytest.mark.parametrize("target", [Status.CONFIRMED, Status.COMPLETED, Status.REJECTED])
+    def test_user_cannot_perform_admin_transition(target):
+        with pytest.raises(RuleViolation) as caught:
+>           validate_transition(Reservation(1, 1, 10), target, Actor(1), baseline()["slot"], NOW)
+
+tests\unit\test_booking.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+_____________ test_user_cannot_perform_admin_transition[rejected] _____________
+
+target = <Status.REJECTED: 'rejected'>
+
+    @pytest.mark.parametrize("target", [Status.CONFIRMED, Status.COMPLETED, Status.REJECTED])
+    def test_user_cannot_perform_admin_transition(target):
+        with pytest.raises(RuleViolation) as caught:
+>           validate_transition(Reservation(1, 1, 10), target, Actor(1), baseline()["slot"], NOW)
+
+tests\unit\test_booking.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.PENDING: 'pending'>)
+target = <Status.REJECTED: 'rejected'>
+actor = Actor(user_id=1, role=<Role.USER: 'user'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+__________________ test_completion_before_start_is_rejected ___________________
+
+    def test_completion_before_start_is_rejected():
+        with pytest.raises(RuleViolation) as caught:
+>           validate_transition(Reservation(1, 1, 10, Status.CONFIRMED), Status.COMPLETED,
+                                Actor(2, Role.ADMIN), baseline()["slot"], NOW)
+
+tests\unit\test_booking.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 15, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+___________________ test_completion_keeps_capacity_consumed ___________________
+
+    def test_completion_keeps_capacity_consumed():
+        slot = baseline()["slot"]
+        before = Reservation(1, 1, 10, Status.CONFIRMED)
+>       decision = validate_transition(before, Status.COMPLETED, Actor(2, Role.ADMIN), slot, slot.starts_at)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\unit\test_booking.py:126: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+reservation = Reservation(reservation_id=1, user_id=1, slot_id=10, status=<Status.CONFIRMED: 'confirmed'>)
+target = <Status.COMPLETED: 'completed'>
+actor = Actor(user_id=2, role=<Role.ADMIN: 'admin'>, active=True)
+slot = TimeSlot(slot_id=10, service_id=1, starts_at=datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime....me.datetime(2026, 11, 27, 17, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800))), capacity=2, active=True)
+now = datetime.datetime(2026, 11, 27, 16, 0, tzinfo=datetime.timezone(datetime.timedelta(seconds=28800)))
+
+    def validate_transition(reservation, target, actor, slot, now):
+        """校验状态变更并返回效果要求，实际持久化和邀请在后续事务实现。"""
+>       raise NotImplementedError("transition behavior not implemented yet")
+E       NotImplementedError: transition behavior not implemented yet
+
+app\domain\booking.py:96: NotImplementedError
+- generated xml file: D:\软件构造\community-service-platform\evidence\construction\lab02\red\junit.xml -
+=========================== short test summary info ===========================
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-01]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-02]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-03]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-04]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-05]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-06]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-07]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-08]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-09]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-10]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-11]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-12]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-13]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-14]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-15]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-16]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-17]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-18]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-19]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-20]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-21]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-22]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-23]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-24]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-25]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-26]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-27]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-28]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-29]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-30]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-31]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-32]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-33]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-34]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-35]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-36]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-37]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-38]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-39]
+FAILED tests/unit/test_booking.py::test_booking_equivalence_and_boundaries[BB-40]
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-01] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-02] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-03] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-04] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-05] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-06] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-07] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-08] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-09] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-10] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-11] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-12] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-13] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-14] - NotImplem...
+FAILED tests/unit/test_booking.py::test_capacity_contract[CAP-15] - NotImplem...
+FAILED tests/unit/test_booking.py::test_status_occupancy[pending-1] - NotImpl...
+FAILED tests/unit/test_booking.py::test_status_occupancy[confirmed-1] - NotIm...
+FAILED tests/unit/test_booking.py::test_status_occupancy[completed-1] - NotIm...
+FAILED tests/unit/test_booking.py::test_status_occupancy[cancelled-0] - NotIm...
+FAILED tests/unit/test_booking.py::test_status_occupancy[rejected-0] - NotImp...
+FAILED tests/unit/test_booking.py::test_other_slot_does_not_consume_this_slot
+FAILED tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[records0]
+FAILED tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[records1]
+FAILED tests/unit/test_booking.py::test_corrupt_snapshot_is_rejected[None] - ...
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-pending]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-confirmed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-completed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-cancelled]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[pending-rejected]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-pending]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-confirmed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-completed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-cancelled]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[confirmed-rejected]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-pending]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-confirmed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-completed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-cancelled]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[completed-rejected]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-pending]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-confirmed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-completed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-cancelled]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[cancelled-rejected]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-pending]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-confirmed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-completed]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-cancelled]
+FAILED tests/unit/test_booking.py::test_admin_state_transition_matrix[rejected-rejected]
+FAILED tests/unit/test_booking.py::test_owner_cancels_before_start[pending]
+FAILED tests/unit/test_booking.py::test_owner_cancels_before_start[confirmed]
+FAILED tests/unit/test_booking.py::test_user_cancellation_at_or_after_start_is_rejected[delta0]
+FAILED tests/unit/test_booking.py::test_user_cancellation_at_or_after_start_is_rejected[delta1]
+FAILED tests/unit/test_booking.py::test_cancelling_someone_elses_record_is_forbidden
+FAILED tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[confirmed]
+FAILED tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[completed]
+FAILED tests/unit/test_booking.py::test_user_cannot_perform_admin_transition[rejected]
+FAILED tests/unit/test_booking.py::test_completion_before_start_is_rejected
+FAILED tests/unit/test_booking.py::test_completion_keeps_capacity_consumed - ...
+============================= 99 failed in 2.35s ==============================

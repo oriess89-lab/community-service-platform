@@ -82,7 +82,7 @@ MySQL服务已验证运行且握手版本8.0.43，但专用账号权限、建库
 
 ## 2026年11月27日收尾补充
 
-用户已原则验收第一阶段并授权收尾后进入实验二。现有GitHub认证核验有效，账号oriess89-lab具备push权限，Issues启用，未创建验证用的虚假Issue。审计两条完整提交历史、71个唯一blob，无禁止目录或本机密码/令牌命中，.env、.tools、.venv均被忽略。首次正常推送后，本地与远程main均为2ababdc41da3534378a24b28cf7d33a40abb79fd，见evidence/environment/github-sync/20261127-144714.json。
+用户已原则验收第一阶段并授权收尾后进入实验二。现有GitHub认证核验有效，账号oriess89-lab具备push权限，Issues启用，未创建验证用的虚假Issue。审计两条完整提交历史、71个唯一blob，无禁止目录或本机密码/令牌命中，.env、.tools、.venv均被忽略。首次正常推送后，本地与远程main均为2ababdc41da3534378a24b28cf7d33a40abb79fd，见evidence/environment/github-sync/20261127-144731.json。
 
 三套数据库均通过现有账号只读连接、SELECT 1及授权检查，版本8.0.43、utf8mb4；每个账号只获对应库权限，开发账号无DROP，test/perf账号仅在各自库获DROP。六次跨库USE全部被1044拒绝，未执行任何业务写入、建库或密码更改，见evidence/environment/mysql-isolation.json。此前“待认证/待配置”为历史快照，当前已解决，原始证据保留。
 

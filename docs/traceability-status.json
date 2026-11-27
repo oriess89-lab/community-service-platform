@@ -1,7 +1,7 @@
 {
   "C1-5": {
     "status": "本地真实提交及正常远程同步已完成，HEAD一致",
-    "evidence": "evidence/environment/git-history-audit.json;evidence/environment/github-sync/20261127-144714.json"
+    "evidence": "evidence/environment/git-history-audit.json;evidence/environment/github-sync/20261127-144731.json"
   },
   "NFR-TEST-01": {
     "status": "三库连接与权限隔离已验证；业务测试、覆盖率及并发待后续",
