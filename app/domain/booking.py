@@ -160,6 +160,11 @@ def count_occupied(records, slot_id):
     if not _positive_id(slot_id):
         raise RuleViolation("SLOT_UNAVAILABLE")
     snapshot = _snapshot(records)
+    return _count_validated_snapshot(snapshot, slot_id)
+
+
+def _count_validated_snapshot(snapshot, slot_id):
+    """只接收已经验证的快照，避免组合规则重复扫描校验同一批记录。"""
     return sum(record.slot_id == slot_id and record.status in CONSUMING_STATUSES for record in snapshot)
 
 
@@ -177,7 +182,7 @@ def validate_booking(actor, service, slot, contact, records, now):
         raise RuleViolation("SLOT_STARTED")
     _validate_contact(contact)
     snapshot = _snapshot(records)
-    occupied = count_occupied(snapshot, slot.slot_id)
+    occupied = _count_validated_snapshot(snapshot, slot.slot_id)
     remaining = validate_capacity(slot.capacity, occupied)
     if any(record.user_id == actor.user_id and record.slot_id == slot.slot_id
            and record.status in CONSUMING_STATUSES for record in snapshot):

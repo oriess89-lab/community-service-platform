@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("phase", choices=["red", "green", "regression", "review"])
+    parser.add_argument("phase", choices=["red", "green", "refactor", "regression", "review"])
     args = parser.parse_args()
     folder = ROOT / "evidence/construction/lab02" / args.phase
     folder.mkdir(parents=True, exist_ok=False)
