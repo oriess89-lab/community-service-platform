@@ -1,0 +1,31 @@
+{
+  "snapshot_head": "7027d2325f2f8e7c44eeef488b0e9728cf123795",
+  "commits": [
+    {
+      "commit": "7027d2325f2f8e7c44eeef488b0e9728cf123795",
+      "author_time": "2026-11-28T00:56:36+08:00",
+      "subject": "docs: complete stage04 acceptance, formal blackbox and web integration reports with verified evidence"
+    },
+    {
+      "commit": "66956ed6d59b4c9feabee7ac0ac8ccb189cb5228",
+      "author_time": "2026-11-27T20:54:58+08:00",
+      "subject": "test: record 56 real browser cases, network recovery, UI evidence and 208-test regression"
+    },
+    {
+      "commit": "6f09544288b8bc016db1c1ba106e7e08fe14c048",
+      "author_time": "2026-11-27T20:47:15+08:00",
+      "subject": "fix: reject malformed login redirect URLs without raising an internal error (refs #3)"
+    },
+    {
+      "commit": "06720369a012fc2fc9c48a8b4a00efa243b3be73",
+      "author_time": "2026-11-27T20:45:16+08:00",
+      "subject": "test: reproduce malformed login redirect failure and extend catalog integration boundaries"
+    },
+    {
+      "commit": "efb745bfef83620b41f550a578d87c6c24411627",
+      "author_time": "2026-11-27T20:40:16+08:00",
+      "subject": "feat: implement six-module community web UI and guarded admin workflows"
+    }
+  ],
+  "note": "Real snapshot before this record commit; no history rewrite"
+}

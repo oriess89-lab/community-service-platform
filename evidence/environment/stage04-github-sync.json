@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-11-28T00:57:09.820601+08:00",
+  "repository": "oriess89-lab/community-service-platform",
+  "authenticated_account": "oriess89-lab",
+  "issues_enabled": true,
+  "default_branch": "main",
+  "local_commit": "7027d2325f2f8e7c44eeef488b0e9728cf123795",
+  "remote_commit": "7027d2325f2f8e7c44eeef488b0e9728cf123795",
+  "identical": true,
+  "issues_count": 3,
+  "status": "passed"
+}

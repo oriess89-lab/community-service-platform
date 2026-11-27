@@ -68,7 +68,7 @@ Flask-WTF全局CSRF，字段错误宏，后端最终验证，密码哈希；密�
 
 ## 12. GitHub与缺陷
 
-真实增量：efb745b六模块、0672036补充异常复现、6f09544修复Issue #3、66956ed记录浏览器与208项回归；后续证据/报告提交由Git历史记录。Issue #3为内部URL解析问题，保留2失败→修复→回归→关闭；#1/#2仍关闭。真实状态见evidence/defects/stage04-lifecycle.json及github/stage04。网络同步和最终HEAD一致性凭据见evidence/environment/stage04-github-sync.json（同步后保存）；不强推、不伪造历史、不改仓库设置。打包程序会再次核对真实远程HEAD后将最终凭据放入验收包。
+真实增量：efb745b六模块、0672036补充异常复现、6f09544修复Issue #3、66956ed记录浏览器与208项回归、7027d23完成正式报告和集中证据；真实历史快照见evidence/construction/lab04/git-history.json，后续同步凭证提交由Git继续记录。Issue #3保留2失败→修复→回归→真实关闭；#1/#2仍关闭。状态见evidence/defects/stage04-lifecycle.json及github/stage04。已正常推送，Git内公开同步与完整历史审计快照分别是evidence/environment/stage04-github-sync.json、stage04-git-audit.json；最新最终HEAD核对在验收包FINAL-GIT-VERIFICATION.json及本机ignored的local-verification/github-sync/latest.json，避免提交包含自身哈希的逻辑矛盾。不强推、不伪造历史、不改仓库设置。
 
 ## 13. 报告与追踪
 

@@ -68,7 +68,7 @@ python -m venv .venv
 - [契约及事务](docs/lab03-contracts.md)
 - [第三阶段实际测试摘要](docs/lab03-test-summary.md)
 - [正式白盒报告依据](docs/lab03-whitebox-formal.md)
-- [集成测试当前进度](docs/lab03-integration-plan.md)
+- [阶段三集成准备（历史）](docs/lab03-integration-plan.md)
 
 ## 增量与安全约束
 

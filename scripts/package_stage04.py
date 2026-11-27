@@ -72,6 +72,8 @@ def main():
     for name in ("pytest.txt", "junit.xml", "run.json"):
         add("evidence/construction/lab04/runs/20261127-204401-434860-web-boundary-verification/"+name)
     add("evidence/environment/stage04-github-sync.json")
+    add("evidence/environment/stage04-git-audit.json")
+    add("evidence/construction/lab04/git-history.json")
 
     settings = dotenv_values(ROOT / ".env")
     secrets = set()
