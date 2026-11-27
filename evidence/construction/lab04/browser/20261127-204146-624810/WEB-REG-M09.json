@@ -1,0 +1,193 @@
+{
+  "case_id": "WEB-REG-M09",
+  "expected": "去首尾空白后成功且唯一",
+  "started_at": "2026-11-27T20:42:08.782791+08:00",
+  "status": "passed",
+  "before": {
+    "users": 3,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "after": {
+    "users": 4,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "register_post_status": [
+    302
+  ],
+  "network": [
+    {
+      "path": "/auth/register",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/auth/login",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    }
+  ],
+  "page_text": "注册成功，请使用新账号登录。\n你的社区生活小帮手\n欢迎回来。\n把便利，留给日常。\n登录后即可预约服务、查看办理进度，\n也欢迎分享每一次被照顾的感受。\n邻\n里\n登录账号\n还没有账号？免费注册\n用户名\n请输入注册时使用的用户名。\n密码\n登录",
+  "password_hash_verified": true,
+  "original_password_browser_login": true,
+  "screenshot": "screenshots/WEB-REG-M09.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/auth/register",
+      "upstream_status": 200,
+      "response_bytes": 3958,
+      "response_dropped": false,
+      "at": 204562.75
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 200,
+      "response_bytes": 19949,
+      "response_dropped": false,
+      "at": 204562.765
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 200,
+      "response_bytes": 232111,
+      "response_dropped": false,
+      "at": 204562.765
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 200,
+      "response_bytes": 5041,
+      "response_dropped": false,
+      "at": 204562.765
+    },
+    {
+      "method": "POST",
+      "path": "/auth/register",
+      "upstream_status": 302,
+      "response_bytes": 209,
+      "response_dropped": false,
+      "at": 204563.031
+    },
+    {
+      "method": "GET",
+      "path": "/auth/login",
+      "upstream_status": 200,
+      "response_bytes": 2808,
+      "response_dropped": false,
+      "at": 204563.046
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204563.062
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204563.062
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204563.078
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "upstream_status": 302,
+      "response_bytes": 189,
+      "response_dropped": false,
+      "at": 204563.437
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "upstream_status": 200,
+      "response_bytes": 5370,
+      "response_dropped": false,
+      "at": 204563.453
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204563.484
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204563.484
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204563.484
+    }
+  ]
+}

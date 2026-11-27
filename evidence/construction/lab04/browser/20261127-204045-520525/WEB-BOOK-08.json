@@ -1,0 +1,124 @@
+{
+  "case_id": "WEB-BOOK-08",
+  "expected": "首次已有一条；重试仍同一结果、不二次占位",
+  "started_at": "2026-11-27T20:40:54.182041+08:00",
+  "status": "failed",
+  "error_type": "ElementClickInterceptedException",
+  "error": "Message: element click intercepted: Element is not clickable at point (167, 790)\n  (Session info: chrome=157.0.8103.79); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t(No symbol) [0x7ff6923fd655]\n\t(No symbol) [0x7ff6922f4790]\n\t(No symbol) [0x7ff692162fb3]\n\t(No symbol) [0x7ff6929ac0d2]\n\t(No symbol) [0x7ff6929aa6f3]\n\t(No symbol) [0x7ff6929a8647]\n\t(No symbol) [0x7ff6929a7dce]\n\t(No symbol) [0x7ff69299c9fa]\n\t(No symbol) [0x7ff6929b90da]\n\t(No symbol) [0x7ff69299c439]\n\t(No symbol) [0x7ff69299c3d0]\n\t(No symbol) [0x7ff692196bf1]\n\t(No symbol) [0x7ff69217c109]\n\t(No symbol) [0x7ff69217d433]\n\t(No symbol) [0x7ff692897041]\n\t(No symbol) [0x7ff6928b5c76]\n\t(No symbol) [0x7ff6928ac340]\n\t(No symbol) [0x7ff69252c9be]\n\t(No symbol) [0x7ff692302fa5]\n\t(No symbol) [0x7ff6922fe2d4]\n\t(No symbol) [0x7ff6922fe464]\n\t(No symbol) [0x7ff6922e731c]\n\t(No symbol) [0x7ff89e58dda7]\n\t(No symbol) [0x7ff8a0019c5c]\n",
+  "after": {
+    "users": 3,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "network": [],
+  "screenshot": "screenshots/WEB-BOOK-08.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/auth/login",
+      "upstream_status": 200,
+      "response_bytes": 2702,
+      "response_dropped": false,
+      "at": 204488.14
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.156
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.156
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.156
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "upstream_status": 302,
+      "response_bytes": 189,
+      "response_dropped": false,
+      "at": 204488.375
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "upstream_status": 200,
+      "response_bytes": 5368,
+      "response_dropped": false,
+      "at": 204488.39
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.421
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.421
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.421
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 4368,
+      "response_dropped": false,
+      "at": 204488.468
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.468
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.468
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204488.484
+    }
+  ]
+}

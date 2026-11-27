@@ -1,5 +1,6 @@
 """原56例真实Chrome执行器；故障代理仅存在于受控本机测试进程。"""
 import argparse
+import base64
 import csv
 import hashlib
 import http.client
@@ -128,6 +129,7 @@ class BrowserRun:
         drivers = list((ROOT / ".tools/selenium/chromedriver").rglob("chromedriver.exe"))
         self.driver = webdriver.Chrome(service=ChromeService(str(sorted(drivers)[-1])) if drivers else ChromeService(), options=options)
         self.driver.set_page_load_timeout(25)
+        self.driver.set_window_size(1920, 1200)
         self.driver.execute_cdp_cmd("Emulation.setDeviceMetricsOverride", {"width": 1366, "height": 768, "deviceScaleFactor": 1, "mobile": False})
         self.driver.execute_cdp_cmd("Network.enable", {})
         self.wait = WebDriverWait(self.driver, 15)
@@ -159,7 +161,9 @@ class BrowserRun:
           const f=document.querySelector('main form'); if(f) f.noValidate=true;""", data)
 
     def click_submit(self, selector="main form button[type=submit]"):
-        self.driver.find_element(By.CSS_SELECTOR, selector).click()
+        element = self.driver.find_element(By.CSS_SELECTOR, selector)
+        self.driver.execute_script("arguments[0].scrollIntoView({block:'center',behavior:'instant'})", element)
+        element.click()
 
     def login(self, admin=False):
         self.get("/auth/login")
@@ -237,6 +241,8 @@ class BrowserRun:
         return result
 
     def screenshot(self, name, gallery=False):
+        if gallery:
+            self.driver.execute_script("window.scrollTo(0,0)")
         self.driver.save_screenshot(str(self.shots / f"{name}.png"))
         if gallery:
             self.gallery.append({"name": name, "path": f"screenshots/{name}.png", "page": urlsplit(self.driver.current_url).path,
@@ -451,6 +457,11 @@ class BrowserRun:
         self.reset()
         self.driver.execute_cdp_cmd("Emulation.setDeviceMetricsOverride", {"width": 1920, "height": 1080, "deviceScaleFactor": 1, "mobile": False})
         self.get("/"); self.screenshot("01-home-1920x1080", True)
+        dimensions = self.driver.execute_script("return {width:document.documentElement.clientWidth,height:document.documentElement.scrollHeight}")
+        capture = self.driver.execute_cdp_cmd("Page.captureScreenshot", {"format": "png", "captureBeyondViewport": True,
+                            "clip": {"x": 0, "y": 0, "width": dimensions["width"], "height": dimensions["height"], "scale": 1}})
+        (self.shots / "31-home-full.png").write_bytes(base64.b64decode(capture["data"]))
+        self.gallery.append({"name": "31-home-full", "path": "screenshots/31-home-full.png", "page": "/", "capture": "actual full page at 1920x1080 viewport", "dimensions": dimensions})
         for path, name in (("/auth/register", "02-register"), ("/auth/login", "03-login"), ("/services", "04-services"), ("/services?q=家", "05-search"), (f"/services/{self.ids['service']}", "06-service-detail"), ("/announcements", "10-announcements")):
             self.get(path); self.screenshot(name, True)
         self.driver.find_element(By.CSS_SELECTOR, ".article-row h2 a").click()
@@ -481,7 +492,91 @@ class BrowserRun:
             self.screenshot(name, True)
         self.driver.execute_cdp_cmd("Emulation.setDeviceMetricsOverride", {"width": 1366, "height": 768, "deviceScaleFactor": 1, "mobile": False})
         self.get("/"); self.screenshot("29-home-1366x768", True)
+        self.management_and_session_checks()
         write_json(self.folder / "gallery.json", self.gallery)
+
+    def management_and_session_checks(self):
+        """额外UI管理及真实闲置等待，不混入原56例统计。"""
+        operations = []
+        self.logout(); self.login(admin=True)
+        self.get("/admin/categories/new")
+        self.fill({"name": "后台新建社区支持"}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/services")
+        with self.sessions() as session:
+            category_id = session.scalar(select(ServiceCategory.id).where(ServiceCategory.name == "后台新建社区支持"))
+            assert category_id
+        operations.append({"operation": "category_create", "database_verified": True})
+        self.get("/admin/services/new")
+        self.fill({"category_id": category_id, "name": "邻里整理示例", "description": "后台页面真实创建的合成服务。", "active": True}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/services")
+        with self.sessions() as session:
+            service_id = session.scalar(select(ServiceItem.id).where(ServiceItem.name == "邻里整理示例"))
+            assert service_id
+        operations.append({"operation": "service_create", "database_verified": True})
+        self.get("/admin/slots/new")
+        start, end = (NOW+timedelta(hours=5)).astimezone(SH), (NOW+timedelta(hours=6)).astimezone(SH)
+        self.fill({"service_id": service_id, "starts_at": start.strftime("%Y-%m-%dT%H:%M"), "ends_at": end.strftime("%Y-%m-%dT%H:%M"), "capacity": "2", "active": True}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/slots")
+        with self.sessions() as session:
+            row = session.scalar(select(BookingSlot).where(BookingSlot.service_id == service_id))
+            assert row and row.starts_at == (NOW+timedelta(hours=5)).replace(tzinfo=None)
+            slot_id = row.id
+        operations.append({"operation": "slot_create_shanghai_to_utc", "database_verified": True})
+        self.get(f"/admin/slots/{slot_id}/edit")
+        self.fill({"capacity": "1", "active": False}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/slots")
+        with self.sessions() as session:
+            row = session.get(BookingSlot, slot_id)
+            assert row.capacity == 1 and not row.active
+        operations.append({"operation": "slot_capacity_and_disable", "database_verified": True})
+        self.get(f"/admin/services/{service_id}/edit")
+        self.fill({"active": False}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/services")
+        with self.sessions() as session:
+            assert not session.get(ServiceItem, service_id).active
+        operations.append({"operation": "service_downlist", "database_verified": True})
+        self.get("/admin/announcements/new")
+        self.fill({"title": "后台公告操作示例", "content": "草稿经审核后发布。", "published": False}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/announcements")
+        with self.sessions() as session:
+            row = session.scalar(select(Announcement).where(Announcement.title == "后台公告操作示例"))
+            assert row and not row.published
+            announcement_id = row.id
+        self.get(f"/announcements/{announcement_id}")
+        assert "没有找到" in self.driver.find_element(By.TAG_NAME, "main").text
+        self.get(f"/admin/announcements/{announcement_id}/edit")
+        self.fill({"published": True}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/announcements")
+        self.get(f"/announcements/{announcement_id}")
+        assert "草稿经审核后发布" in self.driver.find_element(By.TAG_NAME, "main").text
+        self.get(f"/admin/announcements/{announcement_id}/edit")
+        self.fill({"published": False}); self.click_submit()
+        self.wait.until(lambda d: urlsplit(d.current_url).path == "/admin/announcements")
+        with self.sessions() as session:
+            assert not session.get(Announcement, announcement_id).published
+        operations.append({"operation": "announcement_draft_publish_downlist", "database_verified": True})
+        self.get("/admin/users")
+        for target in ("0", "1"):
+            selector = f'form[action="/admin/users/{self.ids["other"]}/active"] button'
+            self.driver.find_element(By.CSS_SELECTOR, selector).click(); self.driver.switch_to.alert.accept()
+            self.wait.until(lambda d: d.find_elements(By.CSS_SELECTOR, selector) and d.find_element(By.CSS_SELECTOR, f'form[action="/admin/users/{self.ids["other"]}/active"] input[name=active]').get_attribute("value") != target)
+            with self.sessions() as session:
+                assert session.get(User, self.ids["other"]).active == (target == "1")
+        operations.append({"operation": "user_disable_restore", "database_verified": True})
+        # Real waiting with the production monotonic clock; only the test timeout is shortened.
+        self.app.config["IDLE_TIMEOUT_SECONDS"] = 2
+        self.get("/auth/profile")
+        start_clock = time.monotonic()
+        time.sleep(2.2)
+        self.get("/bookings")
+        waited = time.monotonic()-start_clock
+        assert urlsplit(self.driver.current_url).path == "/auth/login"
+        assert "长时间未操作" in self.driver.find_element(By.TAG_NAME, "main").text
+        operations.append({"operation": "real_server_idle_expiry", "test_timeout_seconds": 2, "waited_seconds": waited,
+                           "final_path": "/auth/login", "cookie_expiry_not_changed": True, "passed": True})
+        self.app.config["IDLE_TIMEOUT_SECONDS"] = 1800
+        self.screenshot("30-real-idle-expiry", True)
+        write_json(self.folder / "extra-ui-operations.json", {"operations": operations, "upstream_http": list(self.proxy.records)})
 
 
 def main():

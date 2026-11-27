@@ -1,0 +1,106 @@
+{
+  "case_id": "WEB-BOOK-02",
+  "expected": "转登录/拒绝，数据库无新增",
+  "started_at": "2026-11-27T20:42:14.265659+08:00",
+  "status": "passed",
+  "anonymous_post": {
+    "body": {
+      "message": "请先登录，再继续操作。",
+      "ok": false,
+      "redirect": "/auth/login?next=/bookings/new"
+    },
+    "status": 401
+  },
+  "after": {
+    "users": 3,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "page_text": "请先登录，再继续操作。\n你的社区生活小帮手\n欢迎回来。\n把便利，留给日常。\n登录后即可预约服务、查看办理进度，\n也欢迎分享每一次被照顾的感受。\n邻\n里\n登录账号\n还没有账号？免费注册\n用户名\n请输入注册时使用的用户名。\n密码\n登录",
+  "network": [
+    {
+      "path": "/auth/login",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/bookings/new",
+      "method": "POST",
+      "event": "Network.responseReceived",
+      "status": 401
+    }
+  ],
+  "screenshot": "screenshots/WEB-BOOK-02.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/bookings/new",
+      "upstream_status": 302,
+      "response_bytes": 313,
+      "response_dropped": false,
+      "at": 204568.218
+    },
+    {
+      "method": "GET",
+      "path": "/auth/login",
+      "upstream_status": 200,
+      "response_bytes": 2799,
+      "response_dropped": false,
+      "at": 204568.234
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204568.25
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204568.25
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 204568.25
+    },
+    {
+      "method": "POST",
+      "path": "/bookings/new",
+      "upstream_status": 401,
+      "response_bytes": 136,
+      "response_dropped": false,
+      "at": 204568.281
+    }
+  ]
+}

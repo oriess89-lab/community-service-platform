@@ -1,0 +1,51 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login?next=/bookings",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login?next=/bookings",
+    "status": 302,
+    "location": "/bookings",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/auth/profile",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/auth/profile",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/auth/profile",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/auth/profile",
+    "status": 302,
+    "location": "/auth/login?next=/auth/profile",
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  }
+]

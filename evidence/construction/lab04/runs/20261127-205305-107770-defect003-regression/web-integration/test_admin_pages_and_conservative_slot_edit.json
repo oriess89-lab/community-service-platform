@@ -1,0 +1,184 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/admin",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/services",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/bookings",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/announcements",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/services/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/categories/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/announcements/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots/705/edit",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/slots/705/edit",
+    "status": 409,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots/705/edit",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/slots/705/edit",
+    "status": 302,
+    "location": "/admin/slots",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots/705/edit",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/slots/705/edit",
+    "status": 409,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users/2105/active",
+    "status": 302,
+    "location": "/admin/users",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/users",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/users/2105/active",
+    "status": 302,
+    "location": "/admin/users",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/categories/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/categories/new",
+    "status": 302,
+    "location": "/admin/services",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin/announcements/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/admin/announcements/new",
+    "status": 302,
+    "location": "/admin/announcements",
+    "server_session_present": true
+  }
+]

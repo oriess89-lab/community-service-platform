@@ -1,0 +1,65 @@
+[
+  {
+    "method": "GET",
+    "path": "/services?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/services?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": 400,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/services?q=%25_",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements/172",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements/172",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements/173",
+    "status": 404,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements?q=社区",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": 400,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/services/999999",
+    "status": 404,
+    "location": null,
+    "server_session_present": false
+  }
+]

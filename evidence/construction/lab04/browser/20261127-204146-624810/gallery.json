@@ -1,0 +1,292 @@
+[
+  {
+    "name": "01-home-1920x1080",
+    "path": "screenshots/01-home-1920x1080.png",
+    "page": "/",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1905,
+      "width": 1920
+    }
+  },
+  {
+    "name": "02-register",
+    "path": "screenshots/02-register.png",
+    "page": "/auth/register",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "03-login",
+    "path": "screenshots/03-login.png",
+    "page": "/auth/login",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "04-services",
+    "path": "screenshots/04-services.png",
+    "page": "/services",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1905,
+      "width": 1920
+    }
+  },
+  {
+    "name": "05-search",
+    "path": "screenshots/05-search.png",
+    "page": "/services",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "06-service-detail",
+    "path": "screenshots/06-service-detail.png",
+    "page": "/services/518",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "10-announcements",
+    "path": "screenshots/10-announcements.png",
+    "page": "/announcements",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "11-announcement-detail",
+    "path": "screenshots/11-announcement-detail.png",
+    "page": "/announcements/156",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "24-empty-state",
+    "path": "screenshots/24-empty-state.png",
+    "page": "/bookings",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "07-booking-form",
+    "path": "screenshots/07-booking-form.png",
+    "page": "/bookings/new",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "08-booking-success",
+    "path": "screenshots/08-booking-success.png",
+    "page": "/bookings/138",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "09-my-bookings",
+    "path": "screenshots/09-my-bookings.png",
+    "page": "/bookings",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "14-profile",
+    "path": "screenshots/14-profile.png",
+    "page": "/auth/profile",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "15-admin-home",
+    "path": "screenshots/15-admin-home.png",
+    "page": "/admin",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "16-admin-users",
+    "path": "screenshots/16-admin-users.png",
+    "page": "/admin/users",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "17-admin-services",
+    "path": "screenshots/17-admin-services.png",
+    "page": "/admin/services",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1905,
+      "width": 1920
+    }
+  },
+  {
+    "name": "18-admin-slots",
+    "path": "screenshots/18-admin-slots.png",
+    "page": "/admin/slots",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "19-admin-bookings",
+    "path": "screenshots/19-admin-bookings.png",
+    "page": "/admin/bookings",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "20-admin-announcements",
+    "path": "screenshots/20-admin-announcements.png",
+    "page": "/admin/announcements",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "21-admin-slot-edit",
+    "path": "screenshots/21-admin-slot-edit.png",
+    "page": "/admin/slots/535/edit",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1905,
+      "width": 1920
+    }
+  },
+  {
+    "name": "22-admin-completed",
+    "path": "screenshots/22-admin-completed.png",
+    "page": "/admin/bookings",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "12-review-invitation",
+    "path": "screenshots/12-review-invitation.png",
+    "page": "/reviews",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "13-review-form",
+    "path": "screenshots/13-review-form.png",
+    "page": "/reviews/31",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "23-review-history",
+    "path": "screenshots/23-review-history.png",
+    "page": "/reviews",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1905,
+      "width": 1920
+    }
+  },
+  {
+    "name": "25-permission-denied",
+    "path": "screenshots/25-permission-denied.png",
+    "page": "/admin",
+    "viewport": {
+      "height": 1080,
+      "scrollWidth": 1920,
+      "width": 1920
+    }
+  },
+  {
+    "name": "26-mobile-home",
+    "path": "screenshots/26-mobile-home.png",
+    "page": "/",
+    "viewport": {
+      "height": 667,
+      "scrollWidth": 375,
+      "width": 375
+    }
+  },
+  {
+    "name": "27-mobile-services",
+    "path": "screenshots/27-mobile-services.png",
+    "page": "/services",
+    "viewport": {
+      "height": 667,
+      "scrollWidth": 375,
+      "width": 375
+    }
+  },
+  {
+    "name": "28-mobile-bookings",
+    "path": "screenshots/28-mobile-bookings.png",
+    "page": "/bookings",
+    "viewport": {
+      "height": 667,
+      "scrollWidth": 375,
+      "width": 375
+    }
+  },
+  {
+    "name": "29-home-1366x768",
+    "path": "screenshots/29-home-1366x768.png",
+    "page": "/",
+    "viewport": {
+      "height": 768,
+      "scrollWidth": 1351,
+      "width": 1366
+    }
+  }
+]
