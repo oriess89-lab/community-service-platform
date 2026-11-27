@@ -1,0 +1,472 @@
+{
+  "run": "evidence/construction/lab03/runs/20261127-154010-970347-verified-regression",
+  "verified_source_commit": "ad18e085a14cf8da60741530783f5b81eb38e4f2",
+  "tests": 175,
+  "passed": 175,
+  "baseline_tests": 124,
+  "new_tests": 51,
+  "coverage_scopes": {
+    "selected_validate_capacity": {
+      "covered_lines": 9,
+      "num_statements": 9,
+      "covered_branches": 8,
+      "num_branches": 8,
+      "excluded_lines": 0,
+      "statement_percent": 100.0,
+      "branch_percent": 100.0
+    },
+    "booking_domain_file": {
+      "covered_lines": 153,
+      "num_statements": 153,
+      "covered_branches": 66,
+      "num_branches": 66,
+      "excluded_lines": 0,
+      "statement_percent": 100.0,
+      "branch_percent": 100.0
+    },
+    "all_app": {
+      "covered_lines": 690,
+      "num_statements": 709,
+      "covered_branches": 163,
+      "num_branches": 176,
+      "excluded_lines": 0,
+      "statement_percent": 97.3202,
+      "branch_percent": 92.6136
+    },
+    "repositories": {
+      "covered_lines": 55,
+      "num_statements": 55,
+      "covered_branches": 0,
+      "num_branches": 0,
+      "excluded_lines": 0,
+      "statement_percent": 100.0,
+      "branch_percent": null
+    },
+    "business_services": {
+      "covered_lines": 186,
+      "num_statements": 193,
+      "covered_branches": 49,
+      "num_branches": 56,
+      "excluded_lines": 0,
+      "statement_percent": 96.3731,
+      "branch_percent": 87.5
+    },
+    "orm_models": {
+      "covered_lines": 98,
+      "num_statements": 99,
+      "covered_branches": 0,
+      "num_branches": 0,
+      "excluded_lines": 0,
+      "statement_percent": 98.9899,
+      "branch_percent": null
+    }
+  },
+  "uncovered_source": {
+    "app/cli/__init__.py": [
+      {
+        "line": 58,
+        "code": "except SQLAlchemyError as error:"
+      },
+      {
+        "line": 59,
+        "code": "raise click.ClickException("
+      }
+    ],
+    "app/config.py": [
+      {
+        "line": 15,
+        "code": "raise ValueError(\"IDLE_TIMEOUT_SECONDS must be positive\")"
+      }
+    ],
+    "app/extensions.py": [
+      {
+        "line": 13,
+        "code": "return None"
+      }
+    ],
+    "app/models/entities.py": [
+      {
+        "line": 33,
+        "code": "return self.active"
+      }
+    ],
+    "app/schema.py": [
+      {
+        "line": 17,
+        "code": "raise ValueError(\"Existing/partial schema requires review; no tables changed\")"
+      },
+      {
+        "line": 20,
+        "code": "raise ValueError(\"Unknown schema version; no tables changed\")"
+      },
+      {
+        "line": 22,
+        "code": "db.metadata.create_all(engine)"
+      },
+      {
+        "line": 23,
+        "code": "with session_factory(engine).begin() as session:"
+      },
+      {
+        "line": 24,
+        "code": "session.add(SchemaVersion(version=SCHEMA_VERSION))"
+      },
+      {
+        "line": 25,
+        "code": "return \"initialized_v001\""
+      }
+    ],
+    "app/seed.py": [
+      {
+        "line": 15,
+        "code": "raise ValueError(\"Demo days must be an integer from 1 to 7\")"
+      }
+    ],
+    "app/services/booking.py": [
+      {
+        "line": 49,
+        "code": "raise RuleViolation(\"INVALID_ACTOR\")"
+      },
+      {
+        "line": 52,
+        "code": "raise RuleViolation(\"USER_NOT_FOUND\")"
+      },
+      {
+        "line": 60,
+        "code": "raise RuleViolation(\"INVALID_ACTOR\")"
+      },
+      {
+        "line": 82,
+        "code": "raise RuleViolation(\"SERVICE_UNAVAILABLE\")"
+      },
+      {
+        "line": 84,
+        "code": "raise RuleViolation(\"SLOT_UNAVAILABLE\")"
+      },
+      {
+        "line": 119,
+        "code": "raise RuleViolation(\"BOOKING_NOT_FOUND\")"
+      },
+      {
+        "line": 171,
+        "code": "raise RuleViolation(\"BOOKING_NOT_COMPLETED\")"
+      }
+    ]
+  },
+  "concurrency": [
+    {
+      "recorded_at": "2026-11-27T15:40:16.653711+08:00",
+      "scenario": "complete_twice",
+      "holder_connection": 75,
+      "transactions": [
+        {
+          "worker": 1,
+          "started": 186450.312,
+          "connection_id": 74,
+          "transaction_ready": 186450.328,
+          "lock_acquired": 186450.578,
+          "finished": 186450.578
+        },
+        {
+          "worker": 0,
+          "started": 186450.312,
+          "connection_id": 73,
+          "transaction_ready": 186450.328,
+          "lock_acquired": 186450.593,
+          "finished": 186450.593
+        }
+      ],
+      "outcomes": [
+        {
+          "kind": "success",
+          "booking_id": 50,
+          "user_id": 389,
+          "slot_id": 85,
+          "status": "completed",
+          "replayed": false
+        },
+        {
+          "kind": "business_rejection",
+          "code": "INVALID_TRANSITION"
+        }
+      ],
+      "overlap_confirmed": true,
+      "final_records": [
+        {
+          "id": 50,
+          "user_id": 389,
+          "status": "completed",
+          "active_user_id": 389
+        }
+      ],
+      "record_count": 1,
+      "capacity": 3,
+      "consumed": 1,
+      "invitation_count": 1
+    },
+    {
+      "recorded_at": "2026-11-27T15:40:16.284808+08:00",
+      "scenario": "conflicting_request",
+      "holder_connection": 74,
+      "transactions": [
+        {
+          "worker": 1,
+          "started": 186449.953,
+          "connection_id": 75,
+          "transaction_ready": 186449.953,
+          "lock_acquired": 186450.203,
+          "finished": 186450.218
+        },
+        {
+          "worker": 0,
+          "started": 186449.953,
+          "connection_id": 73,
+          "transaction_ready": 186449.953,
+          "finished": 186450.218
+        }
+      ],
+      "outcomes": [
+        {
+          "kind": "success",
+          "booking_id": 49,
+          "user_id": 384,
+          "slot_id": 84,
+          "status": "pending",
+          "replayed": false
+        },
+        {
+          "kind": "business_rejection",
+          "code": "IDEMPOTENCY_CONFLICT"
+        }
+      ],
+      "overlap_confirmed": true,
+      "final_records": [
+        {
+          "id": 49,
+          "user_id": 384,
+          "status": "pending",
+          "active_user_id": 384
+        }
+      ],
+      "record_count": 1,
+      "capacity": 3,
+      "consumed": 1,
+      "invitation_count": 0
+    },
+    {
+      "recorded_at": "2026-11-27T15:40:15.234491+08:00",
+      "scenario": "last_seat",
+      "holder_connection": 73,
+      "transactions": [
+        {
+          "worker": 1,
+          "started": 186448.875,
+          "connection_id": 75,
+          "transaction_ready": 186448.906,
+          "lock_acquired": 186449.156,
+          "finished": 186449.171
+        },
+        {
+          "worker": 0,
+          "started": 186448.875,
+          "connection_id": 74,
+          "transaction_ready": 186448.89,
+          "lock_acquired": 186449.156,
+          "finished": 186449.171
+        }
+      ],
+      "outcomes": [
+        {
+          "kind": "success",
+          "booking_id": 46,
+          "user_id": 370,
+          "slot_id": 81,
+          "status": "pending",
+          "replayed": false
+        },
+        {
+          "kind": "business_rejection",
+          "code": "SLOT_FULL"
+        }
+      ],
+      "overlap_confirmed": true,
+      "final_records": [
+        {
+          "id": 46,
+          "user_id": 370,
+          "status": "pending",
+          "active_user_id": 370
+        }
+      ],
+      "record_count": 1,
+      "capacity": 1,
+      "consumed": 1,
+      "invitation_count": 0
+    },
+    {
+      "recorded_at": "2026-11-27T15:40:16.990838+08:00",
+      "scenario": "reject_vs_create",
+      "holder_connection": 75,
+      "transactions": [
+        {
+          "worker": 0,
+          "started": 186450.656,
+          "connection_id": 74,
+          "transaction_ready": 186450.656,
+          "lock_acquired": 186450.921,
+          "finished": 186450.921
+        },
+        {
+          "worker": 1,
+          "started": 186450.656,
+          "connection_id": 73,
+          "transaction_ready": 186450.656,
+          "lock_acquired": 186450.921,
+          "finished": 186450.921
+        }
+      ],
+      "outcomes": [
+        {
+          "kind": "success",
+          "booking_id": 51,
+          "user_id": 394,
+          "slot_id": 86,
+          "status": "rejected",
+          "replayed": false
+        },
+        {
+          "kind": "success",
+          "booking_id": 52,
+          "user_id": 395,
+          "slot_id": 86,
+          "status": "pending",
+          "replayed": false
+        }
+      ],
+      "overlap_confirmed": true,
+      "final_records": [
+        {
+          "id": 51,
+          "user_id": 394,
+          "status": "rejected",
+          "active_user_id": null
+        },
+        {
+          "id": 52,
+          "user_id": 395,
+          "status": "pending",
+          "active_user_id": 395
+        }
+      ],
+      "record_count": 2,
+      "capacity": 1,
+      "consumed": 1,
+      "invitation_count": 0
+    },
+    {
+      "recorded_at": "2026-11-27T15:40:15.957319+08:00",
+      "scenario": "same_request",
+      "holder_connection": 73,
+      "transactions": [
+        {
+          "worker": 1,
+          "started": 186449.625,
+          "connection_id": 75,
+          "transaction_ready": 186449.625,
+          "lock_acquired": 186449.875,
+          "finished": 186449.89
+        },
+        {
+          "worker": 0,
+          "started": 186449.625,
+          "connection_id": 74,
+          "transaction_ready": 186449.625,
+          "finished": 186449.89
+        }
+      ],
+      "outcomes": [
+        {
+          "kind": "success",
+          "booking_id": 48,
+          "user_id": 379,
+          "slot_id": 83,
+          "status": "pending",
+          "replayed": false
+        },
+        {
+          "kind": "success",
+          "booking_id": 48,
+          "user_id": 379,
+          "slot_id": 83,
+          "status": "pending",
+          "replayed": true
+        }
+      ],
+      "overlap_confirmed": true,
+      "final_records": [
+        {
+          "id": 48,
+          "user_id": 379,
+          "status": "pending",
+          "active_user_id": 379
+        }
+      ],
+      "record_count": 1,
+      "capacity": 3,
+      "consumed": 1,
+      "invitation_count": 0
+    },
+    {
+      "recorded_at": "2026-11-27T15:40:15.629973+08:00",
+      "scenario": "same_user",
+      "holder_connection": 74,
+      "transactions": [
+        {
+          "worker": 1,
+          "started": 186449.281,
+          "connection_id": 75,
+          "transaction_ready": 186449.296,
+          "lock_acquired": 186449.546,
+          "finished": 186449.562
+        },
+        {
+          "worker": 0,
+          "started": 186449.281,
+          "connection_id": 73,
+          "transaction_ready": 186449.296,
+          "lock_acquired": 186449.562,
+          "finished": 186449.562
+        }
+      ],
+      "outcomes": [
+        {
+          "kind": "success",
+          "booking_id": 47,
+          "user_id": 374,
+          "slot_id": 82,
+          "status": "pending",
+          "replayed": false
+        },
+        {
+          "kind": "business_rejection",
+          "code": "DUPLICATE_BOOKING"
+        }
+      ],
+      "overlap_confirmed": true,
+      "final_records": [
+        {
+          "id": 47,
+          "user_id": 374,
+          "status": "pending",
+          "active_user_id": 374
+        }
+      ],
+      "record_count": 1,
+      "capacity": 3,
+      "consumed": 1,
+      "invitation_count": 0
+    }
+  ],
+  "development_counts_unchanged": true,
+  "coverage_rules": "source=app, no application files omitted, excluded_lines=0; dependencies/scripts/tests not in app denominator; statement and branch percentages separate"
+}

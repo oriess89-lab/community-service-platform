@@ -2,7 +2,7 @@
 
 本项目用于软件构造与软件质量保证与测试两门课程的联合实验。两门课程使用同一套系统和真实增量历史，各形成一份包含五次实验的 Word 报告。
 
-当前已完成构造实验二：在基础工程上新增纯Python预约规则及真实TDD证据，六模块页面仍待后续实验实现，首页保持建设中。三库账号连接与授权隔离已只读验证；尚无业务表、ORM持久化或事务并发实现。
+当前已完成构造实验三：复用纯领域规则接入八实体ORM、Repository及真实MySQL事务，完成幂等、并发和回滚验证，保留前两阶段历史。六模块业务页面仍待实验四实现，首页保持建设中。开发/测试结构版本001已初始化，开发库有公开示例目录但没有默认密码账号。
 
 ## 环境与安装
 
@@ -29,6 +29,14 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip check
 ```
 
+默认pytest仅执行无需数据库的124项基线，MySQL用例明确跳过。要复现第三阶段175项完整测试与覆盖率，使用：
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.run_stage03 local-regression --coverage
+```
+
+该命令显式启用真实community_test，每例清理前核对专用库与身份；只读比较开发库前后计数。每次新建时间戳证据目录，不覆盖旧测试。测试不会清理开发库。现有库和.env已经配置，无需重新创建或重置；结构与示例命令见database/README.md。
+
 MySQL 初始化与本机密码输入步骤见 [数据库说明](database/README.md)。现阶段不创建业务表。GitHub 浏览器认证见 [环境操作](docs/environment-setup.md)。
 
 ## 项目材料
@@ -49,6 +57,12 @@ MySQL 初始化与本机密码输入步骤见 [数据库说明](database/README.
 - [TDD与回归证据](docs/lab02-tdd.md)
 - [黑盒设计及执行范围](docs/lab02-blackbox.md)
 - [白盒准备](docs/lab02-whitebox.md)
+- [第三阶段验收入口](docs/stage03-acceptance.md)
+- [类模型与数据库设计](docs/lab03-database-design.md)
+- [契约及事务](docs/lab03-contracts.md)
+- [第三阶段实际测试摘要](docs/lab03-test-summary.md)
+- [正式白盒报告依据](docs/lab03-whitebox-formal.md)
+- [集成测试当前进度](docs/lab03-integration-plan.md)
 
 ## 增量与安全约束
 

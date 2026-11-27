@@ -7,7 +7,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -16,7 +18,9 @@
         "type": "VARCHAR(160)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -25,7 +29,9 @@
         "type": "TEXT",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -34,7 +40,9 @@
         "type": "BOOL",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "1",
+        "application_default": "True",
         "computed": null,
         "foreign_keys": []
       },
@@ -43,7 +51,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": "utc_now",
         "computed": null,
         "foreign_keys": []
       }
@@ -76,7 +86,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -85,7 +97,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": "utc_now",
         "computed": null,
         "foreign_keys": []
       }
@@ -110,7 +124,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -119,7 +135,9 @@
         "type": "VARCHAR(80)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       }
@@ -152,7 +170,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -161,7 +181,9 @@
         "type": "VARCHAR(20)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -170,7 +192,9 @@
         "type": "VARCHAR(254)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -179,7 +203,9 @@
         "type": "VARCHAR(11)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -188,7 +214,9 @@
         "type": "VARCHAR(255)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -197,7 +225,9 @@
         "type": "VARCHAR(16)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "user",
+        "application_default": "user",
         "computed": null,
         "foreign_keys": []
       },
@@ -206,7 +236,9 @@
         "type": "BOOL",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "1",
+        "application_default": "True",
         "computed": null,
         "foreign_keys": []
       },
@@ -215,7 +247,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": "utc_now",
         "computed": null,
         "foreign_keys": []
       }
@@ -270,7 +304,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -279,7 +315,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": [
           "service_categories.id"
@@ -290,7 +328,9 @@
         "type": "VARCHAR(100)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -299,7 +339,9 @@
         "type": "TEXT",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": "",
         "computed": null,
         "foreign_keys": []
       },
@@ -308,7 +350,9 @@
         "type": "BOOL",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "1",
+        "application_default": "True",
         "computed": null,
         "foreign_keys": []
       }
@@ -349,7 +393,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -358,7 +404,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": [
           "service_items.id"
@@ -369,7 +417,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -378,7 +428,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -387,7 +439,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -396,7 +450,9 @@
         "type": "BOOL",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "1",
+        "application_default": "True",
         "computed": null,
         "foreign_keys": []
       }
@@ -460,7 +516,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -469,7 +527,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": [
           "users.id"
@@ -480,7 +540,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": [
           "booking_slots.id"
@@ -491,7 +553,9 @@
         "type": "VARCHAR(16)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "pending",
+        "application_default": "pending",
         "computed": null,
         "foreign_keys": []
       },
@@ -500,7 +564,9 @@
         "type": "VARCHAR(255)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -509,7 +575,9 @@
         "type": "VARCHAR(11)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -518,7 +586,9 @@
         "type": "VARCHAR(500)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "",
+        "application_default": "",
         "computed": null,
         "foreign_keys": []
       },
@@ -527,7 +597,9 @@
         "type": "VARCHAR(64) COLLATE ascii_bin",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -536,7 +608,9 @@
         "type": "VARCHAR(64) COLLATE ascii_bin",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -545,7 +619,9 @@
         "type": "INTEGER",
         "nullable": true,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": "CASE WHEN status IN ('pending','confirmed','completed') THEN user_id ELSE NULL END",
         "foreign_keys": []
       },
@@ -554,7 +630,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": "utc_now",
         "computed": null,
         "foreign_keys": []
       }
@@ -576,7 +654,7 @@
         "type": "ForeignKeyConstraint",
         "name": null,
         "columns": [
-          "slot_id"
+          "user_id"
         ],
         "expression": null
       },
@@ -584,7 +662,7 @@
         "type": "ForeignKeyConstraint",
         "name": null,
         "columns": [
-          "user_id"
+          "slot_id"
         ],
         "expression": null
       },
@@ -617,18 +695,18 @@
     ],
     "indexes": [
       {
-        "name": "ix_booking_user_created",
-        "columns": [
-          "user_id",
-          "created_at"
-        ],
-        "unique": false
-      },
-      {
         "name": "ix_booking_slot_status",
         "columns": [
           "slot_id",
           "status"
+        ],
+        "unique": false
+      },
+      {
+        "name": "ix_booking_user_created",
+        "columns": [
+          "user_id",
+          "created_at"
         ],
         "unique": false
       }
@@ -642,7 +720,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -651,7 +731,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": [
           "booking_records.id"
@@ -662,7 +744,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": "utc_now",
         "computed": null,
         "foreign_keys": []
       }
@@ -703,7 +787,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": true,
+        "autoincrement": true,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -712,7 +798,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": [
           "review_invitations.id"
@@ -723,7 +811,9 @@
         "type": "INTEGER",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": null,
         "computed": null,
         "foreign_keys": []
       },
@@ -732,7 +822,9 @@
         "type": "VARCHAR(500)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": "",
+        "application_default": "",
         "computed": null,
         "foreign_keys": []
       },
@@ -741,7 +833,9 @@
         "type": "DATETIME(6)",
         "nullable": false,
         "primary_key": false,
+        "autoincrement": false,
         "default": null,
+        "application_default": "utc_now",
         "computed": null,
         "foreign_keys": []
       }

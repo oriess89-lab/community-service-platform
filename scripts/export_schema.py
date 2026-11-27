@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 
+from sqlalchemy import Integer
 from sqlalchemy.dialects.mysql import dialect
 from sqlalchemy.schema import CreateIndex, CreateTable
 
@@ -19,7 +20,9 @@ for table in db.metadata.sorted_tables:
     dictionary.append({"table": table.name,
                        "columns": [{"name": column.name, "type": str(column.type.compile(dialect=dialect())),
                                     "nullable": column.nullable, "primary_key": column.primary_key,
+                                    "autoincrement": bool(column.primary_key and isinstance(column.type, Integer) and column.autoincrement is not False),
                                     "default": str(column.server_default.arg) if column.server_default is not None and hasattr(column.server_default, "arg") else None,
+                                    "application_default": (getattr(column.default.arg, "__name__", str(column.default.arg)) if column.default is not None else None),
                                     "computed": str(column.computed.sqltext) if column.computed is not None else None,
                                     "foreign_keys": [foreign.target_fullname for foreign in column.foreign_keys]}
                                    for column in table.columns],
@@ -35,8 +38,16 @@ markdown = ["# 数据字典 结构版本001", "", "自动从实际ORM元数据�
 for table in dictionary:
     markdown += [f"## {table['table']}", "", "| 字段 | MySQL类型 | 可空 | 主键 | 外键/生成表达式/默认值 |", "| --- | --- | --- | --- | --- |"]
     for column in table["columns"]:
-        extra = "; ".join(column["foreign_keys"]) or column["computed"] or str(column["default"] or "应用赋值")
+        default = "AUTO_INCREMENT" if column["autoincrement"] else column["default"] if column["default"] is not None else column["application_default"] if column["application_default"] is not None else "调用方赋值"
+        if default == "":
+            default = "空字符串"
+        extra = "; ".join(column["foreign_keys"]) or column["computed"] or str(default)
         markdown.append(f"| {column['name']} | {column['type']} | {column['nullable']} | {column['primary_key']} | {extra} |")
-    markdown += ["", "唯一/主外键约束及索引：`" + json.dumps(table["constraints"] + table["indexes"], ensure_ascii=False, default=str) + "`", ""]
+    markdown += ["", "| 约束/索引类型 | 名称 | 字段或条件 |", "| --- | --- | --- |"]
+    for constraint in table["constraints"]:
+        markdown.append(f"| {constraint['type']} | {constraint['name'] or '数据库自动命名'} | {constraint['expression'] or ', '.join(constraint['columns'])} |")
+    for index in table["indexes"]:
+        markdown.append(f"| Index | {index['name']} | {', '.join(index['columns'])} |")
+    markdown.append("")
 (ROOT / "database/data-dictionary.md").write_text("\n".join(markdown), encoding="utf-8")
 print(f"Exported {len(dictionary)} tables, complete MySQL DDL and data dictionary")

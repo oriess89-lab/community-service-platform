@@ -1,0 +1,89 @@
+classDiagram
+  class User {
+    +int id
+    +str username
+    +str email
+    +str phone
+    +str password_hash
+    +str role
+    +bool active
+    +bool is_active
+  }
+  class ServiceCategory {
+    +int id
+    +str name
+  }
+  class ServiceItem {
+    +int id
+    +int category_id
+    +str name
+    +str description
+    +bool active
+  }
+  class BookingSlot {
+    +int id
+    +int service_id
+    +datetime starts_at
+    +datetime ends_at
+    +int capacity
+  }
+  class BookingRecord {
+    +int id
+    +int user_id
+    +int slot_id
+    +str status
+    +str request_key
+    +str request_hash
+    +int active_user_id
+  }
+  class Announcement {
+    +int id
+    +str title
+    +str content
+    +bool published
+  }
+  class ReviewInvitation {
+    +int id
+    +int booking_id
+  }
+  class Review {
+    +int id
+    +int invitation_id
+    +int score
+    +str content
+  }
+  class UserService {
+    +register()
+    +authenticate()
+    +update_profile()
+    +deactivate()
+    +create_admin()
+  }
+  class BookingService {
+    +create()
+    +transition()
+    +get()
+  }
+  class ReviewService {
+    +submit()
+  }
+  class UserRepository
+  class CatalogRepository
+  class BookingRepository
+  class Actor
+  class TimeSlot
+  class Reservation
+  class Contact
+  User "1" -- "0..*" BookingRecord : 用户所有权
+  ServiceCategory "1" -- "0..*" ServiceItem
+  ServiceItem "1" -- "0..*" BookingSlot
+  BookingSlot "1" -- "0..*" BookingRecord
+  BookingRecord "1" -- "0..1" ReviewInvitation
+  ReviewInvitation "1" -- "0..1" Review
+  UserService ..> UserRepository
+  BookingService ..> BookingRepository
+  BookingService ..> Actor
+  BookingService ..> TimeSlot
+  BookingService ..> Reservation
+  BookingService ..> Contact
+  ReviewService ..> ReviewInvitation

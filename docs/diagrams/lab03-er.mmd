@@ -1,0 +1,60 @@
+erDiagram
+  users ||--o{ booking_records : owns
+  service_categories ||--o{ service_items : classifies
+  service_items ||--o{ booking_slots : provides
+  booking_slots ||--o{ booking_records : schedules
+  booking_records ||--o| review_invitations : invites
+  review_invitations ||--o| reviews : receives
+  users {
+    int id PK
+    varchar username UK
+    varchar email UK
+    varchar phone UK
+    varchar password_hash
+    varchar role
+    boolean active
+  }
+  service_categories {
+    int id PK
+    varchar name UK
+  }
+  service_items {
+    int id PK
+    int category_id FK
+    varchar name
+    text description
+    boolean active
+  }
+  booking_slots {
+    int id PK
+    int service_id FK
+    datetime starts_at
+    datetime ends_at
+    int capacity
+    boolean active
+  }
+  booking_records {
+    int id PK
+    int user_id FK
+    int slot_id FK
+    varchar status
+    varchar request_key
+    varchar request_hash
+    int active_user_id
+  }
+  review_invitations {
+    int id PK
+    int booking_id FK,UK
+  }
+  reviews {
+    int id PK
+    int invitation_id FK,UK
+    int score
+    varchar content
+  }
+  announcements {
+    int id PK
+    varchar title
+    text content
+    boolean published
+  }

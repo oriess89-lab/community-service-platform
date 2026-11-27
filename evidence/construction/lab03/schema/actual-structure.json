@@ -1,0 +1,1605 @@
+{
+  "recorded_at": "2026-11-27T15:44:54.890469+08:00",
+  "environments": [
+    {
+      "environment": "development",
+      "database": "community_dev",
+      "account": "community_app@127.0.0.1",
+      "isolation": "READ-COMMITTED",
+      "tables": {
+        "users": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "username",
+              "type": "VARCHAR(20)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "email",
+              "type": "VARCHAR(254)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "phone",
+              "type": "VARCHAR(11)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "password_hash",
+              "type": "VARCHAR(255)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "role",
+              "type": "VARCHAR(16)",
+              "default": "'user'",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "active",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "email",
+              "column_names": [
+                "email"
+              ],
+              "duplicates_index": "email"
+            },
+            {
+              "name": "phone",
+              "column_names": [
+                "phone"
+              ],
+              "duplicates_index": "phone"
+            },
+            {
+              "name": "username",
+              "column_names": [
+                "username"
+              ],
+              "duplicates_index": "username"
+            }
+          ],
+          "foreign_keys": [],
+          "checks": [
+            {
+              "name": "ck_user_role",
+              "sqltext": "(`role` in (_utf8mb4'user',_utf8mb4'admin'))"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "email",
+              "column_names": [
+                "email"
+              ],
+              "unique": true
+            },
+            {
+              "name": "phone",
+              "column_names": [
+                "phone"
+              ],
+              "unique": true
+            },
+            {
+              "name": "username",
+              "column_names": [
+                "username"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "service_categories": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "name",
+              "type": "VARCHAR(80)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "name",
+              "column_names": [
+                "name"
+              ],
+              "duplicates_index": "name"
+            }
+          ],
+          "foreign_keys": [],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "name",
+              "column_names": [
+                "name"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 2
+        },
+        "service_items": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "category_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "name",
+              "type": "VARCHAR(100)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "description",
+              "type": "TEXT",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "active",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            }
+          ],
+          "unique": [],
+          "foreign_keys": [
+            {
+              "name": "service_items_ibfk_1",
+              "constrained_columns": [
+                "category_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "service_categories",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "ix_service_items_category_id",
+              "column_names": [
+                "category_id"
+              ],
+              "unique": false
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 3
+        },
+        "booking_slots": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "service_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "starts_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "ends_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "capacity",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "active",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "uq_service_slot_time",
+              "column_names": [
+                "service_id",
+                "starts_at",
+                "ends_at"
+              ],
+              "duplicates_index": "uq_service_slot_time"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "booking_slots_ibfk_1",
+              "constrained_columns": [
+                "service_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "service_items",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "name": "ck_slot_capacity",
+              "sqltext": "(`capacity` >= 0)"
+            },
+            {
+              "name": "ck_slot_time_range",
+              "sqltext": "(`starts_at` < `ends_at`)"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "ix_slot_service_start",
+              "column_names": [
+                "service_id",
+                "starts_at"
+              ],
+              "unique": false
+            },
+            {
+              "name": "uq_service_slot_time",
+              "column_names": [
+                "service_id",
+                "starts_at",
+                "ends_at"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 12
+        },
+        "booking_records": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "user_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "slot_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "status",
+              "type": "VARCHAR(16)",
+              "default": "'pending'",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "contact_name",
+              "type": "VARCHAR(255)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "contact_phone",
+              "type": "VARCHAR(11)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "notes",
+              "type": "VARCHAR(500)",
+              "default": "''",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "request_key",
+              "type": "VARCHAR(64) COLLATE ascii_bin",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "request_hash",
+              "type": "VARCHAR(64) COLLATE ascii_bin",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "active_user_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": true,
+              "autoincrement": false,
+              "computed": {
+                "sqltext": "((case when (`status` in (_utf8mb4'pending',_utf8mb4'confirmed',_utf8mb4'completed')) then `user_id` else NULL end))",
+                "persisted": true
+              }
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "uq_active_user_slot",
+              "column_names": [
+                "slot_id",
+                "active_user_id"
+              ],
+              "duplicates_index": "uq_active_user_slot"
+            },
+            {
+              "name": "uq_user_request",
+              "column_names": [
+                "user_id",
+                "request_key"
+              ],
+              "duplicates_index": "uq_user_request"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "booking_records_ibfk_1",
+              "constrained_columns": [
+                "user_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "users",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            },
+            {
+              "name": "booking_records_ibfk_2",
+              "constrained_columns": [
+                "slot_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "booking_slots",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "name": "ck_booking_status",
+              "sqltext": "(`status` in (_utf8mb4'pending',_utf8mb4'confirmed',_utf8mb4'completed',_utf8mb4'cancelled',_utf8mb4'rejected'))"
+            },
+            {
+              "name": "ck_request_key_length",
+              "sqltext": "(char_length(`request_key`) between 8 and 64)"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "ix_booking_slot_status",
+              "column_names": [
+                "slot_id",
+                "status"
+              ],
+              "unique": false
+            },
+            {
+              "name": "ix_booking_user_created",
+              "column_names": [
+                "user_id",
+                "created_at"
+              ],
+              "unique": false
+            },
+            {
+              "name": "uq_active_user_slot",
+              "column_names": [
+                "slot_id",
+                "active_user_id"
+              ],
+              "unique": true
+            },
+            {
+              "name": "uq_user_request",
+              "column_names": [
+                "user_id",
+                "request_key"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "announcements": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "title",
+              "type": "VARCHAR(160)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "content",
+              "type": "TEXT",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "published",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [],
+          "foreign_keys": [],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "ix_announcements_created_at",
+              "column_names": [
+                "created_at"
+              ],
+              "unique": false
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 2
+        },
+        "review_invitations": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "booking_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "booking_id",
+              "column_names": [
+                "booking_id"
+              ],
+              "duplicates_index": "booking_id"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "review_invitations_ibfk_1",
+              "constrained_columns": [
+                "booking_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "booking_records",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "booking_id",
+              "column_names": [
+                "booking_id"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "reviews": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "invitation_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "score",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "content",
+              "type": "VARCHAR(500)",
+              "default": "''",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "invitation_id",
+              "column_names": [
+                "invitation_id"
+              ],
+              "duplicates_index": "invitation_id"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "reviews_ibfk_1",
+              "constrained_columns": [
+                "invitation_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "review_invitations",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "name": "ck_review_score",
+              "sqltext": "(`score` between 1 and 5)"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "invitation_id",
+              "column_names": [
+                "invitation_id"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "schema_versions": {
+          "columns": [
+            {
+              "name": "version",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "applied_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [],
+          "foreign_keys": [],
+          "checks": [],
+          "indexes": [],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 1
+        }
+      },
+      "version": [
+        [
+          1,
+          "2026-11-27 07:23:32.943443"
+        ]
+      ],
+      "violations": [],
+      "status": "passed"
+    },
+    {
+      "environment": "testing",
+      "database": "community_test",
+      "account": "community_test_runner@127.0.0.1",
+      "isolation": "READ-COMMITTED",
+      "tables": {
+        "users": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "username",
+              "type": "VARCHAR(20)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "email",
+              "type": "VARCHAR(254)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "phone",
+              "type": "VARCHAR(11)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "password_hash",
+              "type": "VARCHAR(255)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "role",
+              "type": "VARCHAR(16)",
+              "default": "'user'",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "active",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "email",
+              "column_names": [
+                "email"
+              ],
+              "duplicates_index": "email"
+            },
+            {
+              "name": "phone",
+              "column_names": [
+                "phone"
+              ],
+              "duplicates_index": "phone"
+            },
+            {
+              "name": "username",
+              "column_names": [
+                "username"
+              ],
+              "duplicates_index": "username"
+            }
+          ],
+          "foreign_keys": [],
+          "checks": [
+            {
+              "name": "ck_user_role",
+              "sqltext": "(`role` in (_utf8mb4'user',_utf8mb4'admin'))"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "email",
+              "column_names": [
+                "email"
+              ],
+              "unique": true
+            },
+            {
+              "name": "phone",
+              "column_names": [
+                "phone"
+              ],
+              "unique": true
+            },
+            {
+              "name": "username",
+              "column_names": [
+                "username"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "service_categories": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "name",
+              "type": "VARCHAR(80)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "name",
+              "column_names": [
+                "name"
+              ],
+              "duplicates_index": "name"
+            }
+          ],
+          "foreign_keys": [],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "name",
+              "column_names": [
+                "name"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "service_items": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "category_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "name",
+              "type": "VARCHAR(100)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "description",
+              "type": "TEXT",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "active",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            }
+          ],
+          "unique": [],
+          "foreign_keys": [
+            {
+              "name": "service_items_ibfk_1",
+              "constrained_columns": [
+                "category_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "service_categories",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "ix_service_items_category_id",
+              "column_names": [
+                "category_id"
+              ],
+              "unique": false
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "booking_slots": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "service_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "starts_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "ends_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "capacity",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "active",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "uq_service_slot_time",
+              "column_names": [
+                "service_id",
+                "starts_at",
+                "ends_at"
+              ],
+              "duplicates_index": "uq_service_slot_time"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "booking_slots_ibfk_1",
+              "constrained_columns": [
+                "service_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "service_items",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "name": "ck_slot_capacity",
+              "sqltext": "(`capacity` >= 0)"
+            },
+            {
+              "name": "ck_slot_time_range",
+              "sqltext": "(`starts_at` < `ends_at`)"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "ix_slot_service_start",
+              "column_names": [
+                "service_id",
+                "starts_at"
+              ],
+              "unique": false
+            },
+            {
+              "name": "uq_service_slot_time",
+              "column_names": [
+                "service_id",
+                "starts_at",
+                "ends_at"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "booking_records": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "user_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "slot_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "status",
+              "type": "VARCHAR(16)",
+              "default": "'pending'",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "contact_name",
+              "type": "VARCHAR(255)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "contact_phone",
+              "type": "VARCHAR(11)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "notes",
+              "type": "VARCHAR(500)",
+              "default": "''",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "request_key",
+              "type": "VARCHAR(64) COLLATE ascii_bin",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "request_hash",
+              "type": "VARCHAR(64) COLLATE ascii_bin",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "active_user_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": true,
+              "autoincrement": false,
+              "computed": {
+                "sqltext": "((case when (`status` in (_utf8mb4'pending',_utf8mb4'confirmed',_utf8mb4'completed')) then `user_id` else NULL end))",
+                "persisted": true
+              }
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "uq_active_user_slot",
+              "column_names": [
+                "slot_id",
+                "active_user_id"
+              ],
+              "duplicates_index": "uq_active_user_slot"
+            },
+            {
+              "name": "uq_user_request",
+              "column_names": [
+                "user_id",
+                "request_key"
+              ],
+              "duplicates_index": "uq_user_request"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "booking_records_ibfk_1",
+              "constrained_columns": [
+                "user_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "users",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            },
+            {
+              "name": "booking_records_ibfk_2",
+              "constrained_columns": [
+                "slot_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "booking_slots",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "name": "ck_booking_status",
+              "sqltext": "(`status` in (_utf8mb4'pending',_utf8mb4'confirmed',_utf8mb4'completed',_utf8mb4'cancelled',_utf8mb4'rejected'))"
+            },
+            {
+              "name": "ck_request_key_length",
+              "sqltext": "(char_length(`request_key`) between 8 and 64)"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "ix_booking_slot_status",
+              "column_names": [
+                "slot_id",
+                "status"
+              ],
+              "unique": false
+            },
+            {
+              "name": "ix_booking_user_created",
+              "column_names": [
+                "user_id",
+                "created_at"
+              ],
+              "unique": false
+            },
+            {
+              "name": "uq_active_user_slot",
+              "column_names": [
+                "slot_id",
+                "active_user_id"
+              ],
+              "unique": true
+            },
+            {
+              "name": "uq_user_request",
+              "column_names": [
+                "user_id",
+                "request_key"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "announcements": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "title",
+              "type": "VARCHAR(160)",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "content",
+              "type": "TEXT",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "published",
+              "type": "TINYINT",
+              "default": "'1'",
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [],
+          "foreign_keys": [],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "ix_announcements_created_at",
+              "column_names": [
+                "created_at"
+              ],
+              "unique": false
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "review_invitations": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "booking_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "booking_id",
+              "column_names": [
+                "booking_id"
+              ],
+              "duplicates_index": "booking_id"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "review_invitations_ibfk_1",
+              "constrained_columns": [
+                "booking_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "booking_records",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [],
+          "indexes": [
+            {
+              "name": "booking_id",
+              "column_names": [
+                "booking_id"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "reviews": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "invitation_id",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "score",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": false
+            },
+            {
+              "name": "content",
+              "type": "VARCHAR(500)",
+              "default": "''",
+              "comment": null,
+              "nullable": false
+            },
+            {
+              "name": "created_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [
+            {
+              "name": "invitation_id",
+              "column_names": [
+                "invitation_id"
+              ],
+              "duplicates_index": "invitation_id"
+            }
+          ],
+          "foreign_keys": [
+            {
+              "name": "reviews_ibfk_1",
+              "constrained_columns": [
+                "invitation_id"
+              ],
+              "referred_schema": null,
+              "referred_table": "review_invitations",
+              "referred_columns": [
+                "id"
+              ],
+              "options": {
+                "ondelete": "RESTRICT"
+              }
+            }
+          ],
+          "checks": [
+            {
+              "name": "ck_review_score",
+              "sqltext": "(`score` between 1 and 5)"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "invitation_id",
+              "column_names": [
+                "invitation_id"
+              ],
+              "unique": true
+            }
+          ],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 0
+        },
+        "schema_versions": {
+          "columns": [
+            {
+              "name": "version",
+              "type": "INTEGER",
+              "default": null,
+              "comment": null,
+              "nullable": false,
+              "autoincrement": true
+            },
+            {
+              "name": "applied_at",
+              "type": "DATETIME",
+              "default": null,
+              "comment": null,
+              "nullable": false
+            }
+          ],
+          "unique": [],
+          "foreign_keys": [],
+          "checks": [],
+          "indexes": [],
+          "options": {
+            "mysql_engine": "InnoDB",
+            "mysql_default charset": "utf8mb4",
+            "mysql_collate": "utf8mb4_0900_ai_ci"
+          },
+          "row_count": 1
+        }
+      },
+      "version": [
+        [
+          1,
+          "2026-11-27 07:23:30.932411"
+        ]
+      ],
+      "violations": [],
+      "status": "passed"
+    }
+  ]
+}

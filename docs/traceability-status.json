@@ -4,8 +4,8 @@
     "evidence": "evidence/environment/git-history-audit.json;evidence/environment/github-sync/20261127-144731.json"
   },
   "NFR-TEST-01": {
-    "status": "三库隔离及纯核心当前覆盖快照已验证；完整系统测试待后续",
-    "evidence": "evidence/environment/mysql-isolation.json;evidence/testing/lab02/coverage-reviewed"
+    "status": "三库隔离基线及第三阶段全量/正式分范围覆盖已有证据；系统测试后续",
+    "evidence": "docs/lab03-test-summary.md;evidence/construction/lab03/summary.json"
   },
   "C2-1": {
     "status": "实验二本阶段已完成，详见阶段验收",
@@ -85,82 +85,84 @@
     "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"
   },
   "T2-1": {
-    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
-    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
-    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+    "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
+    "artifact": "docs/lab03-whitebox-formal.md;reports/testing/lab02.md",
+    "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "T2-2": {
-    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
-    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
-    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+    "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
+    "artifact": "docs/lab03-whitebox-formal.md;reports/testing/lab02.md",
+    "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "T2-3": {
-    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
-    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
-    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+    "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
+    "artifact": "docs/lab03-whitebox-formal.md;reports/testing/lab02.md",
+    "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "T2-4": {
-    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
-    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
-    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+    "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
+    "artifact": "docs/lab03-whitebox-formal.md;reports/testing/lab02.md",
+    "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "T2-5": {
-    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
-    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
-    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+    "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
+    "artifact": "docs/lab03-whitebox-formal.md;reports/testing/lab02.md",
+    "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "T2-6": {
-    "status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
-    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
-    "evidence": "evidence/testing/lab02/coverage-reviewed;evidence/construction/lab02/mapping.json"
+    "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
+    "artifact": "docs/lab03-whitebox-formal.md;reports/testing/lab02.md",
+    "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "BR-05": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "BR-06": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "BR-07": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "BR-08": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "BR-09": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "BR-10": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "US-05": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "US-07": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "US-10": {
-    "status": "纯规则部分已实现并测试；页面/持久化/事务后续实施",
-    "artifact": "app/domain/booking.py;docs/lab02-module-design.md",
-    "evidence": "evidence/construction/lab02/blackbox/execution.csv"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "BR-11": {
-    "status": "仅状态决策标志已实现；邀请写入/唯一性/事务仍待后续"
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
   },
   "T1-1": {
     "status": "统一六模块需求阅读和基线已落实；页面功能测试仍待实现后执行",
@@ -169,5 +171,166 @@
   "NFR-PROC-01": {
     "status": "两阶段真实增量、TDD及本轮真实重构已落实；实验五两种重构与最终交付仍待后续",
     "evidence": "docs/lab02-tdd.md;evidence/construction/lab02/mapping.json"
+  },
+  "C3-1": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "docs/diagrams/lab03-classes.png;docs/lab03-database-design.md",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-2": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "docs/lab03-contracts.md;app/services/booking.py",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-3": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "docs/lab03-database-design.md;app/domain/booking.py",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-4": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "docs/diagrams/lab03-er.png;database/data-dictionary.md;database/schema_v001.sql;app/models/entities.py",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-5": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "app/repositories/data.py;app/services/users.py;app/services/booking.py",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-6": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "app/domain/booking.py;docs/lab03-contracts.md",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-7": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "tests/mysql;docs/lab03-test-summary.md;docs/lab03-test-cases.csv",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-8": {
+    "status": "实验三完整报告素材完成，最终合并Word待总交付汇编",
+    "artifact": "reports/construction/lab03.md",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-PURPOSE-1": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "docs/lab03-database-design.md;docs/lab03-contracts.md",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-SUBMIT-1": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "docs/diagrams/lab03-classes.png",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-SUBMIT-2": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "docs/lab03-contracts.md",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-SUBMIT-3": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "database/data-dictionary.md;app/models/entities.py",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-SUBMIT-4": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "tests/mysql;docs/lab03-test-summary.md",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "C3-SUBMIT-5": {
+    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "artifact": "reports/construction/lab03.md",
+    "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
+  },
+  "T2-7": {
+    "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
+    "artifact": "docs/lab03-whitebox-formal.md;reports/testing/lab02.md",
+    "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
+  },
+  "T3-1": {
+    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
+    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "T3-2": {
+    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
+    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "T3-3": {
+    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
+    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "T3-4": {
+    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
+    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "T3-5": {
+    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
+    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "T3-6": {
+    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
+    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "T3-7": {
+    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
+    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "FR-AUTH-01": {
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "FR-AUTH-02": {
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "FR-BOOK-01": {
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "FR-BOOK-02": {
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "FR-REVIEW-01": {
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "BR-12": {
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "US-09": {
+    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
+    "artifact": "app/services;app/models;docs/lab03-contracts.md",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "BR-16": {
+    "status": "业务层幂等与参数冲突真实并发验证完成；浏览器请求未达/响应丢失仍待后续",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "BR-17": {
+    "status": "真实InnoDB事务/行锁/重叠并发/flush后回滚已验证；性能负载及Web端到端后续",
+    "evidence": "evidence/construction/lab03/summary.json"
+  },
+  "T5-2": {
+    "status": "两条真实缺陷已用GitHub Issues记录并关联证据，后续持续管理",
+    "evidence": "evidence/defects/stage03-lifecycle.json"
+  },
+  "T5-3": {
+    "status": "两条真实缺陷已修复、验证并关闭，后续持续跟踪",
+    "evidence": "evidence/defects/stage03-lifecycle.json"
   }
 }
