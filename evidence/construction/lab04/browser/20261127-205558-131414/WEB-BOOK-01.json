@@ -1,0 +1,504 @@
+{
+  "case_id": "WEB-BOOK-01",
+  "expected": "成功创建一次预约、占1名额、个人记录可查",
+  "started_at": "2026-11-27T20:56:23.027086+08:00",
+  "design_input": {
+    "flow": "已登录→选有效服务→未来空闲时段→完整联系信息→提交"
+  },
+  "precondition": "测试库、独立账号、固定测试时钟和可控网络故障点；正式页面完成后执行",
+  "steps": "真实浏览器打开对应页面→输入/操作→提交→检查页面跳转和提示→记录HTTP状态→按用例检查数据库",
+  "status": "passed",
+  "before": {
+    "users": 3,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "after": {
+    "users": 3,
+    "bookings": 1,
+    "occupied": 1,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "page_text": "每一次安排，都清清楚楚\n我的预约\n查看服务时间与办理进度。\n预约新服务\n预约 #201\n待处理\n家政清洁服务\n▦ 2026-11-28 09:00\n联系人：示例住户\n提交于 2026-11-27 20:56\n查看预约详情",
+  "network": [
+    {
+      "path": "/auth/login",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/bookings/new",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/services",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/services/872",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/bookings/new",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/bookings/new",
+      "method": "POST",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/bookings/201",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/bookings",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    }
+  ],
+  "booking_id": 201,
+  "screenshot": "screenshots/WEB-BOOK-01.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/auth/login",
+      "upstream_status": 200,
+      "response_bytes": 2702,
+      "response_dropped": false,
+      "at": 205417.0
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.015
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.015
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.015
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "upstream_status": 302,
+      "response_bytes": 189,
+      "response_dropped": false,
+      "at": 205417.234
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "upstream_status": 200,
+      "response_bytes": 5370,
+      "response_dropped": false,
+      "at": 205417.234
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.265
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.265
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.281
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 4368,
+      "response_dropped": false,
+      "at": 205417.328
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.343
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.343
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.343
+    },
+    {
+      "method": "GET",
+      "path": "/services",
+      "upstream_status": 200,
+      "response_bytes": 4345,
+      "response_dropped": false,
+      "at": 205417.406
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.421
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.421
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.421
+    },
+    {
+      "method": "GET",
+      "path": "/services/872",
+      "upstream_status": 200,
+      "response_bytes": 2589,
+      "response_dropped": false,
+      "at": 205417.531
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.546
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.546
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.546
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 4368,
+      "response_dropped": false,
+      "at": 205417.656
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.671
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.671
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.687
+    },
+    {
+      "method": "POST",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 73,
+      "response_dropped": false,
+      "at": 205417.812
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/201",
+      "upstream_status": 200,
+      "response_bytes": 2912,
+      "response_dropped": false,
+      "at": 205417.859
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.859
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.875
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205417.875
+    },
+    {
+      "method": "GET",
+      "path": "/bookings",
+      "upstream_status": 200,
+      "response_bytes": 2265,
+      "response_dropped": false,
+      "at": 205418.312
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205418.328
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205418.328
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205418.328
+    }
+  ]
+}

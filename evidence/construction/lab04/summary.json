@@ -1,0 +1,135 @@
+{
+  "stage": "construction-lab04/testing-lab01-lab03",
+  "regression": "evidence/construction/lab04/runs/20261127-210955-836378-acceptance-with-http-db-evidence",
+  "browser": "evidence/construction/lab04/browser/20261127-205558-131414",
+  "python_tested_parent_commit": "66956ed6d59b4c9feabee7ac0ac8ccb189cb5228",
+  "browser_tested_parent_commit": "66956ed6d59b4c9feabee7ac0ac8ccb189cb5228",
+  "pytest": {
+    "tests": 208,
+    "passed": 208,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "baseline_preserved": 175,
+  "new_pytest_cases": 33,
+  "mysql_pytest_cases": 84,
+  "pure_and_foundation_cases": 124,
+  "browser_cases": {
+    "total": 56,
+    "passed": 56,
+    "registration": 37,
+    "search": 9,
+    "booking": 10
+  },
+  "gallery_images": 31,
+  "extra_ui_observations": 10,
+  "integration_observations": 22,
+  "coverage_scopes": [
+    {
+      "scope": "全部app Python",
+      "covered_lines": 1356,
+      "num_statements": 1448,
+      "covered_branches": 303,
+      "num_branches": 370,
+      "excluded_lines": 0,
+      "statement_percent": 93.65,
+      "branch_percent": 81.89
+    },
+    {
+      "scope": "预约纯领域",
+      "covered_lines": 153,
+      "num_statements": 153,
+      "covered_branches": 66,
+      "num_branches": 66,
+      "excluded_lines": 0,
+      "statement_percent": 100.0,
+      "branch_percent": 100.0
+    },
+    {
+      "scope": "事务业务服务",
+      "covered_lines": 133,
+      "num_statements": 140,
+      "covered_branches": 41,
+      "num_branches": 48,
+      "excluded_lines": 0,
+      "statement_percent": 95.0,
+      "branch_percent": 85.42
+    },
+    {
+      "scope": "管理业务服务",
+      "covered_lines": 95,
+      "num_statements": 110,
+      "covered_branches": 30,
+      "num_branches": 44,
+      "excluded_lines": 0,
+      "statement_percent": 86.36,
+      "branch_percent": 68.18
+    },
+    {
+      "scope": "Repository",
+      "covered_lines": 55,
+      "num_statements": 55,
+      "covered_branches": 0,
+      "num_branches": 0,
+      "excluded_lines": 0,
+      "statement_percent": 100.0,
+      "branch_percent": null
+    },
+    {
+      "scope": "ORM模型",
+      "covered_lines": 99,
+      "num_statements": 99,
+      "covered_branches": 0,
+      "num_branches": 0,
+      "excluded_lines": 0,
+      "statement_percent": 100.0,
+      "branch_percent": null
+    },
+    {
+      "scope": "Web路由/表单/安全",
+      "covered_lines": 574,
+      "num_statements": 631,
+      "covered_branches": 109,
+      "num_branches": 148,
+      "excluded_lines": 0,
+      "statement_percent": 90.97,
+      "branch_percent": 73.65
+    }
+  ],
+  "defects": {
+    "stage04_new_defects": 1,
+    "stage04_closed_after_verification": 1,
+    "previous_closed_preserved": 2,
+    "issues": [
+      {
+        "number": 1,
+        "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/1",
+        "state": "closed",
+        "created_at": "2026-11-27T07:31:26Z",
+        "closed_at": "2026-11-27T07:47:51Z"
+      },
+      {
+        "number": 2,
+        "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/2",
+        "state": "closed",
+        "created_at": "2026-11-27T07:38:10Z",
+        "closed_at": "2026-11-27T07:47:56Z"
+      },
+      {
+        "number": 3,
+        "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/3",
+        "state": "closed",
+        "created_at": "2026-11-27T12:46:22Z",
+        "closed_at": "2026-11-27T12:54:53Z"
+      }
+    ]
+  },
+  "development_counts_unchanged": true,
+  "not_completed": [
+    "实验五正式重构",
+    "测试实验四性能/安全/九组合兼容性系统测试",
+    "两份最终合并Word报告"
+  ],
+  "scope_note": "pytest、浏览器、黑盒模块及集成观察存在重叠，不相加为独立业务测试总数。"
+}

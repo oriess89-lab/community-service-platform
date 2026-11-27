@@ -1,0 +1,8 @@
+﻿scope,covered_lines,num_statements,covered_branches,num_branches,excluded_lines,statement_percent,branch_percent
+全部app Python,1356,1448,303,370,0,93.65,81.89
+预约纯领域,153,153,66,66,0,100.0,100.0
+事务业务服务,133,140,41,48,0,95.0,85.42
+管理业务服务,95,110,30,44,0,86.36,68.18
+Repository,55,55,0,0,0,100.0,
+ORM模型,99,99,0,0,0,100.0,
+Web路由/表单/安全,574,631,109,148,0,90.97,73.65

@@ -1,0 +1,7 @@
+# 原56例设计与执行版本记录
+
+原设计来自构造实验二，基线完整保存在`evidence/testing/lab01/design-stage02-baseline.csv`及Git历史。最终浏览器批次读取设计文件SHA256：dc1acf4169e614de464382152dc2750bef6c921a6ad0dad6cef9ae5d012eb2f3；runner SHA256：443e5904a6c18641c1462eb817bcea73696e485fc3f7fbf2892eca9ac4bed746。执行时逐条核对case_id、input、precondition和expected，未增删或放宽用例定义，仅更新原CSV的status/actual/evidence三列。带环境与版本的完整执行表在`evidence/testing/lab01/execution.csv`。
+
+有效/非法长度用例通过真实浏览器填入原值；非法输入的独立用例在浏览器取消原生约束阻止后实际提交HTTP，服务端验证及CSRF始终启用。有效密码用原字符串在浏览器登录并核对哈希，首空格用例没有自动trim。其余合法字段及前置数据由browser_stage04.py给出，不使用真实个人数据。
+
+第一次选跑7例中注册/搜索4例通过、预约3例在点击定位阶段失败且未发送POST；当作工具执行失败保留。修正原生窗口/视口大小并先滚动后真实点击后，20261127-204146批次56/56通过。修复Issue #3后最终批次`evidence/construction/lab04/browser/20261127-205558-131414`再次56/56通过，并完成后台操作、真实等待闲置、异常next浏览器回归和31张页面截图。测试管理不将前两轮与最终结果相加。

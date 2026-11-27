@@ -14,6 +14,7 @@ from app import create_app
 from app.domain.booking import Contact, Status
 from app.extensions import db
 from app.models import Announcement, BookingRecord, BookingSlot, Review, ReviewInvitation, ServiceItem, User
+from app.persistence import session_factory
 from app.services.admin import AdminService
 from app.services.booking import BookingService
 
@@ -21,27 +22,39 @@ pytestmark = pytest.mark.mysql
 
 
 class Web:
-    def __init__(self, app, seeded):
+    def __init__(self, app, seeded, engine):
         self.app, self.seeded, self.rows = app, seeded, []
         self.client = app.test_client()
+        self.sessions = session_factory(engine)
 
-    def get(self, path):
-        response = self.client.get(path)
+    def get(self, path, headers=None):
+        response = self.client.get(path, headers=headers)
         self.log("GET", path, response)
         return response
 
-    def log(self, method, path, response):
+    def log(self, method, path, response, csrf_supplied=None):
         with self.client.session_transaction() as session:
             authenticated = "_sid" in session
-        self.rows.append({"method": method, "path": path, "status": response.status_code,
-                          "location": response.headers.get("Location"), "server_session_present": authenticated})
+        with self.sessions() as session:
+            state = {"user_count": session.scalar(select(func.count()).select_from(User)),
+                     "bookings": [dict(row._mapping) for row in session.execute(select(BookingRecord.id, BookingRecord.user_id, BookingRecord.slot_id, BookingRecord.status, BookingRecord.active_user_id))],
+                     "invitations": [dict(row._mapping) for row in session.execute(select(ReviewInvitation.id, ReviewInvitation.booking_id))],
+                     "reviews": [dict(row._mapping) for row in session.execute(select(Review.id, Review.invitation_id, Review.score))]}
+        self.rows.append({"method": method, "path": path, "status": response.status_code, "database_after_response": state,
+                          "location": response.headers.get("Location"), "server_session_present": authenticated,
+                          "csrf_supplied": csrf_supplied, "csrf_token_recorded": False})
+
+    def raw_post(self, path, data=None):
+        response = self.client.post(path, data=data or {})
+        self.log("POST", path, response, csrf_supplied=bool((data or {}).get("csrf_token")))
+        return response
 
     def post(self, path, data=None, page=None, headers=None):
         source = self.get(page or path)
         token = re.search(r'name="csrf_token"[^>]*value="([^"]+)"', source.text)
         assert token, (page or path, source.status_code)
         response = self.client.post(path, data={"csrf_token": token[1], **(data or {})}, headers=headers)
-        self.log("POST", path, response)
+        self.log("POST", path, response, csrf_supplied=True)
         return response
 
     def login(self, admin=False, next_value=""):
@@ -66,7 +79,7 @@ def web(mysql_engine, seeded, request):
     app = create_app({"APP_ENV": "testing", "TESTING": True, "SECRET_KEY": "web-integration-test-only",
                       "SQLALCHEMY_DATABASE_URI": mysql_engine.url, "WTF_CSRF_ENABLED": True,
                       "BUSINESS_CLOCK": lambda: box["business"], "IDLE_CLOCK": lambda: box["idle"], "IDLE_TIMEOUT_SECONDS": 3})
-    tester = Web(app, seeded)
+    tester = Web(app, seeded, mysql_engine)
     tester.clock = box
     yield tester
     folder = os.getenv("STAGE04_EVIDENCE_DIR")
@@ -83,7 +96,7 @@ def web(mysql_engine, seeded, request):
 def test_web_ip1_auth_identity_and_ip2_catalog_parameters(web, sessions, seeded):
     response = web.get("/bookings")
     assert response.status_code == 302 and urlsplit(response.location).path == "/auth/login"
-    assert web.client.get("/bookings", headers={"Accept": "application/json"}).status_code == 401
+    assert web.get("/bookings", headers={"Accept": "application/json"}).status_code == 401
     web.login()
     for path in ("/", "/services", f"/services/{seeded['service']}", "/bookings", "/reviews", "/auth/profile"):
         assert web.get(path).status_code == 200
@@ -130,9 +143,9 @@ def test_web_ip3_ip4_full_state_invitation_review_chain(web, sessions, seeded):
 
 
 def test_csrf_and_post_only_mutations(web, sessions):
-    assert web.client.post("/auth/register", data={"username": "ignored"}).status_code == 400
+    assert web.raw_post("/auth/register", data={"username": "ignored"}).status_code == 400
     web.login()
-    assert web.client.post("/auth/profile", data={"email": "changed@example.com"}).status_code == 400
+    assert web.raw_post("/auth/profile", data={"email": "changed@example.com"}).status_code == 400
     assert web.get("/auth/logout").status_code == 405
     assert web.get("/bookings/1/cancel").status_code == 405
     web.logout()

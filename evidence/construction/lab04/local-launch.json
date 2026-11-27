@@ -1,0 +1,17 @@
+{
+  "environment": "testing",
+  "database": "community_test",
+  "port": 5059,
+  "mutations": "none",
+  "http": 200,
+  "health": {
+    "database": "configured_not_verified",
+    "scope": "application_liveness_only",
+    "stage": "construction-lab-01",
+    "status": "ok"
+  },
+  "startup": [
+    "environment=testing database=community_test account=community_test_runner@127.0.0.1",
+    "Open http://127.0.0.1:5059/ (Ctrl+C to stop; one process, six threads)"
+  ]
+}

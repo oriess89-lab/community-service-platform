@@ -1,0 +1,16 @@
+{
+  "number": 3,
+  "title": "[S3/P1] 畸形 next 参数导致正确凭据登录抛出内部异常",
+  "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/3",
+  "state": "closed",
+  "created_at": "2026-11-27T12:46:22Z",
+  "closed_at": "2026-11-27T12:54:53Z",
+  "body": "# DEF-003：畸形登录跳转参数触发内部异常\n\n- 状态：已复现，待修复与回归。\n- 严重程度：S3（异常输入造成单次登录失败，无权限绕过证据）。\n- 优先级：P1。\n- 模块：用户管理 / 登录跳转校验。\n- 分类：模块内部输入解析缺陷；不是数据库或四个模块接口数据不一致。\n- 发现版本：efb745bfef83620b41f550a578d87c6c24411627。\n- 用例：test_login_rejects_open_redirect[//[]、test_login_rejects_open_redirect[//[::1]。\n\n## 重现\n\n使用合法测试账号，访问登录页面时携带next=//[或next=//[::1（实际请求经URL编码），获取正常CSRF后提交正确凭据。\n\n预期：拒绝非法跳转，正常登录并返回站内首页；不因输入异常返回500。\n\n实际：urllib.parse.urlsplit解析未闭合IPv6括号抛出ValueError: Invalid IPv6 URL，safe_next未捕获。Flask Test Client TESTING模式真实传播异常，两条用例失败。正式配置相同错误会产生500，不能把这个结果当作权限绕过。\n\n失败证据：evidence/construction/lab04/runs/20261127-204401-434860-web-boundary-verification/pytest.txt、junit.xml、run.json。该轮84项中82通过、2失败、0错误/跳过，开发库前后计数一致。原56例已在Chrome执行通过；本缺陷来自补充安全边界复核，不修改其原始结果。\n\n## 原因与修复方向\n\nsafe_next应将解析失败也视为不安全跳转，返回None，沿用站内默认目的地。保留协议、主机、反斜线与控制字符检查。修复后重跑两条失败用例、相关权限集成及全部基线，不将此作为TDD尚未实现功能的预期失败。\n",
+  "comments": [
+    {
+      "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/3#issuecomment-7218828156",
+      "created_at": "2026-11-27T12:54:51Z",
+      "body": "# DEF-003 实际修复与回归\n\nIssue：https://github.com/oriess89-lab/community-service-platform/issues/3\n\n修复提交：6f09544288b8bc016db1c1ba106e7e08fe14c048。safe_next捕获urlsplit的ValueError，将畸形URL当作不安全跳转，正常登录回到站内默认首页。没有删除其他协议、主机、反斜线或控制字符检查。\n\n验证：`evidence/construction/lab04/runs/20261127-205305-107770-defect003-regression`。208项通过，0失败、0错误、0跳过；包含原175项、四个Web集成点、7种目录/时段异常、6种不安全跳转输入及真实管理并发。两条原失败用例实际通过。开发库测试前后各表计数一致。\n\n原失败证据保留于20261127-204401-434860-web-boundary-verification，未覆盖、未当作TDD预期失败。修复针对用户管理模块的URL解析边界；没有声称本阶段已完成完整系统安全测试。\n"
+    }
+  ]
+}

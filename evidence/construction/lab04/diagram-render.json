@@ -1,0 +1,26 @@
+[
+  {
+    "source": "docs/diagrams/lab04-user-flow.svg",
+    "image": "docs/diagrams/lab04-user-flow.png",
+    "viewport": [
+      1120,
+      1200
+    ]
+  },
+  {
+    "source": "docs/diagrams/lab04-admin-flow.svg",
+    "image": "docs/diagrams/lab04-admin-flow.png",
+    "viewport": [
+      1120,
+      1110
+    ]
+  },
+  {
+    "source": "docs/diagrams/lab04-pages.svg",
+    "image": "docs/diagrams/lab04-pages.png",
+    "viewport": [
+      1440,
+      1110
+    ]
+  }
+]

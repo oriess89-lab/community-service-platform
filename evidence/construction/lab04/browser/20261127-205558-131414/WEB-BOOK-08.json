@@ -1,0 +1,258 @@
+{
+  "case_id": "WEB-BOOK-08",
+  "expected": "首次已有一条；重试仍同一结果、不二次占位",
+  "started_at": "2026-11-27T20:56:29.676998+08:00",
+  "design_input": {
+    "flow": "服务端确认提交后丢弃响应，再用原请求标识重试并查询"
+  },
+  "precondition": "测试库、独立账号、固定测试时钟和可控网络故障点；正式页面完成后执行",
+  "steps": "真实浏览器打开对应页面→输入/操作→提交→检查页面跳转和提示→记录HTTP状态→按用例检查数据库",
+  "status": "passed",
+  "before": {
+    "users": 3,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "after": {
+    "users": 3,
+    "bookings": 1,
+    "occupied": 1,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "page_text": "已找到这次提交的预约结果，没有重复预约。\n我的预约\n/\n预约 #205\n预约 #205\n家政清洁服务\n待处理\n已提交\n已确认\n服务完成\n预约时间\n2026-11-28 09:00 至 2026-11-28 10:00\n联系人\n示例住户\n联系电话\n13800138000\n提交时间\n2026-11-27 20:56\n备注\n请按预约时间联系，谢谢。\n取消预约\n浏览其他服务",
+  "network": [
+    {
+      "path": "/bookings/result",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/bookings/new",
+      "method": "POST",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/bookings/205",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    }
+  ],
+  "fault_network": [
+    {
+      "path": "/bookings/new",
+      "method": "POST",
+      "event": "Network.loadingFailed",
+      "error": "net::ERR_EMPTY_RESPONSE"
+    }
+  ],
+  "upstream_booking_requests": [
+    {
+      "method": "POST",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 73,
+      "response_dropped": true,
+      "at": 205424.125
+    }
+  ],
+  "after_fault": {
+    "users": 3,
+    "bookings": 1,
+    "occupied": 1,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "query_message": "已找到本次预约，未重复创建。 查看预约结果 →",
+  "original_key_preserved": true,
+  "final_booking_id": 205,
+  "screenshot": "screenshots/WEB-BOOK-08.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/auth/login",
+      "upstream_status": 200,
+      "response_bytes": 2702,
+      "response_dropped": false,
+      "at": 205423.64
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205423.656
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205423.656
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 200,
+      "response_bytes": 232111,
+      "response_dropped": false,
+      "at": 205423.671
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "upstream_status": 302,
+      "response_bytes": 189,
+      "response_dropped": false,
+      "at": 205423.89
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "upstream_status": 200,
+      "response_bytes": 5370,
+      "response_dropped": false,
+      "at": 205423.906
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205423.937
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205423.937
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205423.937
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 4368,
+      "response_dropped": false,
+      "at": 205423.968
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205423.984
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205424.0
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205424.0
+    },
+    {
+      "method": "POST",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 73,
+      "response_dropped": true,
+      "at": 205424.125
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/result",
+      "upstream_status": 200,
+      "response_bytes": 73,
+      "response_dropped": false,
+      "at": 205424.265
+    },
+    {
+      "method": "POST",
+      "path": "/bookings/new",
+      "upstream_status": 200,
+      "response_bytes": 72,
+      "response_dropped": false,
+      "at": 205424.359
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/205",
+      "upstream_status": 200,
+      "response_bytes": 2936,
+      "response_dropped": false,
+      "at": 205424.406
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205424.421
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205424.421
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205424.421
+    }
+  ]
+}

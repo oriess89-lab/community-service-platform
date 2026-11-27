@@ -2,7 +2,7 @@
 
 本项目用于软件构造与软件质量保证与测试两门课程的联合实验。两门课程使用同一套系统和真实增量历史，各形成一份包含五次实验的 Word 报告。
 
-当前已完成构造实验三：复用纯领域规则接入八实体ORM、Repository及真实MySQL事务，完成幂等、并发和回滚验证，保留前两阶段历史。六模块业务页面仍待实验四实现，首页保持建设中。开发/测试结构版本001已初始化，开发库有公开示例目录但没有默认密码账号。
+当前完成构造实验四：六模块真实页面、Flask-WTF/CSRF、Flask-Login与服务端30分钟闲置检测、后台管理，复用已有ORM与事务规则。208项自动测试、原56项真实浏览器黑盒及四个Web集成点均通过，保留前175项和全部历史证据。开发/测试结构001已初始化，开发库有公开示例目录，没有默认密码账号。正式重构、系统测试及最终两份合并Word在后续验收授权后执行。
 
 ## 环境与安装
 
@@ -19,28 +19,34 @@ python -m venv .venv
 ## 启动和检查
 
 ```powershell
-.\.venv\Scripts\python.exe -m flask --app app:create_app run --host 127.0.0.1 --port 5000 --no-debugger --no-reload
+.\.venv\Scripts\python.exe -m scripts.serve_local --port 5000
 ```
 
-浏览器打开 `http://127.0.0.1:5000/`。`/health` 仅验证应用存活，不探测数据库。停止服务使用 Ctrl+C。后续性能测试使用 Waitress，不把 Flask 开发服务器的结果当成最终性能结论。
+浏览器打开 `http://127.0.0.1:5000/`。启动器读取现有.env并核对专用数据库身份，以单进程Waitress运行；`/health`仅验证应用存活。停止使用Ctrl+C。[运行、示例数据及隐藏输入管理员创建](docs/lab04-runbook.md)；完整九组合与性能测试仍待下一阶段。
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-默认pytest仅执行无需数据库的124项基线，MySQL用例明确跳过。要复现第三阶段175项完整测试与覆盖率，使用：
+默认pytest执行无需数据库的124项基线，84项MySQL用例明确跳过。要复现当前208项完整测试与覆盖率，使用：
 
 ```powershell
-.\.venv\Scripts\python.exe -m scripts.run_stage03 local-regression --coverage
+.\.venv\Scripts\python.exe -m scripts.run_stage04 local-regression --coverage
+.\.venv\Scripts\python.exe -m scripts.browser_stage04 --gallery
 ```
 
 该命令显式启用真实community_test，每例清理前核对专用库与身份；只读比较开发库前后计数。每次新建时间戳证据目录，不覆盖旧测试。测试不会清理开发库。现有库和.env已经配置，无需重新创建或重置；结构与示例命令见database/README.md。
 
-MySQL 初始化与本机密码输入步骤见 [数据库说明](database/README.md)。现阶段不创建业务表。GitHub 浏览器认证见 [环境操作](docs/environment-setup.md)。
+历史MySQL初始化与本机密码输入说明见[数据库说明](database/README.md)。当前已有结构与认证，无需重新创建数据库、账号或.env；启动不执行DDL。历史GitHub认证步骤见[环境操作](docs/environment-setup.md)。
 
 ## 项目材料
 
+- [第四阶段集中验收](docs/stage04-acceptance.md)
+- [31张真实页面截图画廊](docs/stage04-gallery.html)
+- [本地运行与人工验收](docs/lab04-runbook.md)
+- [第四阶段功能、回归与覆盖率](docs/lab04-test-summary.md)
+- [正式Web集成](docs/lab04-integration.md)
 - [统一需求与确认规则](docs/requirements.md)
 - [优先级与用户故事](docs/user-stories.md)
 - [开发过程和目录职责](docs/development-process.md)

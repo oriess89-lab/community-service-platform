@@ -1,0 +1,9 @@
+﻿requirement,content,status,artifact,evidence
+C4-1,角色与典型场景,完成,docs/lab04-ui-design.md;docs/diagrams/lab04-user-flow.png;docs/diagrams/lab04-admin-flow.png,evidence/construction/lab04/summary.json
+C4-2,页面结构、导航与跳转,完成,docs/diagrams/lab04-pages.png;app/templates/base.html;app/templates/admin/base.html,evidence/construction/lab04/summary.json
+C4-3,Flask/Jinja核心页面,完成（六模块）,app/blueprints;app/templates;docs/lab04-module-functions.csv,evidence/construction/lab04/summary.json
+C4-4,表单验证与成功错误反馈,完成,app/web/forms.py;app/web/common.py;app/templates/macros.html,evidence/construction/lab04/summary.json
+C4-5,会话、Flask-Login与访问控制,完成,app/web/security.py;app/extensions.py;tests/mysql/test_stage04_web.py,evidence/construction/lab04/summary.json
+C4-6,成功、失败与加载反馈,完成,app/static/js/site.js;docs/stage04-gallery.html,evidence/construction/lab04/summary.json
+C4-7,跳转、提交与会话集成测试,完成,evidence/testing/lab03/web-integration.csv;docs/lab04-test-summary.md,evidence/construction/lab04/summary.json
+C4-8,实验报告,完整素材完成，最终合并Word待全部实验后汇编,reports/construction/lab04.md,evidence/construction/lab04/summary.json

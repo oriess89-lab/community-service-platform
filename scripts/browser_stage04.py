@@ -14,7 +14,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import quote, urlsplit
 
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service as ChromeService
@@ -435,7 +435,8 @@ class BrowserRun:
 
     def execute(self, case):
         self.reset(case["case_id"])
-        result = {"case_id": case["case_id"], "expected": case["expected"], "started_at": datetime.now(SH).isoformat()}
+        result = {"case_id": case["case_id"], "expected": case["expected"], "started_at": datetime.now(SH).isoformat(),
+                  "design_input": json.loads(case["input"]), "precondition": case["precondition"], "steps": case["steps"]}
         try:
             if case["case_id"].startswith("WEB-REG"):
                 details = self.registration(case)
@@ -576,7 +577,26 @@ class BrowserRun:
                            "final_path": "/auth/login", "cookie_expiry_not_changed": True, "passed": True})
         self.app.config["IDLE_TIMEOUT_SECONDS"] = 1800
         self.screenshot("30-real-idle-expiry", True)
+        for value in ("//[", "//[::1"):
+            self.get("/auth/login?next="+quote(value, safe=""))
+            self.fill({"username": "resident_demo", "password": TEST_PASSWORD}); self.click_submit()
+            self.wait.until(lambda d: urlsplit(d.current_url).path == "/")
+            operations.append({"operation": "malformed_login_next", "input": value, "result_path": "/", "passed": True})
+            self.logout()
         write_json(self.folder / "extra-ui-operations.json", {"operations": operations, "upstream_http": list(self.proxy.records)})
+
+    def render_diagrams(self):
+        records = []
+        for name, width, height in (("lab04-user-flow", 1120, 1200), ("lab04-admin-flow", 1120, 1110), ("lab04-pages", 1440, 1110)):
+            self.driver.execute_cdp_cmd("Emulation.setDeviceMetricsOverride", {"width": width, "height": height, "deviceScaleFactor": 1, "mobile": False})
+            source = ROOT / f"docs/diagrams/{name}.svg"
+            self.driver.get(source.as_uri())
+            assert self.driver.find_elements(By.TAG_NAME, "svg")
+            target = ROOT / f"docs/diagrams/{name}.png"
+            self.driver.save_screenshot(str(target))
+            records.append({"source": source.relative_to(ROOT).as_posix(), "image": target.relative_to(ROOT).as_posix(), "viewport": [width,height],
+                            "source_sha256": hashlib.sha256(source.read_bytes()).hexdigest(), "image_sha256": hashlib.sha256(target.read_bytes()).hexdigest()})
+        write_json(self.folder / "diagram-render.json", records)
 
 
 def main():
@@ -589,6 +609,8 @@ def main():
     folder.mkdir(parents=True)
     before = development_counts()
     cases = list(csv.DictReader((ROOT / "docs/lab02-web-blackbox-design.csv").open(encoding="utf-8-sig", newline="")))
+    runner_hash = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    design_hash = hashlib.sha256((ROOT / "docs/lab02-web-blackbox-design.csv").read_bytes()).hexdigest()
     if args.only:
         cases = [case for case in cases if case["case_id"] in args.only.split(",")]
     source_hashes = {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
@@ -604,6 +626,7 @@ def main():
         if args.gallery:
             try:
                 run.acceptance_gallery()
+                run.render_diagrams()
             except Exception as error:
                 gallery_error = {"type": type(error).__name__, "error": str(error)[:2000]}
                 run.screenshot("gallery-failure")
@@ -612,7 +635,8 @@ def main():
             run.close()
     after = development_counts()
     summary = {"recorded_at": datetime.now(SH).isoformat(), "parent_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT).decode().strip(),
-               "source_sha256": source_hashes, "browser": "Chrome", "browser_version": version, "database_identity": identity,
+               "source_sha256": source_hashes, "runner_sha256": runner_hash, "design_sha256": design_hash,
+               "browser": "Chrome", "browser_version": version, "database_identity": identity,
                "total": len(results), "passed": sum(row["status"] == "passed" for row in results), "failed": sum(row["status"] == "failed" for row in results),
                "gallery_requested": args.gallery, "gallery_error": gallery_error, "development_before": before, "development_after": after,
                "development_counts_unchanged": before == after,

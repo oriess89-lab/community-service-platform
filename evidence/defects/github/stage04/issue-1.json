@@ -1,0 +1,16 @@
+{
+  "number": 1,
+  "title": "[S3/P1] 未登录修改资料触发TypeError而非登录业务错误",
+  "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/1",
+  "state": "closed",
+  "created_at": "2026-11-27T07:31:26Z",
+  "closed_at": "2026-11-27T07:47:51Z",
+  "body": "# DEF-001 未登录修改资料抛出内部类型异常\n\n- 状态：已重现，待修复与回归。\n- 严重程度：S3；优先级：P1。\n- 模块：UserService.update_profile / 用户管理。\n- 需求：FR-AUTH-02、NFR-SEC-01；代码版本35b19c3。\n- 用例：tests/mysql/test_persistence.py::test_profile_change_without_login_has_business_error。\n- 环境：Python3.11.9，MySQL8.0.43，community_test专用账号。\n- 前置：存在目标测试用户，调用者未登录。\n- 重现：UserService.update_profile(None, 已有目标ID, 合法邮箱, 合法手机号)。\n- 预期：明确RuleViolation(LOGIN_REQUIRED)，不修改资料。\n- 实际：在lock_users排序[None,目标ID]时产生TypeError，未返回预期业务错误；事务退出回滚，无资料变更。\n- 证据：evidence/construction/lab03/runs/20261127-152831-935998-first-db/pytest.txt及脱敏JUnit。\n- 原因：进入锁排序前未验证调用身份，混合None和int无法排序。\n- 修复方案：先验证身份，并对锁标识作类型防护；不修改业务规则或测试预期。\n- 回归：待实际执行后补充。\n\n另外三条首轮失败为测试对MySQL3819异常类别的错误假设，不属于产品缺陷，不另建虚假Issue。\n",
+  "comments": [
+    {
+      "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/1#issuecomment-7212827121",
+      "created_at": "2026-11-27T07:47:49Z",
+      "body": "已确认并修复。\n\n- 原因：未验证身份便排序锁ID，None和int混合产生TypeError。\n- 修复提交：4f9d9c6（后续ad18e08保留修复）。\n- 回归用例：test_profile_change_without_login_has_business_error。\n- 实际结果：明确LOGIN_REQUIRED，无资料写入；最新全量175通过，0失败/错误/跳过。\n- 证据：evidence/construction/lab03/runs/20261127-154010-970347-verified-regression/run.json及脱敏JUnit；开发库计数未改变。\n- 验证结论：允许关闭，未放宽业务规则。\n"
+    }
+  ]
+}

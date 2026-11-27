@@ -1,0 +1,32 @@
+[
+  {
+    "source": "docs/diagrams/lab04-user-flow.svg",
+    "image": "docs/diagrams/lab04-user-flow.png",
+    "viewport": [
+      1120,
+      1200
+    ],
+    "source_sha256": "6a686e515ef712f979eff2acf33efdf9407ae3ec3bff06d07beb959845523752",
+    "image_sha256": "d4c7e7461d5723d2c113c06efcc3516baabea20fa1b1d5d8e1c7bb805bd36dea"
+  },
+  {
+    "source": "docs/diagrams/lab04-admin-flow.svg",
+    "image": "docs/diagrams/lab04-admin-flow.png",
+    "viewport": [
+      1120,
+      1110
+    ],
+    "source_sha256": "6c5ae44fe6bdc6f33ea74f3499385ca79a7c797b1d3afe761158e4ff0f8c120f",
+    "image_sha256": "e28e6a36f9943d90f0e487719f80ed3289d5a93524c9a0b0fd2671000651ff3f"
+  },
+  {
+    "source": "docs/diagrams/lab04-pages.svg",
+    "image": "docs/diagrams/lab04-pages.png",
+    "viewport": [
+      1440,
+      1110
+    ],
+    "source_sha256": "078ea5156d3e1f66d06cf6f780421869f933399cd2eae759a798b7d254d4b239",
+    "image_sha256": "4fd62210bbfdad0407f0f4a384e220d29d85ea4c6d5b86b14a3d2b4b77d72f8f"
+  }
+]

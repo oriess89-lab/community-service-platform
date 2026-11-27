@@ -1,0 +1,28 @@
+{
+  "stage04_new_defects": 1,
+  "stage04_closed_after_verification": 1,
+  "previous_closed_preserved": 2,
+  "issues": [
+    {
+      "number": 1,
+      "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/1",
+      "state": "closed",
+      "created_at": "2026-11-27T07:31:26Z",
+      "closed_at": "2026-11-27T07:47:51Z"
+    },
+    {
+      "number": 2,
+      "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/2",
+      "state": "closed",
+      "created_at": "2026-11-27T07:38:10Z",
+      "closed_at": "2026-11-27T07:47:56Z"
+    },
+    {
+      "number": 3,
+      "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/3",
+      "state": "closed",
+      "created_at": "2026-11-27T12:46:22Z",
+      "closed_at": "2026-11-27T12:54:53Z"
+    }
+  ]
+}

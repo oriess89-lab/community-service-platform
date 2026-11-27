@@ -1,0 +1,198 @@
+{
+  "case_id": "WEB-REG-U01",
+  "expected": "注册成功且新增一条哈希密码账号",
+  "started_at": "2026-11-27T20:55:59.883933+08:00",
+  "design_input": {
+    "username": "a_1"
+  },
+  "precondition": "重复类预先存在resident_01，其他用例不存在该用户名；其他字段独立合法",
+  "steps": "真实浏览器打开对应页面→输入/操作→提交→检查页面跳转和提示→记录HTTP状态→按用例检查数据库",
+  "status": "passed",
+  "before": {
+    "users": 3,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "after": {
+    "users": 4,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "register_post_status": [
+    302
+  ],
+  "network": [
+    {
+      "path": "/auth/register",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/auth/login",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    }
+  ],
+  "page_text": "注册成功，请使用新账号登录。\n你的社区生活小帮手\n欢迎回来。\n把便利，留给日常。\n登录后即可预约服务、查看办理进度，\n也欢迎分享每一次被照顾的感受。\n邻\n里\n登录账号\n还没有账号？免费注册\n用户名\n请输入注册时使用的用户名。\n密码\n登录",
+  "password_hash_verified": true,
+  "original_password_browser_login": true,
+  "screenshot": "screenshots/WEB-REG-U01.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/auth/register",
+      "upstream_status": 200,
+      "response_bytes": 3958,
+      "response_dropped": false,
+      "at": 205393.859
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 200,
+      "response_bytes": 232111,
+      "response_dropped": false,
+      "at": 205394.078
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 200,
+      "response_bytes": 20134,
+      "response_dropped": false,
+      "at": 205394.078
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 200,
+      "response_bytes": 5041,
+      "response_dropped": false,
+      "at": 205394.093
+    },
+    {
+      "method": "POST",
+      "path": "/auth/register",
+      "upstream_status": 302,
+      "response_bytes": 209,
+      "response_dropped": false,
+      "at": 205394.39
+    },
+    {
+      "method": "GET",
+      "path": "/auth/login",
+      "upstream_status": 200,
+      "response_bytes": 2808,
+      "response_dropped": false,
+      "at": 205394.406
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205394.437
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205394.437
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205394.437
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "upstream_status": 302,
+      "response_bytes": 189,
+      "response_dropped": false,
+      "at": 205394.875
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "upstream_status": 200,
+      "response_bytes": 5370,
+      "response_dropped": false,
+      "at": 205394.906
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205394.937
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205394.937
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 205394.937
+    }
+  ]
+}

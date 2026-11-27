@@ -1,0 +1,614 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=977&slot_id=1007",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "pending",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "pending",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "pending",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": false,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "pending",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "pending",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/admin",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/bookings",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "pending",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/bookings",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "pending",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/admin/bookings/236/status",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "confirmed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/admin/bookings",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/bookings",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "confirmed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/admin/bookings/236/status",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": "/admin/bookings",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": false,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/236",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/reviews",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/reviews/56",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/reviews/56",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": [
+        {
+          "id": 30,
+          "invitation_id": 56,
+          "score": 5
+        }
+      ]
+    },
+    "location": "/reviews",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/reviews",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": [
+        {
+          "id": 30,
+          "invitation_id": 56,
+          "score": 5
+        }
+      ]
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/reviews/56",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": [
+        {
+          "id": 30,
+          "invitation_id": 56,
+          "score": 5
+        }
+      ]
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/reviews/56",
+    "status": 409,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [
+        {
+          "id": 236,
+          "user_id": 2594,
+          "slot_id": 1007,
+          "status": "completed",
+          "active_user_id": 2594
+        }
+      ],
+      "invitations": [
+        {
+          "id": 56,
+          "booking_id": 236
+        }
+      ],
+      "reviews": [
+        {
+          "id": 30,
+          "invitation_id": 56,
+          "score": 5
+        }
+      ]
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  }
+]

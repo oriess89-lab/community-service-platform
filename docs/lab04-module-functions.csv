@@ -1,0 +1,7 @@
+﻿module,routes,implemented,source,verification
+用户管理,/auth/register/login/logout/profile,注册登录退出、资料、唯一性、密码哈希、闲置和停用,app/blueprints/auth.py;app/web/security.py,37条注册浏览器例、Web身份/资料/安全用例
+服务查询,/services; /services/<id>,分类、字面关键词、详情、北京时间时段及剩余名额,app/blueprints/catalog.py,9条浏览器搜索及7种Web目录冲突
+在线预约,/bookings; /new; /result; /<id>; /<id>/cancel,提交、本人记录、取消、防重复与幂等结果查询,app/blueprints/booking.py;app/static/js/site.js,10条浏览器预约场景、事务/并发基线
+公告资讯,/announcements; /<id>,已发布列表/详情/字面搜索、空状态、草稿404,app/blueprints/news.py,Web公告转义/可见性及真实页面/发布下架操作
+反馈评价,/reviews; /reviews/<id>,本人邀请、1—5分、提交一次、历史查询、归属检查,app/blueprints/feedback.py,Web全链路/重复/越权及浏览器评价闭环
+后台管理,/admin及六项后台导航,概览、用户停用恢复、分类/服务/时段管理、预约表驱动、公告维护,app/blueprints/admin.py;app/services/admin.py,10条服务/并发测试、Web后台及额外真实UI提交

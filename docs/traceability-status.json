@@ -4,8 +4,9 @@
     "evidence": "evidence/environment/git-history-audit.json;evidence/environment/github-sync/20261127-144731.json"
   },
   "NFR-TEST-01": {
-    "status": "三库隔离基线及第三阶段全量/正式分范围覆盖已有证据；系统测试后续",
-    "evidence": "docs/lab03-test-summary.md;evidence/construction/lab03/summary.json"
+    "status": "208项全回归及分范围覆盖已验证；原175/白盒快照保留；系统测试后续",
+    "artifact": "docs/lab04-test-summary.md",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "C2-1": {
     "status": "实验二本阶段已完成，详见阶段验收",
@@ -73,16 +74,19 @@
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
   "T1-2": {
-    "status": "页面黑盒设计完成；尚未执行，实际结果留空",
-    "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T1-3": {
-    "status": "页面黑盒设计完成；尚未执行，实际结果留空",
-    "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T1-4": {
-    "status": "页面黑盒设计完成；尚未执行，实际结果留空",
-    "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T2-1": {
     "status": "正式白盒与单元测试已完成；完整素材待最终Word汇编",
@@ -115,58 +119,59 @@
     "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "BR-05": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-06": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-07": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-08": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-09": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-10": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "US-05": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "US-07": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "US-10": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-11": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T1-1": {
-    "status": "统一六模块需求阅读和基线已落实；页面功能测试仍待实现后执行",
-    "artifact": "docs/requirements.md;docs/user-stories.md"
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "NFR-PROC-01": {
     "status": "两阶段真实增量、TDD及本轮真实重构已落实；实验五两种重构与最终交付仍待后续",
@@ -248,89 +253,338 @@
     "evidence": "evidence/testing/lab02/formal-stage03/paths-and-conditions.json;evidence/construction/lab03/summary.json"
   },
   "T3-1": {
-    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
-    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-2": {
-    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
-    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-3": {
-    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
-    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-4": {
-    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
-    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-5": {
-    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
-    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-6": {
-    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
-    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-7": {
-    "status": "自底向上方案及服务/数据库集成已有实际结果；Web登录/跳转/会话/CSRF仍待实验四",
-    "artifact": "docs/lab03-integration-plan.md;reports/testing/lab03-preparation.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "FR-AUTH-01": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "FR-AUTH-02": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "FR-BOOK-01": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "FR-BOOK-02": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "FR-REVIEW-01": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-12": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "US-09": {
-    "status": "领域/持久化/事务服务已实现并验证；相应页面交互待实验四",
-    "artifact": "app/services;app/models;docs/lab03-contracts.md",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-16": {
-    "status": "业务层幂等与参数冲突真实并发验证完成；浏览器请求未达/响应丢失仍待后续",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "BR-17": {
-    "status": "真实InnoDB事务/行锁/重叠并发/flush后回滚已验证；性能负载及Web端到端后续",
-    "evidence": "evidence/construction/lab03/summary.json"
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T5-2": {
-    "status": "两条真实缺陷已用GitHub Issues记录并关联证据，后续持续管理",
-    "evidence": "evidence/defects/stage03-lifecycle.json"
+    "status": "真实缺陷管理持续；原#1/#2保留关闭，新增#3修复/208回归后真实关闭",
+    "artifact": "reports/testing/lab05-management.md;evidence/defects/DEF-003.md",
+    "evidence": "evidence/defects/stage04-lifecycle.json"
   },
   "T5-3": {
-    "status": "两条真实缺陷已修复、验证并关闭，后续持续跟踪",
-    "evidence": "evidence/defects/stage03-lifecycle.json"
+    "status": "真实缺陷管理持续；原#1/#2保留关闭，新增#3修复/208回归后真实关闭",
+    "artifact": "reports/testing/lab05-management.md;evidence/defects/DEF-003.md",
+    "evidence": "evidence/defects/stage04-lifecycle.json"
+  },
+  "C4-PURPOSE-1": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-1": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-2": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-3": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-4": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-5": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-6": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-7": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-8": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-SUBMIT-1": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-SUBMIT-2": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-SUBMIT-3": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-SUBMIT-4": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-SUBMIT-5": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "C4-SUBMIT-6": {
+    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
+    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T1-PURPOSE-1": {
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T1-5": {
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T1-6": {
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T1-7": {
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T1-SUBMIT-1": {
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T1-SUBMIT-2": {
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T1-SUBMIT-3": {
+    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
+    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T3-PURPOSE-1": {
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T3-SUBMIT-1": {
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T3-SUBMIT-2": {
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T3-SUBMIT-3": {
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "T3-SUBMIT-4": {
+    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
+    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "FR-CAT-01": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "FR-NEWS-01": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "FR-ADMIN-01": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "BR-01": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "BR-02": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "BR-03": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "BR-04": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "BR-13": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "BR-14": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "BR-15": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-01": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-02": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-03": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-04": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-06": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-08": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-11": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-12": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-13": {
+    "status": "本阶段六模块实现与对应业务验证完成；系统专项测试另行执行",
+    "artifact": "docs/lab04-module-functions.csv;app/blueprints;app/web;app/services",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "US-14": {
+    "status": "本地启动、可复现数据与隔离证据完成；正式重构、系统测试和最终Word交付后续",
+    "artifact": "docs/lab04-runbook.md",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "NFR-UX-01": {
+    "status": "统一暖绿圆角、交互反馈与三种代表分辨率已有真实截图；九组合兼容性后续",
+    "artifact": "app/static;docs/stage04-gallery.html",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+  },
+  "NFR-SEC-01": {
+    "status": "安全机制及CSRF/权限/归属/真实闲置/安全跳转已验证；正式系统安全测试仍待下一阶段",
+    "artifact": "app/web/security.py;tests/mysql/test_stage04_web.py",
+    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   }
 }
