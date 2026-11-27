@@ -161,5 +161,13 @@
   },
   "BR-11": {
     "status": "仅状态决策标志已实现；邀请写入/唯一性/事务仍待后续"
+  },
+  "T1-1": {
+    "status": "统一六模块需求阅读和基线已落实；页面功能测试仍待实现后执行",
+    "artifact": "docs/requirements.md;docs/user-stories.md"
+  },
+  "NFR-PROC-01": {
+    "status": "两阶段真实增量、TDD及本轮真实重构已落实；实验五两种重构与最终交付仍待后续",
+    "evidence": "docs/lab02-tdd.md;evidence/construction/lab02/mapping.json"
   }
 }

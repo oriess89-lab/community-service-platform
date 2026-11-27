@@ -30,7 +30,7 @@ validate_capacity为O(1)容量判定，count_occupied/validate_booking对快照�
 | Red | 99失败、0错误；不存在导入/语法失败凑数 | dc5664e，red/run.json及源码 |
 | Green | 原99项全通过，测试源码不变 | a8d2e21，green/run.json |
 | Refactor | 提取已验证快照计数；119全量通过 | 070e873，refactor/run.json |
-| 覆盖审查补充 | 5条防御分支补测，124全量通过 | review/run.json；后续提交见Git历史 |
+| 覆盖审查补充 | 5条防御分支补测，124全量通过 | 51fefc8，review/run.json及mapping.json |
 | 纯模块黑盒独立执行 | 55/55通过，实际返回及错误码逐条保存 | blackbox/execution.csv及summary.json |
 | 覆盖审查后测量 | 104核心通过，153/153语句、66/66分支 | evidence/testing/lab02/coverage-reviewed |
 

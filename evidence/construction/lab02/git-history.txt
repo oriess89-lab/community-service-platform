@@ -1,0 +1,55 @@
+commit 51fefc8a986a2d65260e78f55a3c984a76a29e73
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-27T15:09:52+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-27T15:09:52+08:00
+
+    test: 补齐规则防护与黑白盒设计并保存实验二报告证据
+
+commit 070e873bb4172c08223e07ee647c05402b01dc77
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-27T14:52:29+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-27T14:52:29+08:00
+
+    refactor: 复用已验证预约快照并通过119项全量回归
+
+commit a8d2e21f74bb46b54a9170b33326afcf8ad56747
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-27T14:51:48+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-27T14:51:48+08:00
+
+    feat: 实现预约容量时段输入及状态规则使99项测试通过
+
+commit dc5664e4119a14005c7b853c3b1b05bfb8ab5a3f
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-27T14:50:25+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-27T14:50:25+08:00
+
+    test: 添加预约规则行为测试并记录真实 Red 结果
+
+commit 30a11256155f95edaa36e047e097fc9c530a4ff3
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-27T14:48:23+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-27T14:48:23+08:00
+
+    chore: 核验三库隔离并完成实验一远程同步收尾
+
+commit 2ababdc41da3534378a24b28cf7d33a40abb79fd
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-26T23:12:50+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-26T23:12:50+08:00
+
+    docs: 保存首次提交记录与阶段验证证据映射
+
+commit 146fefadb190b549824340cdf1578a00408d1305
+Author:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+AuthorDate: 2026-11-26T23:12:05+08:00
+Commit:     yyj <16376351+youngyj6@user.noreply.gitee.com>
+CommitDate: 2026-11-26T23:12:05+08:00
+
+    chore: 初始化社区便民服务平台与联合实验基线

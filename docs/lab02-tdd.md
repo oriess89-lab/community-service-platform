@@ -7,7 +7,7 @@
 | Red | 99失败、0错误、0跳过，pytest退出1 | dc5664e | evidence/construction/lab02/red |
 | Green | 原99项全部通过，测试源码摘要与Red一致 | a8d2e21 | evidence/construction/lab02/green |
 | Refactor | 99核心+20基线共119全部通过 | 070e873 | evidence/construction/lab02/refactor |
-| 覆盖审查后补充 | 增加5条已存在错误分支的测试，124项全量通过 | 后续测试提交，见最终版本映射 | evidence/construction/lab02/review |
+| 覆盖审查后补充 | 增加5条已存在错误分支的测试，124项全量通过 | 51fefc8，核心代码仍为070e873 | evidence/construction/lab02/review |
 
 每个目录保存实际JUnit、完整控制台日志、执行命令、时间、parent_commit和核心源码快照及摘要。运行发生在该阶段提交前的工作树，parent_commit是实际父提交，不冒充测试时已经存在的目标提交。后续mapping.json把快照字节与相应真实提交核对关联。
 

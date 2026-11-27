@@ -31,6 +31,8 @@ for key, artifact in artifacts.items():
 for key in ("T1-2", "T1-3", "T1-4"):
     status[key] = {"status": "页面黑盒设计完成；尚未执行，实际结果留空",
                    "artifact": "docs/lab02-web-blackbox-design.csv;reports/testing/lab01-design.md"}
+status["T1-1"] = {"status": "统一六模块需求阅读和基线已落实；页面功能测试仍待实现后执行",
+                   "artifact": "docs/requirements.md;docs/user-stories.md"}
 for key in ("T2-1", "T2-2", "T2-3", "T2-4", "T2-5", "T2-6"):
     status[key] = {"status": "阶段二纯核心白盒准备及单元测试已有证据；实验三后按最终代码复核",
                    "artifact": "docs/lab02-whitebox.md;reports/testing/lab02-preparation.md",
@@ -42,6 +44,8 @@ for key in ("BR-05", "BR-06", "BR-07", "BR-08", "BR-09", "BR-10", "US-05", "US-0
 status["BR-11"] = {"status": "仅状态决策标志已实现；邀请写入/唯一性/事务仍待后续"}
 status["NFR-TEST-01"] = {"status": "三库隔离及纯核心当前覆盖快照已验证；完整系统测试待后续",
                          "evidence": "evidence/environment/mysql-isolation.json;evidence/testing/lab02/coverage-reviewed"}
+status["NFR-PROC-01"] = {"status": "两阶段真实增量、TDD及本轮真实重构已落实；实验五两种重构与最终交付仍待后续",
+                         "evidence": "docs/lab02-tdd.md;evidence/construction/lab02/mapping.json"}
 target.write_text(json.dumps(status, ensure_ascii=False, indent=2), encoding="utf-8")
 
 cases_path = ROOT / "docs/test-cases.csv"

@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-27T14:58:51.149290+08:00",
+  "recorded_at": "2026-11-27T15:09:54.286722+08:00",
   "phases": {
     "red": {
       "code_commit": "dc5664e4119a14005c7b853c3b1b05bfb8ab5a3f",
@@ -65,5 +65,6 @@
     "percent_branches_covered_display": "100"
   },
   "review_test_sha256": "8f321665552ceab6e87801539d4ca69bf1124ec2fad8e1f9adf4576f15c86fe9",
-  "scope": "current pure-rule snapshot, not final application coverage/condition/path statistics"
+  "scope": "current pure-rule snapshot, not final application coverage/condition/path statistics",
+  "review_test_commit": "51fefc8a986a2d65260e78f55a3c984a76a29e73"
 }
