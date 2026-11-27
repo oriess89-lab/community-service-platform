@@ -1,0 +1,51 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/auth/logout",
+    "status": 405,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/1/cancel",
+    "status": 405,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 302,
+    "location": "/",
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/profile",
+    "status": 302,
+    "location": "/auth/login?next=/auth/profile",
+    "server_session_present": false
+  }
+]

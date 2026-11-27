@@ -1,0 +1,32 @@
+{
+  "scenario": "reduce_capacity_vs_create",
+  "holder_connection": 115,
+  "transactions": [
+    {
+      "connection_id": 116,
+      "transaction_ready": 204151.796,
+      "finished": 204152.015
+    },
+    {
+      "connection_id": 117,
+      "transaction_ready": 204151.796,
+      "finished": 204152.015
+    }
+  ],
+  "outcomes": {
+    "0": {
+      "kind": "success"
+    },
+    "1": {
+      "kind": "business_rejection",
+      "code": "SLOT_FULL"
+    }
+  },
+  "overlap": true,
+  "final": {
+    "capacity": 0,
+    "active": true,
+    "occupied": 0,
+    "total_records": 0
+  }
+}

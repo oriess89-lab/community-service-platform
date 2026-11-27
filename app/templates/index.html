@@ -1,30 +1,7 @@
-{% extends 'base.html' %}
+{% extends 'base.html' %}{% from 'macros.html' import service_card,empty %}
 {% block content %}
-<section class="welcome mb-5" aria-labelledby="welcome-title">
-  <div class="welcome-copy">
-    <p class="eyebrow">社区里的每一件小事，都值得被照顾</p>
-    <h1 id="welcome-title">便民服务，就在身边。</h1>
-    <p class="lead mt-3">查找社区服务，安排合适时间，让日常生活更从容。</p>
-    <p class="stage-note mt-4">平台建设中 · 服务功能将逐步开放</p>
-  </div>
-  <div class="welcome-art" aria-hidden="true"><div class="sun"></div><div class="house"><div class="window"></div><div class="door"></div></div><div class="plant"></div></div>
-</section>
-<section aria-labelledby="modules-title">
-  <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
-    <h2 id="modules-title" class="h4 mb-0">社区服务，一处汇集</h2>
-    <span class="text-secondary">六大服务板块</span>
-  </div>
-  <div class="row g-4">
-    {% for name, prefix, label, description in modules %}
-    <div class="col-12 col-md-6 col-lg-4">
-      <article class="module-card h-100" data-module="{{ name }}">
-        <span class="module-symbol" aria-hidden="true">{{ label[0] }}</span>
-        <h3 class="h5 mt-3">{{ label }}</h3>
-        <p class="text-secondary mb-3">{{ description }}</p>
-        <span class="coming-soon">即将开放</span>
-      </article>
-    </div>
-    {% endfor %}
-  </div>
-</section>
+<section class="welcome" aria-labelledby="welcome-title"><div class="welcome-copy"><p class="eyebrow">HELLO, NEIGHBOR · 你好，邻里</p><h1 id="welcome-title">小事有人帮，<br>生活有温度。</h1><p class="lead">连接身边的好服务，照顾日常的每一件小事。<br>找服务、约时间，社区生活从容一点。</p><div class="d-flex flex-wrap gap-3"><a class="btn btn-primary btn-lg" href="{{ url_for('catalog.listing') }}">发现社区服务 <span aria-hidden="true">↗</span></a><a class="btn btn-light btn-lg" href="{{ url_for('booking.listing') }}">查看我的预约</a></div><div class="hero-note"><span class="live-dot"></span> 便捷预约 · 进度可查 · 真实反馈</div></div><div class="welcome-art" aria-hidden="true"><div class="art-orbit"></div><div class="sun"></div><div class="house"><div class="roof"></div><div class="window"></div><div class="door"></div></div><div class="plant"></div><span class="art-note">身边的服务，刚刚好。</span><span class="art-heart">♡</span></div></section>
+<section class="quick-links"><a href="{{ url_for('catalog.listing') }}"><span>⌂</span><div><b>找到需要的服务</b><small>分类清晰，轻松选择</small></div><i>↗</i></a><a href="{{ url_for('booking.listing') }}"><span>▦</span><div><b>安排一个好时间</b><small>预约与进度，一处查看</small></div><i>↗</i></a><a href="{{ url_for('feedback.listing') }}"><span>☆</span><div><b>分享服务体验</b><small>让每一份反馈都有回应</small></div><i>↗</i></a></section>
+<section class="home-section"><div class="section-heading"><div><span class="eyebrow">SERVICES FOR YOU</span><h2>把日常，交给好服务。</h2></div><a class="text-link" href="{{ url_for('catalog.listing') }}">查看全部服务 →</a></div><div class="category-chips">{% for category in categories %}<a href="{{ url_for('catalog.listing',category=category.id) }}">{{ category.name }}</a>{% endfor %}</div><div class="row g-4">{% for service in services %}<div class="col-md-4">{{ service_card(service) }}</div>{% else %}{{ empty('服务正在准备中','社区服务开放后，将在这里与你见面。') }}{% endfor %}</div></section>
+<section class="home-section news-home"><div><span class="eyebrow">AROUND THE COMMUNITY</span><h2>社区里的新鲜事。</h2><p>重要通知与贴心提醒，<br>都在这里。</p><a class="text-link" href="{{ url_for('news.listing') }}">全部社区公告 →</a></div><div class="news-preview">{% for item in announcements %}<a href="{{ url_for('news.detail',announcement_id=item.id) }}"><span>{{ item.created_at|localtime('%m / %d') }}</span><b>{{ item.title }}</b><i>↗</i></a>{% else %}<p>暂时没有新公告，祝你今天愉快。</p>{% endfor %}</div></section>
 {% endblock %}

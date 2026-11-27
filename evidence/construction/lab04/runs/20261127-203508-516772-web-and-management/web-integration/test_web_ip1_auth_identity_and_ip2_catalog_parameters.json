@@ -1,0 +1,114 @@
+[
+  {
+    "method": "GET",
+    "path": "/bookings",
+    "status": 302,
+    "location": "/auth/login?next=/bookings",
+    "server_session_present": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/services",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/services/248",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/reviews",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/auth/profile",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new",
+    "status": 400,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=999999&slot_id=265",
+    "status": 404,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=248&slot_id=265",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/admin",
+    "status": 403,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/123",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/result?request_key=web_booking_0001",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  }
+]

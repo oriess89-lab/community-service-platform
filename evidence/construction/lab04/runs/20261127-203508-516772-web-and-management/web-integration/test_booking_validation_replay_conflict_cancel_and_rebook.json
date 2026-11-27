@@ -1,0 +1,114 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=258&slot_id=275",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 400,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=258&slot_id=275",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=258&slot_id=275",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=258&slot_id=275",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 409,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=258&slot_id=275",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 409,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/126/cancel",
+    "status": 302,
+    "location": "/bookings/126",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/new?service_id=258&slot_id=275",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/new",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  }
+]

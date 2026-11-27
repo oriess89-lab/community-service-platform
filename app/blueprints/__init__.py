@@ -14,6 +14,16 @@ MODULES = (
 
 def register_blueprints(app):
     app.register_blueprint(main_bp)
-    # 空 Blueprint 只标明边界；后续实验按增量添加各自路由与页面。
-    for name, prefix, _label, _description in MODULES:
-        app.register_blueprint(Blueprint(name, __name__, url_prefix=prefix))
+    if not app.config.get("SQLALCHEMY_DATABASE_URI"):
+        # 保留无数据库基础工程的原始回归契约，不将其当完整系统验收。
+        for name, prefix, _label, _description in MODULES:
+            app.register_blueprint(Blueprint(name, __name__, url_prefix=prefix))
+        return
+    from app.blueprints.auth import auth_bp
+    from app.blueprints.catalog import catalog_bp
+    from app.blueprints.booking import booking_bp
+    from app.blueprints.news import news_bp
+    from app.blueprints.feedback import feedback_bp
+    from app.blueprints.admin import admin_bp
+    for blueprint in (auth_bp, catalog_bp, booking_bp, news_bp, feedback_bp, admin_bp):
+        app.register_blueprint(blueprint)

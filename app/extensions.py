@@ -9,5 +9,13 @@ csrf = CSRFProtect()
 
 @login_manager.user_loader
 def load_user(user_id):
-    # 阶段一尚无用户模型。实验三/四接入持久化与真实会话。
-    return None
+    from flask import current_app
+    if not current_app.config.get("SQLALCHEMY_DATABASE_URI"):
+        return None
+    try:
+        identity = int(user_id)
+    except (TypeError, ValueError):
+        return None
+    from app.models import User
+    user = db.session.get(User, identity)
+    return user if user and user.active else None

@@ -1,0 +1,72 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "location": null,
+    "server_session_present": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "location": "/",
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/125",
+    "status": 403,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/bookings/125/cancel",
+    "status": 403,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/reviews/28",
+    "status": 403,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "POST",
+    "path": "/reviews/28",
+    "status": 403,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/bookings/result?request_key=other_request_0001",
+    "status": 200,
+    "location": null,
+    "server_session_present": true
+  },
+  {
+    "method": "GET",
+    "path": "/reviews/999999",
+    "status": 404,
+    "location": null,
+    "server_session_present": true
+  }
+]

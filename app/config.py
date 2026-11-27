@@ -29,8 +29,7 @@ def build_config():
         "SESSION_COOKIE_SAMESITE": "Lax",
         "SESSION_COOKIE_SECURE": environment == "production",
         "PERMANENT_SESSION_LIFETIME": timedelta(minutes=30),
-        # Cookie lifetime is NOT the idle-timeout implementation; actual activity
-        # tracking and tests are scheduled for construction lab 4.
+        # Cookie lifetime does not replace app.web.security's server activity table.
         "IDLE_TIMEOUT_SECONDS": idle_seconds,
         "MAX_CONTENT_LENGTH": 1024 * 1024,
         "TESTING": environment == "testing",

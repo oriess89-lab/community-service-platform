@@ -20,6 +20,11 @@ def create_app(test_config=None):
         from app import models  # 注册映射，不执行DDL或数据写入
         db.init_app(app)
     register_blueprints(app)
+    if app.config.get("SQLALCHEMY_DATABASE_URI"):
+        from app.web.common import install_web
+        from app.web.security import install_security
+        install_security(app)
+        install_web(app)
 
     from app.cli import register_commands
     register_commands(app)

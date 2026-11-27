@@ -1,0 +1,49 @@
+{
+  "recorded_at": "2026-11-27T20:35:13.739027+08:00",
+  "scenario": "conflicting_request",
+  "holder_connection": 117,
+  "transactions": [
+    {
+      "worker": 1,
+      "started": 204147.406,
+      "connection_id": 116,
+      "transaction_ready": 204147.406,
+      "lock_acquired": 204147.671,
+      "finished": 204147.671
+    },
+    {
+      "worker": 0,
+      "started": 204147.406,
+      "connection_id": 115,
+      "transaction_ready": 204147.406,
+      "finished": 204147.671
+    }
+  ],
+  "outcomes": [
+    {
+      "kind": "success",
+      "booking_id": 101,
+      "user_id": 868,
+      "slot_id": 204,
+      "status": "pending",
+      "replayed": false
+    },
+    {
+      "kind": "business_rejection",
+      "code": "IDEMPOTENCY_CONFLICT"
+    }
+  ],
+  "overlap_confirmed": true,
+  "final_records": [
+    {
+      "id": 101,
+      "user_id": 868,
+      "status": "pending",
+      "active_user_id": 868
+    }
+  ],
+  "record_count": 1,
+  "capacity": 3,
+  "consumed": 1,
+  "invitation_count": 0
+}
