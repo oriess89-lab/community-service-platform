@@ -42,7 +42,10 @@ def safe_next(value):
     if not isinstance(value, str):
         return None
     decoded = unquote(value)
-    parsed = urlsplit(decoded)
+    try:
+        parsed = urlsplit(decoded)
+    except ValueError:
+        return None
     if parsed.scheme or parsed.netloc or not decoded.startswith("/") or decoded.startswith("//") or "\\" in decoded or any(ord(char) < 32 for char in decoded):
         return None
     return value
