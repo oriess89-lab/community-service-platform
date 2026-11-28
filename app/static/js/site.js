@@ -11,7 +11,7 @@ const draftStorage = {
   set(key, value) { try { sessionStorage.setItem(key, JSON.stringify(value)); } catch {} },
   remove(key) { try { sessionStorage.removeItem(key); } catch {} }
 };
-document.querySelectorAll("form:not([data-booking-form])").forEach(form => {
+document.querySelectorAll('form:not([data-booking-form]):not([data-form="register"])').forEach(form => {
   form.addEventListener("submit", event => {
     if (form.dataset.confirm && !window.confirm(form.dataset.confirm)) { event.preventDefault(); return; }
     if (form.dataset.busy) { event.preventDefault(); return; }
@@ -80,5 +80,80 @@ if (bookingForm) {
         draftStorage.remove(storageKey);
       }
     } catch { node.textContent = "查询暂未完成，请检查网络后重试。"; }
+  });
+}
+
+// Registration keeps secrets only in the user's current password input elements.
+// It never serializes them into storage, cookies, HTML attributes or error messages.
+const registerForm = document.querySelector('[data-form="register"]');
+if (registerForm) {
+  registerForm.noValidate = true;
+  const fields = ['username', 'password', 'confirm_password', 'email', 'phone'];
+  const touched = new Set();
+  const feedback = registerForm.querySelector('[data-register-feedback]');
+  const button = registerForm.querySelector('button[type="submit"]');
+  let submitting = false;
+  function errorFor(name) {
+    const value = registerForm.elements[name].value;
+    const text = name === 'password' || name === 'confirm_password' ? value : value.trim();
+    if (!text) return '此项不能为空。';
+    if (name === 'username') {
+      if (text.length < 3 || text.length > 20) return '用户名长度为3—20个字符。';
+      if (!/^[A-Za-z0-9_]+$/.test(text)) return '用户名只允许英文字母、数字和下划线。';
+    }
+    if (name === 'password') {
+      if (Array.from(value).length < 8 || Array.from(value).length > 32) return '密码长度为8—32个字符。';
+      if (!/[A-Za-z]/.test(value) || !/[0-9]/.test(value)) return '密码至少包含一个字母和一个数字。';
+    }
+    if (name === 'confirm_password' && value !== registerForm.elements.password.value) return '两次输入的密码不一致。';
+    if (name === 'email' && (text.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text))) return '请输入有效的邮箱地址。';
+    if (name === 'phone' && !/^1[3-9][0-9]{9}$/.test(text)) return '请输入有效的中国大陆11位手机号。';
+    return '';
+  }
+  function showError(name, text) {
+    const input = registerForm.elements[name];
+    const node = registerForm.querySelector(`[data-error-for="${name}"]`);
+    node.id = `${name}-errors`;
+    node.textContent = text;
+    input.setAttribute('aria-describedby', node.id);
+    input.setAttribute('aria-invalid', String(Boolean(text)));
+  }
+  function validate(name) { const error = errorFor(name); showError(name, error); return !error; }
+  fields.forEach(name => {
+    const input = registerForm.elements[name];
+    input.addEventListener('blur', () => { touched.add(name); validate(name); });
+    input.addEventListener('input', () => {
+      if (touched.has(name)) validate(name);
+      if (name === 'password' && touched.has('confirm_password')) validate('confirm_password');
+    });
+  });
+  registerForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (submitting) return;
+    const checks = fields.map(name => { touched.add(name); return validate(name); });
+    if (checks.includes(false)) {
+      feedback.textContent = '请先检查标出的字段，当前输入仍保留在此页面。';
+      registerForm.elements[fields[checks.indexOf(false)]].focus();
+      return;
+    }
+    const body = new FormData(registerForm);
+    submitting = true; button.disabled = true; button.textContent = '正在注册…'; feedback.textContent = '正在提交，请稍候…';
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 10000);
+    try {
+      const response = await fetch(registerForm.action, {method:'POST',body,credentials:'same-origin',signal:controller.signal,
+        headers:{'Accept':'application/json','X-Requested-With':'XMLHttpRequest'}});
+      const result = await response.json();
+      if (response.ok && result.ok) {
+        registerForm.elements.password.value = ''; registerForm.elements.confirm_password.value = '';
+        window.location.assign(result.redirect); return;
+      }
+      feedback.textContent = result.message || '注册暂未完成，请检查信息。';
+      Object.entries(result.errors || {}).forEach(([name, errors]) => { if (fields.includes(name)) showError(name, errors.join(' ')); });
+    } catch {
+      feedback.textContent = '网络暂不可用，尚无法确认注册结果。请稍后尝试登录或检查账号，避免重复提交。';
+    } finally {
+      clearTimeout(timeout); submitting = false; button.disabled = false; button.textContent = '注册账号';
+    }
   });
 }

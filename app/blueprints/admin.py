@@ -103,9 +103,13 @@ def service_edit(service_id=None):
 @admin_bp.get("/slots")
 @admin_required
 def slots():
-    rows = db.session.scalars(select(BookingSlot).order_by(BookingSlot.starts_at.desc())).all()
+    order = request.args.get("sort", "asc")
+    if order not in {"asc", "desc"}:
+        abort(400)
+    keys = (BookingSlot.starts_at.asc(), BookingSlot.id.asc()) if order == "asc" else (BookingSlot.starts_at.desc(), BookingSlot.id.desc())
+    rows = db.session.scalars(select(BookingSlot).order_by(*keys)).all()
     occupied = dict(db.session.execute(select(BookingRecord.slot_id, func.count()).where(BookingRecord.active_user_id.is_not(None)).group_by(BookingRecord.slot_id)).all())
-    return render_template("admin/slots.html", slots=rows, occupied=occupied)
+    return render_template("admin/slots.html", slots=rows, occupied=occupied, selected_sort=order)
 
 
 @admin_bp.route("/slots/new", methods=["GET", "POST"])

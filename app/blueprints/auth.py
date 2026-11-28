@@ -1,13 +1,13 @@
-from flask import Blueprint, flash, redirect, render_template, request, url_for
+from flask import Blueprint, flash, jsonify, redirect, render_template, request, url_for
 from flask_login import current_user, login_required
 
 from app.domain.booking import RuleViolation
 from app.extensions import db
 from app.models import User
 from app.services.users import UserService
-from app.web.common import form_failure, sessions
+from app.web.common import business_status, form_failure, message, sessions
 from app.web.forms import ActionForm, LoginForm, ProfileForm, RegisterForm
-from app.web.security import safe_next, sign_in, sign_out
+from app.web.security import json_request, safe_next, sign_in, sign_out
 
 auth_bp = Blueprint("auth", __name__, url_prefix="/auth")
 
@@ -21,11 +21,17 @@ def register():
         try:
             UserService(sessions()).register(form.username.data, form.password.data, form.email.data, form.phone.data)
             flash("注册成功，请使用新账号登录。", "success")
+            if json_request():
+                return jsonify(ok=True, redirect=url_for("auth.login"))
             return redirect(url_for("auth.login"))
         except RuleViolation as error:
+            if json_request():
+                return jsonify(ok=False, message=message(error), code=error.code), business_status(error)
             status = form_failure(form, error)
     elif request.method == "POST":
         status = 400
+    if request.method == "POST" and json_request():
+        return jsonify(ok=False, message="请检查表单中的错误提示。", errors=form.errors), status
     return render_template("auth/register.html", form=form), status
 
 

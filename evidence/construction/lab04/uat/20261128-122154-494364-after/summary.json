@@ -1,0 +1,3484 @@
+{
+  "phase": "after",
+  "parent_commit": "9a0805757cabef9ada7308bb32973c05f4e463f9",
+  "source_sha256": {
+    "app/config.py": "94034c7c40c0b91778950380446a8f9b41e2bf08f26acae564eb1c056cd24ad6",
+    "app/extensions.py": "6e5dd3082ad2c1ce6a28990b29a488b1ed6095d32feb26eaeae66eca1b5715db",
+    "app/persistence.py": "eee62427028f4cbb8dfb135675c2b8516d6c570931ae882459d7ae5ad1451bf3",
+    "app/schema.py": "72467d46fa7307caa85ed8f47a693b82e77cc2c199c103dda967f0bf84765102",
+    "app/seed.py": "ee0a944222083c8b1b3b1e135d8972b944abc266cfcbde2f9b8fa4bbdcfb0e92",
+    "app/__init__.py": "bd32e642416765e22d9b126b61f9369d425d6314e93e8f3c2ca5a676a7f47150",
+    "app/blueprints/admin.py": "fcb8df6212ce6f7edf9a058eb414fb58e2531b290c1fca0eca9868938139dd07",
+    "app/blueprints/auth.py": "88f2b8af93ebcdcf8c15335d24f3becf57e70a7e68428cf5879074a1bb768644",
+    "app/blueprints/booking.py": "9d8cbf0bd3f447a114e59b592d66cfaa20b930074472b781b32cd41ff3826983",
+    "app/blueprints/catalog.py": "a061d19063fcb8b65918993f7aee7727d8ec9491b8565d27e9b3e90216dafd4a",
+    "app/blueprints/feedback.py": "33da31d95049fd16ba567620ce34f7b0cc82ab08af1a645aabff29497d1122cd",
+    "app/blueprints/main.py": "3446165420d6a81995526c11b4b2ea25b13c6966261238bfc43abe40aa136663",
+    "app/blueprints/news.py": "7a49354f3cf081e60a08e13ba750e8d94abd6b0f16c9c8636510ee9c797bc4e8",
+    "app/blueprints/__init__.py": "6ee09ed752850327b6861609db6093f1bc74a56974a33f61776af77a2bc54a5f",
+    "app/cli/__init__.py": "3755c3180834b35dbf1eb914f1ee38811e4fe3b92524814e2d3342197f20a52b",
+    "app/domain/booking.py": "08c5b170019c81aff5fef03cd57bd2885e0f76e68b60afbe22dc467fc3dc6bb9",
+    "app/domain/users.py": "c20c71da04f2c5520e9d04f56e778c9189af26ba9dc2e66b021f4f2b0dcf38ce",
+    "app/domain/__init__.py": "e65954bf9b86402338c303ef3d3dcca2818cb697767dd001b6ec47a52aa45926",
+    "app/models/entities.py": "3e45c3ed93318cb7e2020599e6821b6376d3757a13760a7f18eb2162e3593927",
+    "app/models/__init__.py": "595a75f95dcd03baa7eb876f5b448b5e45e2846b6976232c098e074683d55641",
+    "app/repositories/data.py": "7cc864b9156437670a4d7fee505895fc722246ed8f0b4f8ff830c463adbaacef",
+    "app/repositories/__init__.py": "ba515c47c0fdcdb7a970adb27f085db0bf235e81d7aa078b4608e0bd1c8addac",
+    "app/services/admin.py": "72f118ecc1fb78de51ab5bd67272a6eef256e52c926b175f435bdd21ced6e45c",
+    "app/services/booking.py": "1367dc671337724b29445cae81cc5ff5b3aee1ab01163bc938379b60481712d7",
+    "app/services/users.py": "4988582e1b31f5a0b273d232c5194dfbc3535312006ee0e4868ada3390ad70f2",
+    "app/services/__init__.py": "bbd3f223673f978eb886d58e0a36bad9d803dced57e5fe30f4d4aa01041ed1fd",
+    "app/static/css/site.css": "b1080221925320656ca4bbb24857c983234ddc022ac93da3579436f8b09b16e9",
+    "app/static/js/site.js": "3f810be7e7f598d0e9d45f78bb446e916f579dbb0d77f0a19f9a26185abb670b",
+    "app/static/vendor/BOOTSTRAP-LICENSE.txt": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+    "app/static/vendor/bootstrap.min.css": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede",
+    "app/templates/base.html": "a433695dbb81f3eae4bf7d7d2ad817b07d6f712c0f0662ca23a2fa245a75c885",
+    "app/templates/error.html": "b1eac467619ebbd2119476d397f1db0da62e847c7f1077ed591b3a18dce8a1aa",
+    "app/templates/foundation.html": "fbf61fecd516ab6fac1f9b7fbb5f79825a96d5a3924333c5f3f319026a77d508",
+    "app/templates/index.html": "507047398b2d6a3bba0d6ab4e35c86f381d201353217e76a174a5a2bd7a2b991",
+    "app/templates/macros.html": "bafbfddca46d8474a1e65825b14f59c9bdc52873bd50f1bec182d3932b8bc244",
+    "app/templates/admin/announcements.html": "58e4384329183c1e7ccde20dd162333dccf00667726f3476fee18f7ca52a3d76",
+    "app/templates/admin/base.html": "d4c6ab9d575e122f99f2572400032c34372594dc17e85ce62a707a9948cc5b30",
+    "app/templates/admin/bookings.html": "2908293bf1ebbb48c6bbb38ae124b73362da21a62eb1ed0d4924ca3b61e30253",
+    "app/templates/admin/edit.html": "0d33d491897e751fdbe7ada5fc774d03acc895874c8e53e218f74c019a41a2aa",
+    "app/templates/admin/index.html": "be643d725c2b50e233103535f248a7e87127624df9954d25cd040d0bdff12c84",
+    "app/templates/admin/services.html": "ee7aa22e73b4da1661b6a27ee7f608064cababe72e80b45f95558d47dbff3437",
+    "app/templates/admin/slots.html": "b11cd2db8576a41620d3e92ab53828557d3e09cb9ea4c5dab35fc979b2aae6a1",
+    "app/templates/admin/users.html": "29b23f23ac32630fe8b6e7026cbf77187ce2ee3ecef1ace31ae36073a9486a46",
+    "app/templates/auth/login.html": "b6469b2c5cdcb5f449c6569b314810e642b49fb1ff509d0c0477ce521a1402e3",
+    "app/templates/auth/profile.html": "409181fcb2a200701dc6b71a430a9384d6c70d2a3639b812f5ff16858a67363b",
+    "app/templates/auth/register.html": "dc4a33a3f2a0a964551c84afd421c96f98b2fd7ce492322d647e673e3fe7344e",
+    "app/templates/booking/detail.html": "5374f09926df0dd7cf0fee6c319dca8736a1fce0634a9e4be18c027118972316",
+    "app/templates/booking/form.html": "c5f99dd7f132aa21482d70c039af2c8554c002ad53bc868d14ed6caa6a8e54c9",
+    "app/templates/booking/list.html": "29e32904567ed951f026efe8a59310f97ce3eb3ecf33c972ecdf92145fff9c35",
+    "app/templates/catalog/detail.html": "8a05b2f01336811b29fd9a7e114a2f87e9e8b84844373a0367b0df740fef5e0f",
+    "app/templates/catalog/list.html": "65a6c5fbb05b1a5174012e01f6b29a4f7073a57089f2ccdb38b7cb2850420a3d",
+    "app/templates/feedback/form.html": "c271456d34bcab3dc7bf0e9ad5a2a426629348a7df07ca659c2aa1663d883992",
+    "app/templates/feedback/list.html": "188e70b764e1501b0b99881fbde3a7e1d6796ec3ebea2e5e683337098465d53f",
+    "app/templates/news/detail.html": "d56bda9087fa5037e40ae327dc2185722f45af9792bb1d46b6117279c3228ca7",
+    "app/templates/news/list.html": "101bbbd1f80941f70044b5571ee2ef9ca716d0417479c1407207fa2f789f6b2a",
+    "app/web/common.py": "7ad84f64959d8b548ee39e66f394951512a729200955cfe91e705d91241a83ef",
+    "app/web/forms.py": "f725bb08b6abef49b6a1440a9772bb9be69019742c6bf60317c74844f1ef04ad",
+    "app/web/security.py": "80ab546495a1d79347bdc915da911e06d1b3b9477d7108c773a81f9febbaddfc",
+    "app/web/__init__.py": "791860bc15018ac85ed9d27be7b5ee87ddf2300e5e3f0fd5e38c7e094074e4fb"
+  },
+  "database": "community_test",
+  "development_counts_unchanged": true,
+  "development_before": {
+    "identity": {
+      "database": "community_dev",
+      "account": "community_app@127.0.0.1",
+      "isolation": "READ-COMMITTED"
+    },
+    "counts": {
+      "announcements": 3,
+      "schema_versions": 1,
+      "service_categories": 3,
+      "users": 3,
+      "service_items": 4,
+      "booking_slots": 15,
+      "booking_records": 5,
+      "review_invitations": 1,
+      "reviews": 1
+    }
+  },
+  "development_after": {
+    "identity": {
+      "database": "community_dev",
+      "account": "community_app@127.0.0.1",
+      "isolation": "READ-COMMITTED"
+    },
+    "counts": {
+      "announcements": 3,
+      "schema_versions": 1,
+      "service_categories": 3,
+      "users": 3,
+      "service_items": 4,
+      "booking_slots": 15,
+      "booking_records": 5,
+      "review_invitations": 1,
+      "reviews": 1
+    }
+  },
+  "records": [
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "services",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 361.5,
+              "height": 43,
+              "right": 1539.5,
+              "width": 100,
+              "x": 1439.5,
+              "y": 318.5
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.796875,
+              "height": 42,
+              "right": 440.5,
+              "width": 96,
+              "x": 344.5,
+              "y": 442.796875
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.796875,
+              "height": 42,
+              "right": 546.5,
+              "width": 96,
+              "x": 450.5,
+              "y": 442.796875
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.796875,
+              "height": 42,
+              "right": 652.5,
+              "width": 96,
+              "x": 556.5,
+              "y": 442.796875
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1905,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/chrome-1920x1080-services.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "news",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 361.5,
+              "height": 43,
+              "right": 1547,
+              "width": 100,
+              "x": 1447,
+              "y": 318.5
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/chrome-1920x1080-news.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "home",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1905,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/chrome-1920x1080-home.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 385.5625,
+              "height": 43,
+              "right": 1568,
+              "width": 160,
+              "x": 1408,
+              "y": 342.5625
+            },
+            "text": "全部状态",
+            "textWidth": 56
+          }
+        ],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/chrome-1920x1080-admin-bookings.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "admin-slots",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 473.328125,
+              "height": 43,
+              "right": 703.5,
+              "width": 256,
+              "x": 447.5,
+              "y": 430.328125
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 140
+          }
+        ],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1905,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/chrome-1920x1080-admin-slots.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "services",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 353.5,
+              "height": 43,
+              "right": 1262.5,
+              "width": 100,
+              "x": 1162.5,
+              "y": 310.5
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.796875,
+              "height": 42,
+              "right": 163.5,
+              "width": 96,
+              "x": 67.5,
+              "y": 434.796875
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.796875,
+              "height": 42,
+              "right": 269.5,
+              "width": 96,
+              "x": 173.5,
+              "y": 434.796875
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.796875,
+              "height": 42,
+              "right": 375.5,
+              "width": 96,
+              "x": 279.5,
+              "y": 434.796875
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/chrome-1366x768-services.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "news",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 353.5,
+              "height": 43,
+              "right": 1262.5,
+              "width": 100,
+              "x": 1162.5,
+              "y": 310.5
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/chrome-1366x768-news.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "home",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/chrome-1366x768-home.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 377.5625,
+              "height": 43,
+              "right": 1283.5,
+              "width": 160,
+              "x": 1123.5,
+              "y": 334.5625
+            },
+            "text": "全部状态",
+            "textWidth": 56
+          }
+        ],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/chrome-1366x768-admin-bookings.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "admin-slots",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 465.328125,
+              "height": 43,
+              "right": 426.5,
+              "width": 256,
+              "x": 170.5,
+              "y": 422.328125
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 140
+          }
+        ],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/chrome-1366x768-admin-slots.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "services",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 333.4375,
+              "height": 43,
+              "right": 340,
+              "width": 305,
+              "x": 35,
+              "y": 290.4375
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.125,
+              "height": 40.390625,
+              "right": 112,
+              "width": 92,
+              "x": 20,
+              "y": 408.734375
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.125,
+              "height": 40.390625,
+              "right": 214,
+              "width": 92,
+              "x": 122,
+              "y": 408.734375
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.125,
+              "height": 40.390625,
+              "right": 316,
+              "width": 92,
+              "x": 224,
+              "y": 408.734375
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/chrome-375x667-services.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "news",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 338.4375,
+              "height": 43,
+              "right": 340,
+              "width": 305,
+              "x": 35,
+              "y": 295.4375
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/chrome-375x667-news.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "home",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/chrome-375x667-home.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 464.828125,
+              "height": 46,
+              "right": 180,
+              "width": 160,
+              "x": 20,
+              "y": 418.828125
+            },
+            "text": "全部状态",
+            "textWidth": 64
+          }
+        ],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/chrome-375x667-admin-bookings.png"
+    },
+    {
+      "browser": "chrome",
+      "version": "157.0.8103.79",
+      "page": "admin-slots",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 562.578125,
+              "height": 46,
+              "right": 355,
+              "width": 335,
+              "x": 20,
+              "y": 516.578125
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 160
+          }
+        ],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/chrome-375x667-admin-slots.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "services",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 361.5,
+              "height": 43,
+              "right": 1539.5,
+              "width": 100,
+              "x": 1439.5,
+              "y": 318.5
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.796875,
+              "height": 42,
+              "right": 440.5,
+              "width": 96,
+              "x": 344.5,
+              "y": 442.796875
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.796875,
+              "height": 42,
+              "right": 546.5,
+              "width": 96,
+              "x": 450.5,
+              "y": 442.796875
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.796875,
+              "height": 42,
+              "right": 652.5,
+              "width": 96,
+              "x": 556.5,
+              "y": 442.796875
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1905,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/edge-1920x1080-services.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "news",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 361.5,
+              "height": 43,
+              "right": 1547,
+              "width": 100,
+              "x": 1447,
+              "y": 318.5
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/edge-1920x1080-news.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "home",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1905,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/edge-1920x1080-home.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 385.5625,
+              "height": 43,
+              "right": 1568,
+              "width": 160,
+              "x": 1408,
+              "y": 342.5625
+            },
+            "text": "全部状态",
+            "textWidth": 56
+          }
+        ],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/edge-1920x1080-admin-bookings.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "admin-slots",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 473.328125,
+              "height": 43,
+              "right": 703.5,
+              "width": 256,
+              "x": 447.5,
+              "y": 430.328125
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 140
+          }
+        ],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1905,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/edge-1920x1080-admin-slots.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "services",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 353.5,
+              "height": 43,
+              "right": 1262.5,
+              "width": 100,
+              "x": 1162.5,
+              "y": 310.5
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.796875,
+              "height": 42,
+              "right": 163.5,
+              "width": 96,
+              "x": 67.5,
+              "y": 434.796875
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.796875,
+              "height": 42,
+              "right": 269.5,
+              "width": 96,
+              "x": 173.5,
+              "y": 434.796875
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.796875,
+              "height": 42,
+              "right": 375.5,
+              "width": 96,
+              "x": 279.5,
+              "y": 434.796875
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/edge-1366x768-services.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "news",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 353.5,
+              "height": 43,
+              "right": 1262.5,
+              "width": 100,
+              "x": 1162.5,
+              "y": 310.5
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/edge-1366x768-news.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "home",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/edge-1366x768-home.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 377.5625,
+              "height": 43,
+              "right": 1283.5,
+              "width": 160,
+              "x": 1123.5,
+              "y": 334.5625
+            },
+            "text": "全部状态",
+            "textWidth": 56
+          }
+        ],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/edge-1366x768-admin-bookings.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "admin-slots",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 465.328125,
+              "height": 43,
+              "right": 426.5,
+              "width": 256,
+              "x": 170.5,
+              "y": 422.328125
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 140
+          }
+        ],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1351,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/edge-1366x768-admin-slots.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "services",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 333.4375,
+              "height": 43,
+              "right": 340,
+              "width": 305,
+              "x": 35,
+              "y": 290.4375
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.125,
+              "height": 40.390625,
+              "right": 112,
+              "width": 92,
+              "x": 20,
+              "y": 408.734375
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.125,
+              "height": 40.390625,
+              "right": 214,
+              "width": 92,
+              "x": 122,
+              "y": 408.734375
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.125,
+              "height": 40.390625,
+              "right": 316,
+              "width": 92,
+              "x": 224,
+              "y": 408.734375
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/edge-375x667-services.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "news",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 338.4375,
+              "height": 43,
+              "right": 340,
+              "width": 305,
+              "x": 35,
+              "y": 295.4375
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/edge-375x667-news.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "home",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/edge-375x667-home.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 464.828125,
+              "height": 46,
+              "right": 180,
+              "width": 160,
+              "x": 20,
+              "y": 418.828125
+            },
+            "text": "全部状态",
+            "textWidth": 64
+          }
+        ],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/edge-375x667-admin-bookings.png"
+    },
+    {
+      "browser": "edge",
+      "version": "158.0.4370.45",
+      "page": "admin-slots",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 562.578125,
+              "height": 46,
+              "right": 355,
+              "width": 335,
+              "x": 20,
+              "y": 516.578125
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 160
+          }
+        ],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/edge-375x667-admin-slots.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "services",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 361.5,
+              "height": 43,
+              "right": 1547,
+              "width": 100,
+              "x": 1447,
+              "y": 318.5
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.7999877929687,
+              "height": 42,
+              "right": 448,
+              "width": 96,
+              "x": 352,
+              "y": 442.7999877929687
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.7999877929687,
+              "height": 42,
+              "right": 554,
+              "width": 96,
+              "x": 458,
+              "y": 442.7999877929687
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 484.7999877929687,
+              "height": 42,
+              "right": 660,
+              "width": 96,
+              "x": 564,
+              "y": 442.7999877929687
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/firefox-1920x1080-services.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "news",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 361.5,
+              "height": 43,
+              "right": 1547,
+              "width": 100,
+              "x": 1447,
+              "y": 318.5
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/firefox-1920x1080-news.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "home",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/firefox-1920x1080-home.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 385.566650390625,
+              "height": 43,
+              "right": 1568,
+              "width": 160,
+              "x": 1408,
+              "y": 342.566650390625
+            },
+            "text": "全部状态",
+            "textWidth": 56
+          }
+        ],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/firefox-1920x1080-admin-bookings.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "admin-slots",
+      "requested_viewport": [
+        1920,
+        1080
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 473.3333129882813,
+              "height": 43,
+              "right": 711,
+              "width": 256,
+              "x": 455,
+              "y": 430.3333129882813
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 140
+          }
+        ],
+        "viewport": {
+          "height": 1080,
+          "scrollWidth": 1920,
+          "width": 1920
+        }
+      },
+      "screenshot": "screenshots/firefox-1920x1080-admin-slots.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "services",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 353.5,
+              "height": 43,
+              "right": 1270,
+              "width": 100,
+              "x": 1170,
+              "y": 310.5
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.7999877929687,
+              "height": 42,
+              "right": 171,
+              "width": 96,
+              "x": 75,
+              "y": 434.7999877929687
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.7999877929687,
+              "height": 42,
+              "right": 277,
+              "width": 96,
+              "x": 181,
+              "y": 434.7999877929687
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 476.7999877929687,
+              "height": 42,
+              "right": 383,
+              "width": 96,
+              "x": 287,
+              "y": 434.7999877929687
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1366,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/firefox-1366x768-services.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "news",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 353.5,
+              "height": 43,
+              "right": 1270,
+              "width": 100,
+              "x": 1170,
+              "y": 310.5
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1366,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/firefox-1366x768-news.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "home",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1366,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/firefox-1366x768-home.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 377.566650390625,
+              "height": 43,
+              "right": 1291,
+              "width": 160,
+              "x": 1131,
+              "y": 334.566650390625
+            },
+            "text": "全部状态",
+            "textWidth": 56
+          }
+        ],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1366,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/firefox-1366x768-admin-bookings.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "admin-slots",
+      "requested_viewport": [
+        1366,
+        768
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 465.3333129882813,
+              "height": 43,
+              "right": 434,
+              "width": 256,
+              "x": 178,
+              "y": 422.3333129882813
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 140
+          }
+        ],
+        "viewport": {
+          "height": 768,
+          "scrollWidth": 1366,
+          "width": 1366
+        }
+      },
+      "screenshot": "screenshots/firefox-1366x768-admin-slots.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "services",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 333.45001220703125,
+              "height": 43,
+              "right": 340,
+              "width": 305,
+              "x": 35,
+              "y": 290.45001220703125
+            },
+            "text": "搜索服务",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1111",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [
+          {
+            "background": "rgb(82, 125, 96)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.1499938964844,
+              "height": 40.399993896484375,
+              "right": 112,
+              "width": 92,
+              "x": 20,
+              "y": 408.75
+            },
+            "text": "全部服务"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.1499938964844,
+              "height": 40.399993896484375,
+              "right": 214,
+              "width": 92,
+              "x": 122,
+              "y": 408.75
+            },
+            "text": "生活照料"
+          },
+          {
+            "background": "rgb(240, 243, 232)",
+            "display": "flex",
+            "padding": "8px 17px",
+            "rect": {
+              "bottom": 449.1499938964844,
+              "height": 40.399993896484375,
+              "right": 316,
+              "width": 92,
+              "x": 224,
+              "y": 408.75
+            },
+            "text": "健康关怀"
+          }
+        ],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/firefox-375x667-services.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "news",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [
+          {
+            "flexShrink": "0",
+            "rect": {
+              "bottom": 338.45001220703125,
+              "height": 43,
+              "right": 340,
+              "width": 305,
+              "x": 35,
+              "y": 295.45001220703125
+            },
+            "text": "搜索公告",
+            "textLines": 1,
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/firefox-375x667-news.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "home",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [
+          {
+            "href": "/services/1108",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1109",
+            "links": 0,
+            "tag": "A"
+          },
+          {
+            "href": "/services/1110",
+            "links": 0,
+            "tag": "A"
+          }
+        ],
+        "categories": [],
+        "selects": [],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/firefox-375x667-home.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "admin-bookings",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "status",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 464.8500061035156,
+              "height": 46,
+              "right": 180,
+              "width": 160,
+              "x": 20,
+              "y": 418.8500061035156
+            },
+            "text": "全部状态",
+            "textWidth": 64
+          }
+        ],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/firefox-375x667-admin-bookings.png"
+    },
+    {
+      "browser": "firefox",
+      "version": "161.0",
+      "page": "admin-slots",
+      "requested_viewport": [
+        375,
+        667
+      ],
+      "metrics": {
+        "buttons": [],
+        "cardLinks": [],
+        "categories": [],
+        "selects": [
+          {
+            "name": "sort",
+            "paddingLeft": "13px",
+            "paddingRight": "44px",
+            "rect": {
+              "bottom": 562.5999755859375,
+              "height": 46,
+              "right": 355,
+              "width": 335,
+              "x": 20,
+              "y": 516.5999755859375
+            },
+            "text": "时间升序（从早到晚）",
+            "textWidth": 160
+          }
+        ],
+        "viewport": {
+          "height": 667,
+          "scrollWidth": 375,
+          "width": 375
+        }
+      },
+      "screenshot": "screenshots/firefox-375x667-admin-slots.png"
+    }
+  ],
+  "functional": [
+    {
+      "browser": "chrome",
+      "checks": [
+        {
+          "check": "category_and_keyword_combination_and_card_corner_click",
+          "passed": true
+        },
+        {
+          "check": "home_and_list_card_keyboard_link",
+          "passed": true
+        },
+        {
+          "check": "many_categories_natural_wrap_no_overlap",
+          "passed": true,
+          "metrics": {
+            "buttons": [
+              {
+                "flexShrink": "0",
+                "rect": {
+                  "bottom": 333.4375,
+                  "height": 43,
+                  "right": 340,
+                  "width": 305,
+                  "x": 35,
+                  "y": 290.4375
+                },
+                "text": "搜索服务",
+                "textLines": 1,
+                "whiteSpace": "nowrap"
+              }
+            ],
+            "cardLinks": [
+              {
+                "href": "/services/1108",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1109",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1110",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1111",
+                "links": 0,
+                "tag": "A"
+              }
+            ],
+            "categories": [
+              {
+                "background": "rgb(82, 125, 96)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.125,
+                  "height": 40.390625,
+                  "right": 112,
+                  "width": 92,
+                  "x": 20,
+                  "y": 408.734375
+                },
+                "text": "全部服务"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.125,
+                  "height": 40.390625,
+                  "right": 214,
+                  "width": 92,
+                  "x": 122,
+                  "y": 408.734375
+                },
+                "text": "生活照料"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.125,
+                  "height": 40.390625,
+                  "right": 316,
+                  "width": 92,
+                  "x": 224,
+                  "y": 408.734375
+                },
+                "text": "健康关怀"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 499.515625,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 459.125
+                },
+                "text": "补充分类测试00"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 499.515625,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 459.125
+                },
+                "text": "补充分类测试01"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 549.90625,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 509.515625
+                },
+                "text": "补充分类测试02"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 549.90625,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 509.515625
+                },
+                "text": "补充分类测试03"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 600.296875,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 559.90625
+                },
+                "text": "补充分类测试04"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 600.296875,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 559.90625
+                },
+                "text": "补充分类测试05"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 650.6875,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 610.296875
+                },
+                "text": "补充分类测试06"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 650.6875,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 610.296875
+                },
+                "text": "补充分类测试07"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 701.078125,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 660.6875
+                },
+                "text": "补充分类测试08"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 701.078125,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 660.6875
+                },
+                "text": "补充分类测试09"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 751.46875,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 711.078125
+                },
+                "text": "补充分类测试10"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 751.46875,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 711.078125
+                },
+                "text": "补充分类测试11"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 801.859375,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 761.46875
+                },
+                "text": "补充分类测试12"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 801.859375,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 761.46875
+                },
+                "text": "补充分类测试13"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 852.25,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 811.859375
+                },
+                "text": "补充分类测试14"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 852.25,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 811.859375
+                },
+                "text": "补充分类测试15"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 902.640625,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 862.25
+                },
+                "text": "补充分类测试16"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 902.640625,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 862.25
+                },
+                "text": "补充分类测试17"
+              }
+            ],
+            "selects": [],
+            "viewport": {
+              "height": 667,
+              "scrollWidth": 375,
+              "width": 375
+            }
+          }
+        },
+        {
+          "check": "admin_status_filter_retained",
+          "passed": true
+        },
+        {
+          "check": "slot_default_ascending_descending_stable_ties_query_retained",
+          "passed": true,
+          "asc_ids": [
+            1143,
+            1147,
+            1148,
+            1144,
+            1145,
+            1146
+          ]
+        },
+        {
+          "check": "registration_local_blur_and_duplicate409_preserve_dom_without_html_storage_cookie_echo",
+          "passed": true,
+          "password_values_recorded": false
+        },
+        {
+          "check": "registration_success200_redirect_and_empty_password",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "browser": "edge",
+      "checks": [
+        {
+          "check": "category_and_keyword_combination_and_card_corner_click",
+          "passed": true
+        },
+        {
+          "check": "home_and_list_card_keyboard_link",
+          "passed": true
+        },
+        {
+          "check": "many_categories_natural_wrap_no_overlap",
+          "passed": true,
+          "metrics": {
+            "buttons": [
+              {
+                "flexShrink": "0",
+                "rect": {
+                  "bottom": 333.4375,
+                  "height": 43,
+                  "right": 340,
+                  "width": 305,
+                  "x": 35,
+                  "y": 290.4375
+                },
+                "text": "搜索服务",
+                "textLines": 1,
+                "whiteSpace": "nowrap"
+              }
+            ],
+            "cardLinks": [
+              {
+                "href": "/services/1108",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1109",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1110",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1111",
+                "links": 0,
+                "tag": "A"
+              }
+            ],
+            "categories": [
+              {
+                "background": "rgb(82, 125, 96)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.125,
+                  "height": 40.390625,
+                  "right": 112,
+                  "width": 92,
+                  "x": 20,
+                  "y": 408.734375
+                },
+                "text": "全部服务"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.125,
+                  "height": 40.390625,
+                  "right": 214,
+                  "width": 92,
+                  "x": 122,
+                  "y": 408.734375
+                },
+                "text": "生活照料"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.125,
+                  "height": 40.390625,
+                  "right": 316,
+                  "width": 92,
+                  "x": 224,
+                  "y": 408.734375
+                },
+                "text": "健康关怀"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 499.515625,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 459.125
+                },
+                "text": "补充分类测试00"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 499.515625,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 459.125
+                },
+                "text": "补充分类测试01"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 549.90625,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 509.515625
+                },
+                "text": "补充分类测试02"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 549.90625,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 509.515625
+                },
+                "text": "补充分类测试03"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 600.296875,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 559.90625
+                },
+                "text": "补充分类测试04"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 600.296875,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 559.90625
+                },
+                "text": "补充分类测试05"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 650.6875,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 610.296875
+                },
+                "text": "补充分类测试06"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 650.6875,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 610.296875
+                },
+                "text": "补充分类测试07"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 701.078125,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 660.6875
+                },
+                "text": "补充分类测试08"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 701.078125,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 660.6875
+                },
+                "text": "补充分类测试09"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 751.46875,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 711.078125
+                },
+                "text": "补充分类测试10"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 751.46875,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 711.078125
+                },
+                "text": "补充分类测试11"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 801.859375,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 761.46875
+                },
+                "text": "补充分类测试12"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 801.859375,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 761.46875
+                },
+                "text": "补充分类测试13"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 852.25,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 811.859375
+                },
+                "text": "补充分类测试14"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 852.25,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 811.859375
+                },
+                "text": "补充分类测试15"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 902.640625,
+                  "height": 40.390625,
+                  "right": 156.421875,
+                  "width": 136.421875,
+                  "x": 20,
+                  "y": 862.25
+                },
+                "text": "补充分类测试16"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 902.640625,
+                  "height": 40.390625,
+                  "right": 302.84375,
+                  "width": 136.421875,
+                  "x": 166.421875,
+                  "y": 862.25
+                },
+                "text": "补充分类测试17"
+              }
+            ],
+            "selects": [],
+            "viewport": {
+              "height": 667,
+              "scrollWidth": 375,
+              "width": 375
+            }
+          }
+        },
+        {
+          "check": "admin_status_filter_retained",
+          "passed": true
+        },
+        {
+          "check": "slot_default_ascending_descending_stable_ties_query_retained",
+          "passed": true,
+          "asc_ids": [
+            1143,
+            1147,
+            1148,
+            1144,
+            1145,
+            1146
+          ]
+        },
+        {
+          "check": "registration_local_blur_and_duplicate409_preserve_dom_without_html_storage_cookie_echo",
+          "passed": true,
+          "password_values_recorded": false
+        },
+        {
+          "check": "registration_success200_redirect_and_empty_password",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "checks": [
+        {
+          "check": "category_and_keyword_combination_and_card_corner_click",
+          "passed": true
+        },
+        {
+          "check": "home_and_list_card_keyboard_link",
+          "passed": true
+        },
+        {
+          "check": "many_categories_natural_wrap_no_overlap",
+          "passed": true,
+          "metrics": {
+            "buttons": [
+              {
+                "flexShrink": "0",
+                "rect": {
+                  "bottom": 333.45001220703125,
+                  "height": 43,
+                  "right": 340,
+                  "width": 305,
+                  "x": 35,
+                  "y": 290.45001220703125
+                },
+                "text": "搜索服务",
+                "textLines": 1,
+                "whiteSpace": "nowrap"
+              }
+            ],
+            "cardLinks": [
+              {
+                "href": "/services/1108",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1109",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1110",
+                "links": 0,
+                "tag": "A"
+              },
+              {
+                "href": "/services/1111",
+                "links": 0,
+                "tag": "A"
+              }
+            ],
+            "categories": [
+              {
+                "background": "rgb(82, 125, 96)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.1499938964844,
+                  "height": 40.399993896484375,
+                  "right": 112,
+                  "width": 92,
+                  "x": 20,
+                  "y": 408.75
+                },
+                "text": "全部服务"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.1499938964844,
+                  "height": 40.399993896484375,
+                  "right": 214,
+                  "width": 92,
+                  "x": 122,
+                  "y": 408.75
+                },
+                "text": "生活照料"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 449.1499938964844,
+                  "height": 40.399993896484375,
+                  "right": 316,
+                  "width": 92,
+                  "x": 224,
+                  "y": 408.75
+                },
+                "text": "健康关怀"
+              },
+              {
+                "background": "rgb(227, 236, 221)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 499.5500030517578,
+                  "height": 40.40000915527344,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 459.1499938964844
+                },
+                "text": "补充分类测试00"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 499.5500030517578,
+                  "height": 40.40000915527344,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 459.1499938964844
+                },
+                "text": "补充分类测试01"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 549.9499816894531,
+                  "height": 40.399993896484375,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 509.5499877929687
+                },
+                "text": "补充分类测试02"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 549.9499816894531,
+                  "height": 40.399993896484375,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 509.5499877929687
+                },
+                "text": "补充分类测试03"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 600.3500213623047,
+                  "height": 40.40000915527344,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 559.9500122070312
+                },
+                "text": "补充分类测试04"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 600.3500213623047,
+                  "height": 40.40000915527344,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 559.9500122070312
+                },
+                "text": "补充分类测试05"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 650.7499694824219,
+                  "height": 40.399993896484375,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 610.3499755859375
+                },
+                "text": "补充分类测试06"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 650.7499694824219,
+                  "height": 40.399993896484375,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 610.3499755859375
+                },
+                "text": "补充分类测试07"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 701.1499938964844,
+                  "height": 40.399993896484375,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 660.75
+                },
+                "text": "补充分类测试08"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 701.1499938964844,
+                  "height": 40.399993896484375,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 660.75
+                },
+                "text": "补充分类测试09"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 751.5500335693359,
+                  "height": 40.40000915527344,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 711.1500244140625
+                },
+                "text": "补充分类测试10"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 751.5500335693359,
+                  "height": 40.40000915527344,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 711.1500244140625
+                },
+                "text": "补充分类测试11"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 801.9499816894531,
+                  "height": 40.399993896484375,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 761.5499877929688
+                },
+                "text": "补充分类测试12"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 801.9499816894531,
+                  "height": 40.399993896484375,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 761.5499877929688
+                },
+                "text": "补充分类测试13"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 852.3500213623047,
+                  "height": 40.40000915527344,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 811.9500122070312
+                },
+                "text": "补充分类测试14"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 852.3500213623047,
+                  "height": 40.40000915527344,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 811.9500122070312
+                },
+                "text": "补充分类测试15"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 902.749969482422,
+                  "height": 40.399993896484375,
+                  "right": 156.43333435058594,
+                  "width": 136.43333435058594,
+                  "x": 20,
+                  "y": 862.3499755859375
+                },
+                "text": "补充分类测试16"
+              },
+              {
+                "background": "rgb(240, 243, 232)",
+                "display": "flex",
+                "padding": "8px 17px",
+                "rect": {
+                  "bottom": 902.749969482422,
+                  "height": 40.399993896484375,
+                  "right": 302.8666687011719,
+                  "width": 136.43333435058594,
+                  "x": 166.43333435058594,
+                  "y": 862.3499755859375
+                },
+                "text": "补充分类测试17"
+              }
+            ],
+            "selects": [],
+            "viewport": {
+              "height": 667,
+              "scrollWidth": 375,
+              "width": 375
+            }
+          }
+        },
+        {
+          "check": "admin_status_filter_retained",
+          "passed": true
+        },
+        {
+          "check": "slot_default_ascending_descending_stable_ties_query_retained",
+          "passed": true,
+          "asc_ids": [
+            1143,
+            1147,
+            1148,
+            1144,
+            1145,
+            1146
+          ]
+        },
+        {
+          "check": "registration_local_blur_and_duplicate409_preserve_dom_without_html_storage_cookie_echo",
+          "passed": true,
+          "password_values_recorded": false
+        },
+        {
+          "check": "registration_success200_redirect_and_empty_password",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "scope": "UAT defect regression for affected pages; not formal system compatibility testing",
+  "firefox_viewport_method": "test browser chrome minimum width removed; application DOM/CSS unchanged by viewport tool"
+}

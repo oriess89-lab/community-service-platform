@@ -1,0 +1,31 @@
+{
+  "scenario": "disable_slot_vs_create",
+  "holder_connection": 315,
+  "transactions": [
+    {
+      "connection_id": 316,
+      "transaction_ready": 260778.468,
+      "finished": 260778.687
+    },
+    {
+      "connection_id": 314,
+      "transaction_ready": 260778.468,
+      "finished": 260778.671
+    }
+  ],
+  "outcomes": {
+    "1": {
+      "kind": "success"
+    },
+    "0": {
+      "kind": "success"
+    }
+  },
+  "overlap": true,
+  "final": {
+    "capacity": 2,
+    "active": false,
+    "occupied": 1,
+    "total_records": 1
+  }
+}

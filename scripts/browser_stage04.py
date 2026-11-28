@@ -85,7 +85,7 @@ class FaultProxy:
                     self.send_header("Content-Length", str(len(payload)))
                     self.end_headers()
                     self.wfile.write(payload)
-                except (BrokenPipeError, ConnectionResetError):
+                except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
                     pass
                 finally:
                     connection.close()
@@ -255,13 +255,24 @@ class BrowserRun:
         before = self.snapshot()
         self.fill(values)
         self.click_submit()
-        self.wait.until(lambda d: d.find_elements(By.CSS_SELECTOR, "[data-flash]") or any(node.text for node in d.find_elements(By.CSS_SELECTOR, ".field-errors")))
+        self.wait.until(lambda d: d.find_elements(By.CSS_SELECTOR, "[data-flash]") or any(node.text for node in d.find_elements(By.CSS_SELECTOR, ".field-errors")) or any(node.text and '正在' not in node.text for node in d.find_elements(By.CSS_SELECTOR, '[data-register-feedback]')))
         valid = case["case_id"] in {"WEB-REG-U01", "WEB-REG-U02", "WEB-REG-U03", "WEB-REG-P01", "WEB-REG-P02", "WEB-REG-P10", "WEB-REG-E01", "WEB-REG-E08", "WEB-REG-M01", "WEB-REG-M09"}
         after = self.snapshot()
         assert after["users"] - before["users"] == (1 if valid else 0)
-        network = self.network()
         posts = [row["upstream_status"] for row in self.proxy.records if row["method"] == "POST" and row["path"] == "/auth/register"]
-        assert posts == ([302] if valid else [409] if case["case_id"] in {"WEB-REG-U10", "WEB-REG-E06", "WEB-REG-E07", "WEB-REG-M08"} else [400]), posts
+        client_rejected = not posts
+        server_probe = None
+        if client_rejected:
+            assert not valid and any(node.text for node in self.driver.find_elements(By.CSS_SELECTOR, '.field-errors'))
+            # UI rejection and server rejection are separate real observations.
+            # The browser sends the same invalid form with its valid CSRF token;
+            # this bypasses client JS only, never server validation.
+            server_probe = self.driver.execute_async_script("""const done=arguments[arguments.length-1];fetch('/auth/register',{method:'POST',body:new FormData(document.querySelector('[data-form=register]')),headers:{Accept:'application/json','X-Requested-With':'XMLHttpRequest'}}).then(async r=>done({status:r.status,ok:(await r.json()).ok})).catch(e=>done({error:e.name}))""")
+            assert server_probe == {"status":400,"ok":False}
+            posts = [400]
+            assert self.snapshot() == after
+        network = self.network()
+        assert (posts in ([200],[302]) if valid else posts == ([409] if case["case_id"] in {"WEB-REG-U10", "WEB-REG-E06", "WEB-REG-E07", "WEB-REG-M08"} else [400])), posts
         text = self.driver.find_element(By.TAG_NAME, "main").text
         hash_check = None
         if valid:
@@ -275,7 +286,8 @@ class BrowserRun:
             self.click_submit()
             self.wait.until(lambda d: urlsplit(d.current_url).path == "/")
         return {"before": before, "after": after, "register_post_status": posts, "network": network, "page_text": text,
-                "password_hash_verified": hash_check, "original_password_browser_login": True if valid else None}
+                "password_hash_verified": hash_check, "original_password_browser_login": True if valid else None,
+                "client_validation_rejected":client_rejected,"independent_browser_server_validation_probe":server_probe}
 
     def search(self, case):
         self.get("/services")
@@ -436,7 +448,8 @@ class BrowserRun:
     def execute(self, case):
         self.reset(case["case_id"])
         result = {"case_id": case["case_id"], "expected": case["expected"], "started_at": datetime.now(SH).isoformat(),
-                  "design_input": json.loads(case["input"]), "precondition": case["precondition"], "steps": case["steps"]}
+                  "design_input": {key: '<合成密码输入已脱敏>' if 'password' in key else value for key,value in json.loads(case["input"]).items()},
+                  "precondition": case["precondition"], "steps": case["steps"]}
         try:
             if case["case_id"].startswith("WEB-REG"):
                 details = self.registration(case)
