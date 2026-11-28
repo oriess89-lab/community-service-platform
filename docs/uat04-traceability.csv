@@ -1,0 +1,8 @@
+﻿uat,classification,status,cause_or_decision,files,actual_result,evidence
+UAT-01,真实缺陷 #4,修复,输入框width:100%参与flex挤压按钮，桌面缺nowrap,app/static/css/site.css,按钮不收缩且单行，输入可伸缩；375纵向布局,evidence/construction/lab04/uat/summary.json
+UAT-02,真实缺陷 #5,修复,模板category-tabs/selected与CSS已有category-chips/active不对应,app/templates/catalog/list.html;app/static/css/site.css,分类标题、圆角间距和绿色选中；关键词组合及多标签换行通过,evidence/construction/lab04/uat/summary.json
+UAT-03,易用性 IMP-001,完成,原宏含两个局部链接，卡片其余区域无导航,app/templates/macros.html;app/static/css/site.css,单一整卡锚点，无嵌套链接；边角点击及首页/列表键盘Enter通过,evidence/construction/lab04/uat/summary.json
+UAT-04,易用性 IMP-002,完成（保留安全降级限制）,同步POST失败会重绘页面；PasswordField默认不回显密码,app/blueprints/auth.py;app/static/js/site.js;app/templates/auth/register.html,即时/失焦验证、同页异步400/409；当前DOM输入保留，HTML/存储/会话无明文密码；无JS仍安全重绘,evidence/construction/lab04/uat/summary.json
+UAT-05,真实缺陷 #6,修复,共用padding覆盖Bootstrap下拉箭头留白，筛选框无最小宽度,app/templates/admin/bookings.html;app/static/css/site.css,恢复44px右留白和160px最小宽度；筛选及选中保留,evidence/construction/lab04/uat/summary.json
+UAT-06,功能改进 IMP-003,完成,原查询只按开始时间降序，无可选排序和次级键,app/blueprints/admin.py;app/templates/admin/slots.html,默认升序，白名单asc/desc，时间+ID稳定排序，切换保留参数,evidence/construction/lab04/uat/summary.json
+UAT-07,需求评审 DEC-001,评审完成，方案A,时段结束不能证明服务实际完成，需管理员确认真实性,app/templates/feedback/list.html;docs/uat04-feedback.md,保留原状态、时间条件、事务与唯一评价邀请；不引入自动完成,evidence/construction/lab04/uat/summary.json

@@ -1,0 +1,206 @@
+{
+  "case_id": "WEB-REG-M01",
+  "expected": "去首尾空白后成功且唯一",
+  "started_at": "2026-11-28T12:23:56.617309+08:00",
+  "design_input": {
+    "phone": "13800138000"
+  },
+  "precondition": "重复类预置手机号；其他情况使用独立合法未注册字段",
+  "steps": "真实浏览器打开对应页面→输入/操作→提交→检查页面跳转和提示→记录HTTP状态→按用例检查数据库",
+  "status": "passed",
+  "before": {
+    "users": 3,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "after": {
+    "users": 4,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "register_post_status": [
+    200
+  ],
+  "network": [
+    {
+      "path": "/auth/register",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/auth/register",
+      "method": "POST",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/auth/login",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    }
+  ],
+  "page_text": "注册成功，请使用新账号登录。\n你的社区生活小帮手\n欢迎回来。\n把便利，留给日常。\n登录后即可预约服务、查看办理进度，\n也欢迎分享每一次被照顾的感受。\n邻\n里\n登录账号\n还没有账号？免费注册\n用户名\n请输入注册时使用的用户名。\n密码\n登录",
+  "password_hash_verified": true,
+  "original_password_browser_login": true,
+  "client_validation_rejected": false,
+  "independent_browser_server_validation_probe": null,
+  "screenshot": "screenshots/WEB-REG-M01.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/auth/register",
+      "upstream_status": 200,
+      "response_bytes": 4055,
+      "response_dropped": false,
+      "at": 261070.593
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261070.609
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261070.609
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261070.609
+    },
+    {
+      "method": "POST",
+      "path": "/auth/register",
+      "upstream_status": 200,
+      "response_bytes": 37,
+      "response_dropped": false,
+      "at": 261070.89
+    },
+    {
+      "method": "GET",
+      "path": "/auth/login",
+      "upstream_status": 200,
+      "response_bytes": 2808,
+      "response_dropped": false,
+      "at": 261070.906
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261070.906
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261070.906
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261070.921
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "upstream_status": 302,
+      "response_bytes": 189,
+      "response_dropped": false,
+      "at": 261071.671
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "upstream_status": 200,
+      "response_bytes": 5493,
+      "response_dropped": false,
+      "at": 261071.671
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261071.703
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261071.703
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261071.703
+    }
+  ]
+}

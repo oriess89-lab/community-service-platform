@@ -1,0 +1,61 @@
+{
+  "classification": "第四阶段人工验收后缺陷修复与易用性迭代",
+  "baseline": "30329fde9c7a098d183eb4900774cb64edbb7fff",
+  "fix_commit": "af5ef27",
+  "pytest": {
+    "total": 217,
+    "passed": 217,
+    "baseline_preserved": 208,
+    "new": 9
+  },
+  "browser": {
+    "original_cases": 56,
+    "passed": 56
+  },
+  "regression": "evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression",
+  "browser_evidence": "evidence/construction/lab04/browser/20261128-122335-661638",
+  "targeted_ui_evidence": "evidence/construction/lab04/uat/20261128-122154-494364-after",
+  "targeted_layout_observations": 45,
+  "functional_observations": 21,
+  "defects": {
+    "product_defects": 3,
+    "improvements": 3,
+    "review_decisions": 1,
+    "previous_closed_preserved": [
+      1,
+      2,
+      3
+    ],
+    "issues": [
+      {
+        "uat": "UAT-01",
+        "record": "DEF-004",
+        "url": "https://github.com/oriess89-lab/community-service-platform/issues/4",
+        "issue": 4,
+        "state": "closed",
+        "closed_at": "2026-11-28T04:25:24Z",
+        "fix_commit": "af5ef27"
+      },
+      {
+        "uat": "UAT-02",
+        "record": "DEF-005",
+        "url": "https://github.com/oriess89-lab/community-service-platform/issues/5",
+        "issue": 5,
+        "state": "closed",
+        "closed_at": "2026-11-28T04:25:32Z",
+        "fix_commit": "af5ef27"
+      },
+      {
+        "uat": "UAT-05",
+        "record": "DEF-006",
+        "url": "https://github.com/oriess89-lab/community-service-platform/issues/6",
+        "issue": 6,
+        "state": "closed",
+        "closed_at": "2026-11-28T04:25:40Z",
+        "fix_commit": "af5ef27"
+      }
+    ]
+  },
+  "decision_UAT07": "需求评审完成，方案A保留管理员手动完成；不计缺陷",
+  "development_counts_unchanged": true
+}

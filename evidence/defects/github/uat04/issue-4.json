@@ -1,0 +1,16 @@
+{
+  "number": 4,
+  "title": "[S3/P1] UAT-01 服务搜索按钮桌面换行",
+  "state": "closed",
+  "created_at": "2026-11-28T04:15:58Z",
+  "closed_at": "2026-11-28T04:25:24Z",
+  "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/4",
+  "body": "# UAT-01：服务搜索按钮桌面异常换行\n\n- 严重度S3，优先级P1；模块：服务查询/共用搜索栏。\n- 基线30329fd，真实人工反馈后独立浏览器复现。\n- 重现：Chrome157/Edge158/Firefox161，1920×1080或1366×768，访问/services。\n- 预期：搜索框正常伸缩，按钮四字单行。\n- 实际：按钮宽约94.78px，文字两行，按钮高64px；移动Chrome375已有nowrap，不复现相同换行。\n- 原因：catalog/list.html的输入框直接处于flex容器，Bootstrap.form-control为width:100%；通用按钮flex-shrink:1且仅在移动样式nowrap，按钮被压缩。\n- 证据：evidence/construction/lab04/uat/20261128-121219-487862-before/summary.json及screenshots/chrome-1366x768-services.png。\n- 状态：已复现，等待修复与回归。\n",
+  "comments": [
+    {
+      "html_url": "https://github.com/oriess89-lab/community-service-platform/issues/4#issuecomment-7234028435",
+      "body": "# 人工验收反馈修复验证\n\n修复提交：af5ef27（实际Git提交，包含UAT-01/02/05修复及03/04/06改进）。\n\n原208项＋新增9项＝217项pytest全部通过，0失败/错误/跳过。证据：evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression。\n\n原56例真实浏览器再次56/56通过，包括两种真实网络异常与原键重试、完成不释放、取消后重新预约。证据：evidence/construction/lab04/browser/20261128-122335-661638。注册有效异步请求为200并跳转登录，无JS仍302；客户端拒绝的用例另在同一浏览器发送真实HTTP负例，验证后端400，明确区分两个观察。新运行日志脱敏合成密码输入。\n\nChrome/Edge/Firefox均在真实CSS视口1920×1080、1366×768、375×667完成服务、公告、首页、后台预约和时段共45个页面观察；另各7项交互检查通过。截图、包围盒、按钮行数、select留白及交互结果：evidence/construction/lab04/uat/20261128-122154-494364-after。人工查看了代表性桌面、手机、状态下拉和排序截图，未仅用pytest宣称视觉修复。\n\nUAT-01三尺寸搜索按钮单行、可伸缩；UAT-02分类有标题、间距、绿色选中状态，18个额外标签自然换行无重叠；UAT-05下拉箭头留白与最小宽度正确，状态筛选仍有效。整卡边角点击及首页/列表键盘Enter通过。注册失焦/即时提示、前端拒绝、后端409保留当前DOM输入，HTML/存储/解码Cookie不含密码；成功清空密码并跳转。排序默认升序、降序、相同时间ID排序及参数保留均通过。\n\n原本开发库已有人工验收数据，本轮仅只读比较计数，前后完全相同。所有测试写入和清理限定community_test。\n\n三项真实缺陷可按以上结果关闭；UAT-03、04、06是改进，不计产品缺陷。UAT-07已评审确认方案A，保留原管理员手动完成与唯一邀请事务，不计缺陷，不是待决策。此次为人工验收补充回归，不是构造实验五正式重构或测试实验四正式系统测试。\n",
+      "created_at": "2026-11-28T04:25:22Z"
+    }
+  ]
+}

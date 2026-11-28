@@ -2,7 +2,7 @@
 
 本项目用于软件构造与软件质量保证与测试两门课程的联合实验。两门课程使用同一套系统和真实增量历史，各形成一份包含五次实验的 Word 报告。
 
-当前完成构造实验四：六模块真实页面、Flask-WTF/CSRF、Flask-Login与服务端30分钟闲置检测、后台管理，复用已有ORM与事务规则。208项自动测试、原56项真实浏览器黑盒及四个Web集成点均通过，保留前175项和全部历史证据。开发/测试结构001已初始化，开发库有公开示例目录，没有默认密码账号。正式重构、系统测试及最终两份合并Word在后续验收授权后执行。
+当前完成构造实验四：六模块真实页面、Flask-WTF/CSRF、Flask-Login与服务端30分钟闲置检测、后台管理，复用已有ORM与事务规则。217项自动测试（保留原208项）、原56项真实浏览器黑盒及四个Web集成点均通过，保留前175项和全部历史证据。开发/测试结构001已初始化，开发库有公开示例目录，没有默认密码账号。正式重构、系统测试及最终两份合并Word在后续验收授权后执行。
 
 ## 环境与安装
 
@@ -29,7 +29,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-默认pytest执行无需数据库的124项基线，84项MySQL用例明确跳过。要复现当前208项完整测试与覆盖率，使用：
+默认pytest执行无需数据库的124项基线，93项MySQL用例明确跳过。要复现当前217项完整测试与覆盖率，使用：
 
 ```powershell
 .\.venv\Scripts\python.exe -m scripts.run_stage04 local-regression --coverage
@@ -41,6 +41,9 @@ python -m venv .venv
 历史MySQL初始化与本机密码输入说明见[数据库说明](database/README.md)。当前已有结构与认证，无需重新创建数据库、账号或.env；启动不执行DDL。历史GitHub认证步骤见[环境操作](docs/environment-setup.md)。
 
 ## 项目材料
+
+- [最新UAT补充验收（217项/56例、3缺陷与3改进）](docs/uat04-acceptance.md)
+- [UAT修复前后实际截图](docs/uat04-gallery.html)
 
 - [第四阶段集中验收](docs/stage04-acceptance.md)
 - [31张真实页面截图画廊](docs/stage04-gallery.html)

@@ -1,0 +1,398 @@
+{
+  "recorded_at": "2026-11-28T12:24:22.723130+08:00",
+  "parent_commit": "af5ef27da08bd25d5a3bb782a2fe3dc68effe79d",
+  "source_sha256": {
+    "app/config.py": "94034c7c40c0b91778950380446a8f9b41e2bf08f26acae564eb1c056cd24ad6",
+    "app/extensions.py": "6e5dd3082ad2c1ce6a28990b29a488b1ed6095d32feb26eaeae66eca1b5715db",
+    "app/persistence.py": "eee62427028f4cbb8dfb135675c2b8516d6c570931ae882459d7ae5ad1451bf3",
+    "app/schema.py": "72467d46fa7307caa85ed8f47a693b82e77cc2c199c103dda967f0bf84765102",
+    "app/seed.py": "ee0a944222083c8b1b3b1e135d8972b944abc266cfcbde2f9b8fa4bbdcfb0e92",
+    "app/__init__.py": "bd32e642416765e22d9b126b61f9369d425d6314e93e8f3c2ca5a676a7f47150",
+    "app/blueprints/admin.py": "fcb8df6212ce6f7edf9a058eb414fb58e2531b290c1fca0eca9868938139dd07",
+    "app/blueprints/auth.py": "88f2b8af93ebcdcf8c15335d24f3becf57e70a7e68428cf5879074a1bb768644",
+    "app/blueprints/booking.py": "9d8cbf0bd3f447a114e59b592d66cfaa20b930074472b781b32cd41ff3826983",
+    "app/blueprints/catalog.py": "a061d19063fcb8b65918993f7aee7727d8ec9491b8565d27e9b3e90216dafd4a",
+    "app/blueprints/feedback.py": "33da31d95049fd16ba567620ce34f7b0cc82ab08af1a645aabff29497d1122cd",
+    "app/blueprints/main.py": "3446165420d6a81995526c11b4b2ea25b13c6966261238bfc43abe40aa136663",
+    "app/blueprints/news.py": "7a49354f3cf081e60a08e13ba750e8d94abd6b0f16c9c8636510ee9c797bc4e8",
+    "app/blueprints/__init__.py": "6ee09ed752850327b6861609db6093f1bc74a56974a33f61776af77a2bc54a5f",
+    "app/cli/__init__.py": "3755c3180834b35dbf1eb914f1ee38811e4fe3b92524814e2d3342197f20a52b",
+    "app/domain/booking.py": "08c5b170019c81aff5fef03cd57bd2885e0f76e68b60afbe22dc467fc3dc6bb9",
+    "app/domain/users.py": "c20c71da04f2c5520e9d04f56e778c9189af26ba9dc2e66b021f4f2b0dcf38ce",
+    "app/domain/__init__.py": "e65954bf9b86402338c303ef3d3dcca2818cb697767dd001b6ec47a52aa45926",
+    "app/models/entities.py": "3e45c3ed93318cb7e2020599e6821b6376d3757a13760a7f18eb2162e3593927",
+    "app/models/__init__.py": "595a75f95dcd03baa7eb876f5b448b5e45e2846b6976232c098e074683d55641",
+    "app/repositories/data.py": "7cc864b9156437670a4d7fee505895fc722246ed8f0b4f8ff830c463adbaacef",
+    "app/repositories/__init__.py": "ba515c47c0fdcdb7a970adb27f085db0bf235e81d7aa078b4608e0bd1c8addac",
+    "app/services/admin.py": "72f118ecc1fb78de51ab5bd67272a6eef256e52c926b175f435bdd21ced6e45c",
+    "app/services/booking.py": "1367dc671337724b29445cae81cc5ff5b3aee1ab01163bc938379b60481712d7",
+    "app/services/users.py": "4988582e1b31f5a0b273d232c5194dfbc3535312006ee0e4868ada3390ad70f2",
+    "app/services/__init__.py": "bbd3f223673f978eb886d58e0a36bad9d803dced57e5fe30f4d4aa01041ed1fd",
+    "app/static/css/site.css": "b1080221925320656ca4bbb24857c983234ddc022ac93da3579436f8b09b16e9",
+    "app/static/js/site.js": "3f810be7e7f598d0e9d45f78bb446e916f579dbb0d77f0a19f9a26185abb670b",
+    "app/static/vendor/BOOTSTRAP-LICENSE.txt": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+    "app/static/vendor/bootstrap.min.css": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede",
+    "app/templates/base.html": "a433695dbb81f3eae4bf7d7d2ad817b07d6f712c0f0662ca23a2fa245a75c885",
+    "app/templates/error.html": "b1eac467619ebbd2119476d397f1db0da62e847c7f1077ed591b3a18dce8a1aa",
+    "app/templates/foundation.html": "fbf61fecd516ab6fac1f9b7fbb5f79825a96d5a3924333c5f3f319026a77d508",
+    "app/templates/index.html": "507047398b2d6a3bba0d6ab4e35c86f381d201353217e76a174a5a2bd7a2b991",
+    "app/templates/macros.html": "bafbfddca46d8474a1e65825b14f59c9bdc52873bd50f1bec182d3932b8bc244",
+    "app/templates/admin/announcements.html": "58e4384329183c1e7ccde20dd162333dccf00667726f3476fee18f7ca52a3d76",
+    "app/templates/admin/base.html": "d4c6ab9d575e122f99f2572400032c34372594dc17e85ce62a707a9948cc5b30",
+    "app/templates/admin/bookings.html": "2908293bf1ebbb48c6bbb38ae124b73362da21a62eb1ed0d4924ca3b61e30253",
+    "app/templates/admin/edit.html": "0d33d491897e751fdbe7ada5fc774d03acc895874c8e53e218f74c019a41a2aa",
+    "app/templates/admin/index.html": "be643d725c2b50e233103535f248a7e87127624df9954d25cd040d0bdff12c84",
+    "app/templates/admin/services.html": "ee7aa22e73b4da1661b6a27ee7f608064cababe72e80b45f95558d47dbff3437",
+    "app/templates/admin/slots.html": "b11cd2db8576a41620d3e92ab53828557d3e09cb9ea4c5dab35fc979b2aae6a1",
+    "app/templates/admin/users.html": "29b23f23ac32630fe8b6e7026cbf77187ce2ee3ecef1ace31ae36073a9486a46",
+    "app/templates/auth/login.html": "b6469b2c5cdcb5f449c6569b314810e642b49fb1ff509d0c0477ce521a1402e3",
+    "app/templates/auth/profile.html": "409181fcb2a200701dc6b71a430a9384d6c70d2a3639b812f5ff16858a67363b",
+    "app/templates/auth/register.html": "dc4a33a3f2a0a964551c84afd421c96f98b2fd7ce492322d647e673e3fe7344e",
+    "app/templates/booking/detail.html": "5374f09926df0dd7cf0fee6c319dca8736a1fce0634a9e4be18c027118972316",
+    "app/templates/booking/form.html": "c5f99dd7f132aa21482d70c039af2c8554c002ad53bc868d14ed6caa6a8e54c9",
+    "app/templates/booking/list.html": "29e32904567ed951f026efe8a59310f97ce3eb3ecf33c972ecdf92145fff9c35",
+    "app/templates/catalog/detail.html": "8a05b2f01336811b29fd9a7e114a2f87e9e8b84844373a0367b0df740fef5e0f",
+    "app/templates/catalog/list.html": "65a6c5fbb05b1a5174012e01f6b29a4f7073a57089f2ccdb38b7cb2850420a3d",
+    "app/templates/feedback/form.html": "c271456d34bcab3dc7bf0e9ad5a2a426629348a7df07ca659c2aa1663d883992",
+    "app/templates/feedback/list.html": "188e70b764e1501b0b99881fbde3a7e1d6796ec3ebea2e5e683337098465d53f",
+    "app/templates/news/detail.html": "d56bda9087fa5037e40ae327dc2185722f45af9792bb1d46b6117279c3228ca7",
+    "app/templates/news/list.html": "101bbbd1f80941f70044b5571ee2ef9ca716d0417479c1407207fa2f789f6b2a",
+    "app/web/common.py": "7ad84f64959d8b548ee39e66f394951512a729200955cfe91e705d91241a83ef",
+    "app/web/forms.py": "f725bb08b6abef49b6a1440a9772bb9be69019742c6bf60317c74844f1ef04ad",
+    "app/web/security.py": "80ab546495a1d79347bdc915da911e06d1b3b9477d7108c773a81f9febbaddfc",
+    "app/web/__init__.py": "791860bc15018ac85ed9d27be7b5ee87ddf2300e5e3f0fd5e38c7e094074e4fb"
+  },
+  "runner_sha256": "4bff49bd3246288fcddc65c9778cb5c8737b0f23e22539065a6f934b396d3e64",
+  "design_sha256": "d75a0e9b148f6227c500f15297e8557cb58ed70d211194511722e374a75afc5a",
+  "browser": "Chrome",
+  "browser_version": "157.0.8103.79",
+  "database_identity": {
+    "database": "community_test",
+    "account": "community_test_runner@127.0.0.1",
+    "isolation": "READ-COMMITTED"
+  },
+  "total": 56,
+  "passed": 56,
+  "failed": 0,
+  "gallery_requested": false,
+  "gallery_error": null,
+  "development_before": {
+    "identity": {
+      "database": "community_dev",
+      "account": "community_app@127.0.0.1",
+      "isolation": "READ-COMMITTED"
+    },
+    "counts": {
+      "announcements": 3,
+      "schema_versions": 1,
+      "service_categories": 3,
+      "users": 3,
+      "service_items": 4,
+      "booking_slots": 15,
+      "booking_records": 5,
+      "review_invitations": 1,
+      "reviews": 1
+    }
+  },
+  "development_after": {
+    "identity": {
+      "database": "community_dev",
+      "account": "community_app@127.0.0.1",
+      "isolation": "READ-COMMITTED"
+    },
+    "counts": {
+      "announcements": 3,
+      "schema_versions": 1,
+      "service_categories": 3,
+      "users": 3,
+      "service_items": 4,
+      "booking_slots": 15,
+      "booking_records": 5,
+      "review_invitations": 1,
+      "reviews": 1
+    }
+  },
+  "development_counts_unchanged": true,
+  "cases": [
+    {
+      "case_id": "WEB-REG-U01",
+      "status": "passed",
+      "evidence": "WEB-REG-U01.json"
+    },
+    {
+      "case_id": "WEB-REG-U02",
+      "status": "passed",
+      "evidence": "WEB-REG-U02.json"
+    },
+    {
+      "case_id": "WEB-REG-U03",
+      "status": "passed",
+      "evidence": "WEB-REG-U03.json"
+    },
+    {
+      "case_id": "WEB-REG-U04",
+      "status": "passed",
+      "evidence": "WEB-REG-U04.json"
+    },
+    {
+      "case_id": "WEB-REG-U05",
+      "status": "passed",
+      "evidence": "WEB-REG-U05.json"
+    },
+    {
+      "case_id": "WEB-REG-U06",
+      "status": "passed",
+      "evidence": "WEB-REG-U06.json"
+    },
+    {
+      "case_id": "WEB-REG-U07",
+      "status": "passed",
+      "evidence": "WEB-REG-U07.json"
+    },
+    {
+      "case_id": "WEB-REG-U08",
+      "status": "passed",
+      "evidence": "WEB-REG-U08.json"
+    },
+    {
+      "case_id": "WEB-REG-U09",
+      "status": "passed",
+      "evidence": "WEB-REG-U09.json"
+    },
+    {
+      "case_id": "WEB-REG-U10",
+      "status": "passed",
+      "evidence": "WEB-REG-U10.json"
+    },
+    {
+      "case_id": "WEB-REG-P01",
+      "status": "passed",
+      "evidence": "WEB-REG-P01.json"
+    },
+    {
+      "case_id": "WEB-REG-P02",
+      "status": "passed",
+      "evidence": "WEB-REG-P02.json"
+    },
+    {
+      "case_id": "WEB-REG-P03",
+      "status": "passed",
+      "evidence": "WEB-REG-P03.json"
+    },
+    {
+      "case_id": "WEB-REG-P04",
+      "status": "passed",
+      "evidence": "WEB-REG-P04.json"
+    },
+    {
+      "case_id": "WEB-REG-P05",
+      "status": "passed",
+      "evidence": "WEB-REG-P05.json"
+    },
+    {
+      "case_id": "WEB-REG-P06",
+      "status": "passed",
+      "evidence": "WEB-REG-P06.json"
+    },
+    {
+      "case_id": "WEB-REG-P07",
+      "status": "passed",
+      "evidence": "WEB-REG-P07.json"
+    },
+    {
+      "case_id": "WEB-REG-P08",
+      "status": "passed",
+      "evidence": "WEB-REG-P08.json"
+    },
+    {
+      "case_id": "WEB-REG-P09",
+      "status": "passed",
+      "evidence": "WEB-REG-P09.json"
+    },
+    {
+      "case_id": "WEB-REG-P10",
+      "status": "passed",
+      "evidence": "WEB-REG-P10.json"
+    },
+    {
+      "case_id": "WEB-REG-E01",
+      "status": "passed",
+      "evidence": "WEB-REG-E01.json"
+    },
+    {
+      "case_id": "WEB-REG-E02",
+      "status": "passed",
+      "evidence": "WEB-REG-E02.json"
+    },
+    {
+      "case_id": "WEB-REG-E03",
+      "status": "passed",
+      "evidence": "WEB-REG-E03.json"
+    },
+    {
+      "case_id": "WEB-REG-E04",
+      "status": "passed",
+      "evidence": "WEB-REG-E04.json"
+    },
+    {
+      "case_id": "WEB-REG-E05",
+      "status": "passed",
+      "evidence": "WEB-REG-E05.json"
+    },
+    {
+      "case_id": "WEB-REG-E06",
+      "status": "passed",
+      "evidence": "WEB-REG-E06.json"
+    },
+    {
+      "case_id": "WEB-REG-E07",
+      "status": "passed",
+      "evidence": "WEB-REG-E07.json"
+    },
+    {
+      "case_id": "WEB-REG-E08",
+      "status": "passed",
+      "evidence": "WEB-REG-E08.json"
+    },
+    {
+      "case_id": "WEB-REG-M01",
+      "status": "passed",
+      "evidence": "WEB-REG-M01.json"
+    },
+    {
+      "case_id": "WEB-REG-M02",
+      "status": "passed",
+      "evidence": "WEB-REG-M02.json"
+    },
+    {
+      "case_id": "WEB-REG-M03",
+      "status": "passed",
+      "evidence": "WEB-REG-M03.json"
+    },
+    {
+      "case_id": "WEB-REG-M04",
+      "status": "passed",
+      "evidence": "WEB-REG-M04.json"
+    },
+    {
+      "case_id": "WEB-REG-M05",
+      "status": "passed",
+      "evidence": "WEB-REG-M05.json"
+    },
+    {
+      "case_id": "WEB-REG-M06",
+      "status": "passed",
+      "evidence": "WEB-REG-M06.json"
+    },
+    {
+      "case_id": "WEB-REG-M07",
+      "status": "passed",
+      "evidence": "WEB-REG-M07.json"
+    },
+    {
+      "case_id": "WEB-REG-M08",
+      "status": "passed",
+      "evidence": "WEB-REG-M08.json"
+    },
+    {
+      "case_id": "WEB-REG-M09",
+      "status": "passed",
+      "evidence": "WEB-REG-M09.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-01",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-01.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-02",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-02.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-03",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-03.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-04",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-04.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-05",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-05.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-06",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-06.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-07",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-07.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-08",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-08.json"
+    },
+    {
+      "case_id": "WEB-SEARCH-09",
+      "status": "passed",
+      "evidence": "WEB-SEARCH-09.json"
+    },
+    {
+      "case_id": "WEB-BOOK-01",
+      "status": "passed",
+      "evidence": "WEB-BOOK-01.json"
+    },
+    {
+      "case_id": "WEB-BOOK-02",
+      "status": "passed",
+      "evidence": "WEB-BOOK-02.json"
+    },
+    {
+      "case_id": "WEB-BOOK-03",
+      "status": "passed",
+      "evidence": "WEB-BOOK-03.json"
+    },
+    {
+      "case_id": "WEB-BOOK-04",
+      "status": "passed",
+      "evidence": "WEB-BOOK-04.json"
+    },
+    {
+      "case_id": "WEB-BOOK-05",
+      "status": "passed",
+      "evidence": "WEB-BOOK-05.json"
+    },
+    {
+      "case_id": "WEB-BOOK-06",
+      "status": "passed",
+      "evidence": "WEB-BOOK-06.json"
+    },
+    {
+      "case_id": "WEB-BOOK-07",
+      "status": "passed",
+      "evidence": "WEB-BOOK-07.json"
+    },
+    {
+      "case_id": "WEB-BOOK-08",
+      "status": "passed",
+      "evidence": "WEB-BOOK-08.json"
+    },
+    {
+      "case_id": "WEB-BOOK-09",
+      "status": "passed",
+      "evidence": "WEB-BOOK-09.json"
+    },
+    {
+      "case_id": "WEB-BOOK-10",
+      "status": "passed",
+      "evidence": "WEB-BOOK-10.json"
+    }
+  ]
+}

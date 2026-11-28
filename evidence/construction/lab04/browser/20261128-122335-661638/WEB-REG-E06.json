@@ -1,0 +1,110 @@
+{
+  "case_id": "WEB-REG-E06",
+  "expected": "拒绝且不新增账号",
+  "started_at": "2026-11-28T12:23:53.637627+08:00",
+  "design_input": {
+    "email": "resident01@example.com"
+  },
+  "precondition": "重复类预置相应邮箱；其他情况使用独立合法未注册字段",
+  "steps": "真实浏览器打开对应页面→输入/操作→提交→检查页面跳转和提示→记录HTTP状态→按用例检查数据库",
+  "status": "passed",
+  "before": {
+    "users": 4,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "after": {
+    "users": 4,
+    "bookings": 0,
+    "occupied": 0,
+    "capacity": 3,
+    "invitations": 0,
+    "reviews": 0
+  },
+  "register_post_status": [
+    409
+  ],
+  "network": [
+    {
+      "path": "/auth/register",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/static/css/site.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/js/site.js",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 304
+    },
+    {
+      "path": "/static/vendor/bootstrap.min.css",
+      "method": "GET",
+      "event": "Network.responseReceived",
+      "status": 200
+    },
+    {
+      "path": "/auth/register",
+      "method": "POST",
+      "event": "Network.responseReceived",
+      "status": 409
+    }
+  ],
+  "page_text": "每一位邻里，都值得被照顾\n从这里开始，\n让生活更方便一点。\n创建账号，连接身边的社区服务。\n填写的信息仅用于账号管理与预约联系。\n✓ 服务分类一目了然\n✓ 预约进度随时查看\n✓ 真实评价让服务更好\n创建你的账号\n已有账号？去登录\n用户名\n3—20位英文字母、数字或下划线。\n密码\n8—32位，包含字母和数字。\n确认密码\n请再次输入密码。\n邮箱\n手机号\n中国大陆11位手机号。\n用户名、邮箱或手机号已被使用，请检查。\n注册账号",
+  "password_hash_verified": null,
+  "original_password_browser_login": null,
+  "client_validation_rejected": false,
+  "independent_browser_server_validation_probe": null,
+  "screenshot": "screenshots/WEB-REG-E06.png",
+  "upstream_http": [
+    {
+      "method": "GET",
+      "path": "/auth/register",
+      "upstream_status": 200,
+      "response_bytes": 4055,
+      "response_dropped": false,
+      "at": 261067.593
+    },
+    {
+      "method": "GET",
+      "path": "/static/css/site.css",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261067.609
+    },
+    {
+      "method": "GET",
+      "path": "/static/js/site.js",
+      "upstream_status": 304,
+      "response_bytes": 0,
+      "response_dropped": false,
+      "at": 261067.609
+    },
+    {
+      "method": "GET",
+      "path": "/static/vendor/bootstrap.min.css",
+      "upstream_status": 200,
+      "response_bytes": 232111,
+      "response_dropped": false,
+      "at": 261067.625
+    },
+    {
+      "method": "POST",
+      "path": "/auth/register",
+      "upstream_status": 409,
+      "response_bytes": 169,
+      "response_dropped": false,
+      "at": 261067.812
+    }
+  ]
+}

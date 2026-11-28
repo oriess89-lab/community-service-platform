@@ -1,0 +1,10 @@
+﻿case_id,test,expected,actual,evidence
+UAT-TEST-01,test_registration_async_success_hash_and_no_secret_echo,后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-02,test_async_invalid_inputs_rejected_without_password_echo[changes0],后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-03,test_async_invalid_inputs_rejected_without_password_echo[changes1],后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-04,test_async_invalid_inputs_rejected_without_password_echo[changes2],后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-05,test_async_invalid_inputs_rejected_without_password_echo[changes3],后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-06,test_async_invalid_inputs_rejected_without_password_echo[changes4],后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-07,test_registration_duplicate_csrf_and_html_fallback,后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-08,test_admin_slot_sort_stable_default_reverse_and_preserved_parameters,后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml
+UAT-TEST-09,test_catalog_combined_filters_and_single_semantic_card_link,后端验证/安全/稳定排序/分类语义符合新增断言，详见tests/mysql/test_uat04.py,通过：真实community_test,evidence/construction/lab04/runs/20261128-121851-972849-uat04-regression/junit.xml

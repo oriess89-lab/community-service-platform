@@ -1,0 +1,39 @@
+{
+  "product_defects": 3,
+  "improvements": 3,
+  "review_decisions": 1,
+  "previous_closed_preserved": [
+    1,
+    2,
+    3
+  ],
+  "issues": [
+    {
+      "uat": "UAT-01",
+      "record": "DEF-004",
+      "url": "https://github.com/oriess89-lab/community-service-platform/issues/4",
+      "issue": 4,
+      "state": "closed",
+      "closed_at": "2026-11-28T04:25:24Z",
+      "fix_commit": "af5ef27"
+    },
+    {
+      "uat": "UAT-02",
+      "record": "DEF-005",
+      "url": "https://github.com/oriess89-lab/community-service-platform/issues/5",
+      "issue": 5,
+      "state": "closed",
+      "closed_at": "2026-11-28T04:25:32Z",
+      "fix_commit": "af5ef27"
+    },
+    {
+      "uat": "UAT-05",
+      "record": "DEF-006",
+      "url": "https://github.com/oriess89-lab/community-service-platform/issues/6",
+      "issue": 6,
+      "state": "closed",
+      "closed_at": "2026-11-28T04:25:40Z",
+      "fix_commit": "af5ef27"
+    }
+  ]
+}

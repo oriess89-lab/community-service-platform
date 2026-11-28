@@ -1,5 +1,7 @@
 # 第四阶段真实测试摘要
 
+> 最新人工验收补充见[UAT验收记录](uat04-acceptance.md)和[修复前后截图](uat04-gallery.html)：217项及原56例回归通过；本文件主体保留30329fd验收基线，旧统计和原图不覆盖。
+
 ## 执行版本与统计口径
 
 Python回归：`evidence/construction/lab04/runs/20261127-210955-836378-acceptance-with-http-db-evidence`，父提交66956ed6d59b4c9feabee7ac0ac8ccb189cb5228，保存全部app/tests源码SHA256。208项通过，0失败/错误/跳过；原175项与新增33项全部保留。其组成是124项纯领域/基础工程与84项真实MySQL/CLI/Web/管理操作测试，不将不同层次混称页面测试。
