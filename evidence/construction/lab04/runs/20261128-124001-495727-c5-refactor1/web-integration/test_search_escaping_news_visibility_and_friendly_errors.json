@@ -1,0 +1,137 @@
+[
+  {
+    "method": "GET",
+    "path": "/services?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/services?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": 400,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/services?q=%25_",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements/436",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements/436",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements/437",
+    "status": 404,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements?q=社区",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/announcements?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": 400,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/services/999999",
+    "status": 404,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  }
+]

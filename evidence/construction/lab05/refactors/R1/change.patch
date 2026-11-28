@@ -1,0 +1,39 @@
+diff --git a/app/web/common.py b/app/web/common.py
+index 7849735..e5ac690 100644
+--- a/app/web/common.py
++++ b/app/web/common.py
+@@ -70,6 +70,13 @@ def form_failure(form, error):
+     return business_status(error)
+ 
+ 
++def error_response(status, title, text):
++    """统一HTTP错误的内容协商，保持JSON键及HTML模板契约。"""
++    if json_request():
++        return jsonify(ok=False, message=text), status
++    return render_template("error.html", code=status, title=title, message=text), status
++
++
+ def install_web(app):
+     from flask_wtf.csrf import CSRFError
+     app.jinja_env.filters["localtime"] = local_time
+@@ -78,12 +85,12 @@ def install_web(app):
+     @app.errorhandler(CSRFError)
+     def csrf_error(_error):
+         text = "表单安全校验未通过，请刷新页面后重试。"
+-        return (jsonify(ok=False, message=text), 400) if json_request() else (render_template("error.html", code=400, title="请刷新页面重试", message=text), 400)
++        return error_response(400, "请刷新页面重试", text)
+ 
+     for code, title, text in ((400, "输入有误", "请检查提交的信息。"), (403, "没有访问权限", "这项操作仅对有权限的用户开放。"),
+                               (404, "没有找到这条信息", "记录可能不存在或暂未开放。"), (405, "操作方式不正确", "请通过页面按钮提交操作。")):
+         def handler(_error, status=code, heading=title, description=text):
+-            return (jsonify(ok=False, message=description), status) if json_request() else (render_template("error.html", code=status, title=heading, message=description), status)
++            return error_response(status, heading, description)
+         app.register_error_handler(code, handler)
+ 
+     @app.errorhandler(SQLAlchemyError)
+@@ -91,4 +98,4 @@ def install_web(app):
+         db.session.rollback()
+         app.logger.error("Database operation failed: %s", type(error).__name__)
+         text = "系统暂时未能完成操作，请稍后重试；若已提交预约，请先查询结果。"
+-        return (jsonify(ok=False, message=text), 500) if json_request() else (render_template("error.html", code=500, title="操作暂未完成", message=text), 500)
++        return error_response(500, "操作暂未完成", text)

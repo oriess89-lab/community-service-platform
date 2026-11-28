@@ -1,0 +1,122 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/bookings",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/auth/login?next=/bookings",
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 400,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/bookings",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  }
+]

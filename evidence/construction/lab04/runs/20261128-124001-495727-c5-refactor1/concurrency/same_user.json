@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-11-28T12:40:05.816664+08:00",
+  "scenario": "same_user",
+  "holder_connection": 376,
+  "transactions": [
+    {
+      "worker": 1,
+      "started": 262039.468,
+      "connection_id": 375,
+      "transaction_ready": 262039.468,
+      "lock_acquired": 262039.734,
+      "finished": 262039.734
+    },
+    {
+      "worker": 0,
+      "started": 262039.468,
+      "connection_id": 374,
+      "transaction_ready": 262039.468,
+      "lock_acquired": 262039.75,
+      "finished": 262039.75
+    }
+  ],
+  "outcomes": [
+    {
+      "kind": "success",
+      "booking_id": 284,
+      "user_id": 3340,
+      "slot_id": 1374,
+      "status": "pending",
+      "replayed": false
+    },
+    {
+      "kind": "business_rejection",
+      "code": "DUPLICATE_BOOKING"
+    }
+  ],
+  "overlap_confirmed": true,
+  "final_records": [
+    {
+      "id": 284,
+      "user_id": 3340,
+      "status": "pending",
+      "active_user_id": 3340
+    }
+  ],
+  "record_count": 1,
+  "capacity": 3,
+  "consumed": 1,
+  "invitation_count": 0
+}

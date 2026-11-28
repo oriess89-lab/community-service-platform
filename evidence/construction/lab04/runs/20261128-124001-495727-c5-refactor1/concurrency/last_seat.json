@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-11-28T12:40:05.472570+08:00",
+  "scenario": "last_seat",
+  "holder_connection": 374,
+  "transactions": [
+    {
+      "worker": 1,
+      "started": 262039.125,
+      "connection_id": 376,
+      "transaction_ready": 262039.14,
+      "lock_acquired": 262039.406,
+      "finished": 262039.406
+    },
+    {
+      "worker": 0,
+      "started": 262039.125,
+      "connection_id": 375,
+      "transaction_ready": 262039.125,
+      "lock_acquired": 262039.39,
+      "finished": 262039.406
+    }
+  ],
+  "outcomes": [
+    {
+      "kind": "business_rejection",
+      "code": "SLOT_FULL"
+    },
+    {
+      "kind": "success",
+      "booking_id": 283,
+      "user_id": 3335,
+      "slot_id": 1373,
+      "status": "pending",
+      "replayed": false
+    }
+  ],
+  "overlap_confirmed": true,
+  "final_records": [
+    {
+      "id": 283,
+      "user_id": 3335,
+      "status": "pending",
+      "active_user_id": 3335
+    }
+  ],
+  "record_count": 1,
+  "capacity": 1,
+  "consumed": 1,
+  "invitation_count": 0
+}

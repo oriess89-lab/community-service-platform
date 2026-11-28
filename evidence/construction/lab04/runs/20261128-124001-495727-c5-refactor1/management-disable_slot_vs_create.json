@@ -1,0 +1,32 @@
+{
+  "scenario": "disable_slot_vs_create",
+  "holder_connection": 376,
+  "transactions": [
+    {
+      "connection_id": 375,
+      "transaction_ready": 262045.156,
+      "finished": 262045.359
+    },
+    {
+      "connection_id": 374,
+      "transaction_ready": 262045.156,
+      "finished": 262045.359
+    }
+  ],
+  "outcomes": {
+    "0": {
+      "kind": "success"
+    },
+    "1": {
+      "kind": "business_rejection",
+      "code": "SLOT_UNAVAILABLE"
+    }
+  },
+  "overlap": true,
+  "final": {
+    "capacity": 2,
+    "active": false,
+    "occupied": 0,
+    "total_records": 0
+  }
+}
