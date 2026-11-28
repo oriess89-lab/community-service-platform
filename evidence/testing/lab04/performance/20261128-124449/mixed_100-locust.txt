@@ -1,0 +1,23 @@
+[2026-11-28 12:48:14,231] LAPTOP-V69BRITA/INFO/locust.main: Starting Locust 2.47.0
+[2026-11-28 12:48:14,235] LAPTOP-V69BRITA/INFO/locust.main: Run time limit set to 30 seconds
+[2026-11-28 12:48:14,236] LAPTOP-V69BRITA/INFO/locust.runners: Ramping to 100 users at a rate of 50.00 per second
+[2026-11-28 12:48:15,248] LAPTOP-V69BRITA/INFO/locust.runners: All users spawned: {"CommunityUser": 100} (100 total users)
+D:\软件构造\community-service-platform\.venv\Lib\site-packages\gevent\hub.py:161: UserWarning: libuv only supports millisecond timer resolution; all times less will be set to 1 ms
+  with loop.timer(seconds, ref=ref) as t:
+[2026-11-28 12:48:42,686] LAPTOP-V69BRITA/INFO/locust.main: --run-time limit reached, shutting down
+[2026-11-28 12:48:43,334] LAPTOP-V69BRITA/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /bookings/new [create]                                                          1067     0(0.00%) |    853     220    5749    810 |   36.67        0.00
+GET      /services [query]                                                               3002     0(0.00%) |    592      63    1375    590 |  103.17        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      4069     0(0.00%) |    660      63    5749    640 |  139.85        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /bookings/new [create]                                                                810    910    990   1000   1200   1300   1400   2200   5500   5700   5700   1067
+GET      /services [query]                                                                     590    680    740    780    870    940   1000   1100   1300   1400   1400   3002
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            640    740    810    850    970   1100   1200   1300   4400   5700   5700   4069
+

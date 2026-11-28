@@ -4,9 +4,9 @@
     "evidence": "evidence/environment/git-history-audit.json;evidence/environment/github-sync/20261127-144731.json"
   },
   "NFR-TEST-01": {
-    "status": "208项全回归及分范围覆盖已验证；原175/白盒快照保留；系统测试后续",
-    "artifact": "docs/lab04-test-summary.md",
-    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+    "status": "第五阶段对应实际验证及源码交付准备完成；最终Word待验收",
+    "artifact": "docs/stage05-acceptance.md",
+    "evidence": "evidence/construction/lab05/summary.json"
   },
   "C2-1": {
     "status": "实验二本阶段已完成，详见阶段验收",
@@ -44,32 +44,32 @@
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
   "C2-PURPOSE-1": {
-    "status": "实验二本阶段已完成，详见阶段验收",
-    "artifact": "docs/lab02-module-design.md;docs/lab02-tdd.md",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab02.md",
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
   "C2-SUBMIT-1": {
-    "status": "实验二本阶段已完成，详见阶段验收",
-    "artifact": "docs/lab02-module-design.md;docs/diagrams/module-structure.png",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab02.md",
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
   "C2-SUBMIT-2": {
-    "status": "实验二本阶段已完成，详见阶段验收",
-    "artifact": "docs/lab02-module-design.md;app/domain/booking.py",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab02.md",
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
   "C2-SUBMIT-3": {
-    "status": "实验二本阶段已完成，详见阶段验收",
-    "artifact": "evidence/construction/lab02/blackbox/execution.csv;evidence/construction/lab02/review/run.json",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab02.md",
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
   "C2-SUBMIT-4": {
-    "status": "实验二本阶段已完成，详见阶段验收",
-    "artifact": "docs/lab02-tdd.md",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab02.md",
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
   "C2-SUBMIT-5": {
-    "status": "实验二本阶段已完成，详见阶段验收",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
     "artifact": "reports/construction/lab02.md",
     "evidence": "docs/stage02-acceptance.md;evidence/construction/lab02/mapping.json"
   },
@@ -174,8 +174,9 @@
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "NFR-PROC-01": {
-    "status": "两阶段真实增量、TDD及本轮真实重构已落实；实验五两种重构与最终交付仍待后续",
-    "evidence": "docs/lab02-tdd.md;evidence/construction/lab02/mapping.json"
+    "status": "第五阶段对应实际验证及源码交付准备完成；最终Word待验收",
+    "artifact": "docs/stage05-acceptance.md",
+    "evidence": "evidence/construction/lab05/summary.json"
   },
   "C3-1": {
     "status": "实验三已完成，有代码及真实MySQL/契约证据",
@@ -218,32 +219,32 @@
     "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
   },
   "C3-PURPOSE-1": {
-    "status": "实验三已完成，有代码及真实MySQL/契约证据",
-    "artifact": "docs/lab03-database-design.md;docs/lab03-contracts.md",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab03.md",
     "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
   },
   "C3-SUBMIT-1": {
-    "status": "实验三已完成，有代码及真实MySQL/契约证据",
-    "artifact": "docs/diagrams/lab03-classes.png",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab03.md",
     "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
   },
   "C3-SUBMIT-2": {
-    "status": "实验三已完成，有代码及真实MySQL/契约证据",
-    "artifact": "docs/lab03-contracts.md",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab03.md",
     "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
   },
   "C3-SUBMIT-3": {
-    "status": "实验三已完成，有代码及真实MySQL/契约证据",
-    "artifact": "database/data-dictionary.md;app/models/entities.py",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab03.md",
     "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
   },
   "C3-SUBMIT-4": {
-    "status": "实验三已完成，有代码及真实MySQL/契约证据",
-    "artifact": "tests/mysql;docs/lab03-test-summary.md",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab03.md",
     "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
   },
   "C3-SUBMIT-5": {
-    "status": "实验三已完成，有代码及真实MySQL/契约证据",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
     "artifact": "reports/construction/lab03.md",
     "evidence": "docs/stage03-acceptance.md;evidence/construction/lab03/summary.json"
   },
@@ -333,18 +334,18 @@
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T5-2": {
-    "status": "原验收保留；UAT补充217/56回归和相关布局验证通过，正式重构/系统测试及最终Word仍后续",
-    "artifact": "reports/testing/lab05-management.md;evidence/defects/DEF-003.md;docs/uat04-acceptance.md;docs/uat04-traceability.csv",
-    "evidence": "evidence/defects/stage04-lifecycle.json;evidence/construction/lab04/uat/summary.json"
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
   },
   "T5-3": {
-    "status": "原验收保留；UAT补充217/56回归和相关布局验证通过，正式重构/系统测试及最终Word仍后续",
-    "artifact": "reports/testing/lab05-management.md;evidence/defects/DEF-003.md;docs/uat04-acceptance.md;docs/uat04-traceability.csv",
-    "evidence": "evidence/defects/stage04-lifecycle.json;evidence/construction/lab04/uat/summary.json"
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
   },
   "C4-PURPOSE-1": {
-    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
-    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab04.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "C4-1": {
@@ -388,38 +389,38 @@
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json;evidence/construction/lab04/uat/summary.json"
   },
   "C4-SUBMIT-1": {
-    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
-    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab04.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "C4-SUBMIT-2": {
-    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
-    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab04.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "C4-SUBMIT-3": {
-    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
-    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab04.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "C4-SUBMIT-4": {
-    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
-    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab04.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "C4-SUBMIT-5": {
-    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
-    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab04.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "C4-SUBMIT-6": {
-    "status": "实验四实现及真实交互验证完成；完整报告素材就绪，合并Word待最终交付",
-    "artifact": "docs/lab04-ui-design.md;reports/construction/lab04.md;docs/lab04-requirement-checklist.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab04.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T1-PURPOSE-1": {
-    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
-    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab01.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T1-5": {
@@ -438,43 +439,43 @@
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json;evidence/construction/lab04/uat/summary.json"
   },
   "T1-SUBMIT-1": {
-    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
-    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab01.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T1-SUBMIT-2": {
-    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
-    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab01.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T1-SUBMIT-3": {
-    "status": "正式黑盒56/56浏览器通过；完整报告素材就绪，合并Word待最终汇编",
-    "artifact": "reports/testing/lab01.md;docs/lab02-web-blackbox-design.csv;evidence/testing/lab01/execution.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab01.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-PURPOSE-1": {
-    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
-    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab03.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-SUBMIT-1": {
-    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
-    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab03.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-SUBMIT-2": {
-    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
-    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab03.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-SUBMIT-3": {
-    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
-    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab03.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "T3-SUBMIT-4": {
-    "status": "自底向上Web四集成点正式完成；HTTP/会话/CSRF与SQL快照已有真实结果",
-    "artifact": "docs/lab04-integration.md;reports/testing/lab03.md;evidence/testing/lab03/web-integration.csv",
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab03.md",
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "FR-CAT-01": {
@@ -573,9 +574,9 @@
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
   },
   "US-14": {
-    "status": "本地启动、可复现数据与隔离证据完成；正式重构、系统测试和最终Word交付后续",
-    "artifact": "docs/lab04-runbook.md",
-    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+    "status": "第五阶段对应实际验证及源码交付准备完成；最终Word待验收",
+    "artifact": "docs/stage05-acceptance.md",
+    "evidence": "evidence/construction/lab05/summary.json"
   },
   "NFR-UX-01": {
     "status": "原验收保留；UAT补充217/56回归和相关布局验证通过，正式重构/系统测试及最终Word仍后续",
@@ -583,8 +584,243 @@
     "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json;evidence/construction/lab04/uat/summary.json"
   },
   "NFR-SEC-01": {
-    "status": "安全机制及CSRF/权限/归属/真实闲置/安全跳转已验证；正式系统安全测试仍待下一阶段",
-    "artifact": "app/web/security.py;tests/mysql/test_stage04_web.py",
-    "evidence": "docs/stage04-acceptance.md;evidence/construction/lab04/summary.json"
+    "status": "第五阶段对应实际验证及源码交付准备完成；最终Word待验收",
+    "artifact": "docs/stage05-acceptance.md",
+    "evidence": "evidence/construction/lab05/summary.json"
+  },
+  "C1-PURPOSE-1": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab01.md",
+    "evidence": "docs/stage01-acceptance.md;evidence/construction/lab01"
+  },
+  "C1-SUBMIT-1": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab01.md",
+    "evidence": "docs/stage01-acceptance.md;evidence/construction/lab01"
+  },
+  "C1-SUBMIT-2": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab01.md",
+    "evidence": "docs/stage01-acceptance.md;evidence/construction/lab01"
+  },
+  "C1-SUBMIT-3": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab01.md",
+    "evidence": "docs/stage01-acceptance.md;evidence/construction/lab01"
+  },
+  "C1-SUBMIT-4": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/construction/lab01.md",
+    "evidence": "docs/stage01-acceptance.md;evidence/construction/lab01"
+  },
+  "C5-PURPOSE-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-2": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-3": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-4": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-5": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-6": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-7": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-8": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-SUBMIT-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-SUBMIT-2": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-SUBMIT-3": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-SUBMIT-4": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "C5-SUBMIT-5": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/construction/lab05.md;docs/lab05-refactoring.md;docs/final-deployment.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T2-PURPOSE-1": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab02.md",
+    "evidence": "docs/stage05-acceptance.md"
+  },
+  "T2-SUBMIT-1": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab02.md",
+    "evidence": "docs/stage05-acceptance.md"
+  },
+  "T2-SUBMIT-2": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab02.md",
+    "evidence": "docs/stage05-acceptance.md"
+  },
+  "T2-SUBMIT-3": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab02.md",
+    "evidence": "docs/stage05-acceptance.md"
+  },
+  "T2-SUBMIT-4": {
+    "status": "已验收阶段成果及报告素材完整保留；最终Word待统一汇编",
+    "artifact": "reports/testing/lab02.md",
+    "evidence": "docs/stage05-acceptance.md"
+  },
+  "T4-PURPOSE-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-2": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-3": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-4": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-5": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-6": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-SUBMIT-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-SUBMIT-2": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-SUBMIT-3": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T4-SUBMIT-4": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab04.md",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-PURPOSE-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-4": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-5": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-6": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-7": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-SUBMIT-1": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-SUBMIT-2": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-SUBMIT-3": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "T5-SUBMIT-4": {
+    "status": "本阶段实际成果及完整报告素材完成；最终合并Word按用户要求待素材验收后生成",
+    "artifact": "reports/testing/lab05-management.md;evidence/construction/lab05/defect-summary.csv",
+    "evidence": "docs/stage05-acceptance.md;evidence/construction/lab05/summary.json"
+  },
+  "NFR-PERF-01": {
+    "status": "第五阶段对应实际验证及源码交付准备完成；最终Word待验收",
+    "artifact": "docs/stage05-acceptance.md",
+    "evidence": "evidence/construction/lab05/summary.json"
+  },
+  "NFR-COMPAT-01": {
+    "status": "第五阶段对应实际验证及源码交付准备完成；最终Word待验收",
+    "artifact": "docs/stage05-acceptance.md",
+    "evidence": "evidence/construction/lab05/summary.json"
   }
 }

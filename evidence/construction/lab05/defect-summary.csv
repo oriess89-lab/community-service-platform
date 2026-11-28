@@ -1,0 +1,7 @@
+﻿issue,severity,priority,module,state,created_at,closed_at,url,evidence
+1,S3,P1,在线预约,closed,2026-11-27T07:31:26Z,2026-11-27T07:47:51Z,https://github.com/oriess89-lab/community-service-platform/issues/1,evidence/defects/github/stage04/issue-1.json
+2,S2,P1,用户管理,closed,2026-11-27T07:38:10Z,2026-11-27T07:47:56Z,https://github.com/oriess89-lab/community-service-platform/issues/2,evidence/defects/github/stage04/issue-2.json
+3,S3,P1,用户管理,closed,2026-11-27T12:46:22Z,2026-11-27T12:54:53Z,https://github.com/oriess89-lab/community-service-platform/issues/3,evidence/defects/github/stage04/issue-3.json
+4,S3,P1,服务查询,closed,2026-11-28T04:15:58Z,2026-11-28T04:25:24Z,https://github.com/oriess89-lab/community-service-platform/issues/4,evidence/defects/github/uat04/issue-4.json
+5,S3,P1,服务查询,closed,2026-11-28T04:16:00Z,2026-11-28T04:25:32Z,https://github.com/oriess89-lab/community-service-platform/issues/5,evidence/defects/github/uat04/issue-5.json
+6,S3,P1,后台管理,closed,2026-11-28T04:16:02Z,2026-11-28T04:25:40Z,https://github.com/oriess89-lab/community-service-platform/issues/6,evidence/defects/github/uat04/issue-6.json

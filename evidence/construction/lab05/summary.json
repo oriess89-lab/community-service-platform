@@ -1,0 +1,64 @@
+{
+  "baseline": "ecfcb4f",
+  "refactors": [
+    {
+      "method": "提取函数/消除重复",
+      "commit": "ee9ba73",
+      "regression": "evidence/construction/lab04/runs/20261128-124001-495727-c5-refactor1",
+      "passed": 217
+    },
+    {
+      "method": "提取类（不可变时段变更值对象）",
+      "commit": "82a5645",
+      "regression": "evidence/construction/lab04/runs/20261128-124253-238691-c5-refactor2",
+      "passed": 217
+    }
+  ],
+  "app_source_commit": "82a564539f6c21e599004f1374cee8824d23b4b1",
+  "unique_automated_cases": 222,
+  "executed": 222,
+  "passed": 222,
+  "failed": 0,
+  "blocked": 0,
+  "not_run": 0,
+  "historical_browser_cases": 56,
+  "system_compatibility": {
+    "total": 9,
+    "passed": 9,
+    "evidence": "evidence/testing/lab04/system-browser/20261128-171501/summary.json"
+  },
+  "performance": "evidence/testing/lab04/performance/20261128-124449/summary.json",
+  "security": "evidence/testing/lab04/security/20261128-125101/summary.json",
+  "defects": {
+    "total": 6,
+    "closed": 6,
+    "open": 0,
+    "S2": 1,
+    "S3": 5,
+    "P1": 6,
+    "module_counts": {
+      "在线预约": 1,
+      "用户管理": 2,
+      "服务查询": 2,
+      "后台管理": 1
+    }
+  },
+  "coverage": {
+    "covered_lines": 1388,
+    "num_statements": 1478,
+    "percent_covered": 91.65769644779333,
+    "percent_covered_display": "92",
+    "missing_lines": 90,
+    "excluded_lines": 0,
+    "percent_statements_covered": 93.9106901217862,
+    "percent_statements_covered_display": "94",
+    "num_branches": 380,
+    "num_partial_branches": 61,
+    "covered_branches": 315,
+    "missing_branches": 65,
+    "percent_branches_covered": 82.89473684210526,
+    "percent_branches_covered_display": "83"
+  },
+  "release": "建议课程本地演示/源码交付；不外推为生产容量或长期稳定性认证",
+  "final_word": "未生成，等待素材验收"
+}

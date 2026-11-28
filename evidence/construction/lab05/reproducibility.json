@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-11-28T17:23:51.065655",
+  "identity": {
+    "database": "community_perf",
+    "account": "community_perf_runner@127.0.0.1",
+    "isolation": "READ-COMMITTED"
+  },
+  "repeat_schema_init": "already_current",
+  "original_initialization": "evidence/testing/lab04/performance/20261128-124449/summary.json",
+  "startup_evidence": "evidence/construction/lab04/local-launch.json",
+  "no_schema_changes": true
+}

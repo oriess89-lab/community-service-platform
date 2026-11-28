@@ -2,7 +2,7 @@
 
 本项目用于软件构造与软件质量保证与测试两门课程的联合实验。两门课程使用同一套系统和真实增量历史，各形成一份包含五次实验的 Word 报告。
 
-当前完成构造实验四：六模块真实页面、Flask-WTF/CSRF、Flask-Login与服务端30分钟闲置检测、后台管理，复用已有ORM与事务规则。217项自动测试（保留原208项）、原56项真实浏览器黑盒及四个Web集成点均通过，保留前175项和全部历史证据。开发/测试结构001已初始化，开发库有公开示例目录，没有默认密码账号。正式重构、系统测试及最终两份合并Word在后续验收授权后执行。
+当前完成第五阶段的正式重构、系统测试和测试管理素材。两项重构各自217项全量回归通过，同应用版本补充5项安全测试后共222个自动化用例通过；正式九组合均完成业务闭环，七档真实Locust负载满足平均响应≤3秒、错误率≤1%。原56项浏览器黑盒、四个Web集成点及全部历史证据保留，不跨层相加用例数。三库结构001不变，预约仍由管理员手动完成。本阶段等待验收，按要求尚未生成最终两份Word。
 
 ## 环境与安装
 
@@ -22,18 +22,18 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m scripts.serve_local --port 5000
 ```
 
-浏览器打开 `http://127.0.0.1:5000/`。启动器读取现有.env并核对专用数据库身份，以单进程Waitress运行；`/health`仅验证应用存活。停止使用Ctrl+C。[运行、示例数据及隐藏输入管理员创建](docs/lab04-runbook.md)；完整九组合与性能测试仍待下一阶段。
+浏览器打开 `http://127.0.0.1:5000/`。启动器读取现有.env并核对专用数据库身份，以单进程Waitress运行；`/health`仅验证应用存活。停止使用Ctrl+C。[运行、示例数据及隐藏输入管理员创建](docs/lab04-runbook.md)；[最终架构、部署与系统测试命令](docs/final-deployment.md)。
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-默认pytest执行无需数据库的124项基线，93项MySQL用例明确跳过。要复现当前217项完整测试与覆盖率，使用：
+默认pytest执行无需数据库的124项基线，98项MySQL用例明确跳过。要复现当前222项完整测试与覆盖率，使用：
 
 ```powershell
 .\.venv\Scripts\python.exe -m scripts.run_stage04 local-regression --coverage
-.\.venv\Scripts\python.exe -m scripts.browser_stage04 --gallery
+.\.venv\Scripts\python.exe -m scripts.system_browser_stage05
 ```
 
 该命令显式启用真实community_test，每例清理前核对专用库与身份；只读比较开发库前后计数。每次新建时间戳证据目录，不覆盖旧测试。测试不会清理开发库。现有库和.env已经配置，无需重新创建或重置；结构与示例命令见database/README.md。
@@ -41,6 +41,12 @@ python -m venv .venv
 历史MySQL初始化与本机密码输入说明见[数据库说明](database/README.md)。当前已有结构与认证，无需重新创建数据库、账号或.env；启动不执行DDL。历史GitHub认证步骤见[环境操作](docs/environment-setup.md)。
 
 ## 项目材料
+
+- [第五阶段集中验收、真实性能及九组合结果](docs/stage05-acceptance.md)
+- [正式重构前后代码与回归](docs/lab05-refactoring.md)
+- [十次实验最终Word素材索引](docs/final-report-materials.csv)
+- [系统测试报告素材](reports/testing/lab04.md)
+- [测试管理收尾素材](reports/testing/lab05-management.md)
 
 - [最新UAT补充验收（217项/56例、3缺陷与3改进）](docs/uat04-acceptance.md)
 - [UAT修复前后实际截图](docs/uat04-gallery.html)

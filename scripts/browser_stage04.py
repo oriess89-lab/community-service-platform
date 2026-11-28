@@ -177,8 +177,10 @@ class BrowserRun:
 
     def reset(self, case_id=""):
         self.proxy.drop_key = None
-        self.driver.execute_cdp_cmd("Network.emulateNetworkConditions", {"offline": False, "latency": 0, "downloadThroughput": -1, "uploadThroughput": -1})
-        self.get("/health")
+        if self.driver.capabilities.get('browserName','').lower() != 'firefox':
+            self.driver.execute_cdp_cmd("Network.emulateNetworkConditions", {"offline": False, "latency": 0, "downloadThroughput": -1, "uploadThroughput": -1})
+        # Firefox JSON viewer uses a privileged origin; storage reset needs HTML.
+        self.get("/")
         self.driver.delete_all_cookies()
         self.driver.execute_script("sessionStorage.clear(); localStorage.clear()")
         clean_test_only(self.engine)
@@ -208,7 +210,8 @@ class BrowserRun:
             self.ids = {"admin": users[0].id, "user": users[1].id, "other": users[2].id,
                         "service": services[0].id, "slot": slots[0].id, "category": category.id,
                         "start": NOW+timedelta(hours=1), "end": NOW+timedelta(hours=2)}
-        self.driver.get_log("performance")
+        if self.driver.capabilities.get('browserName','').lower() != 'firefox':
+            self.driver.get_log("performance")
         self.proxy.records.clear()
 
     def snapshot(self):

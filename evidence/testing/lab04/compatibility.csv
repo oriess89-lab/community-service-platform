@@ -1,0 +1,10 @@
+﻿browser,version,width,height,status,flow,screenshot,evidence
+chrome,157.0.8103.79,1920,1080,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/chrome-1920x1080-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+chrome,157.0.8103.79,1366,768,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/chrome-1366x768-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+chrome,157.0.8103.79,375,667,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/chrome-375x667-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+edge,158.0.4370.45,1920,1080,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/edge-1920x1080-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+edge,158.0.4370.45,1366,768,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/edge-1366x768-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+edge,158.0.4370.45,375,667,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/edge-375x667-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+firefox,161.0,1920,1080,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/firefox-1920x1080-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+firefox,161.0,1366,768,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/firefox-1366x768-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json
+firefox,161.0,375,667,passed,注册到手动完成及评价完整闭环,evidence/testing/lab04/system-browser/20261128-171501/screenshots/firefox-375x667-system.png,evidence/testing/lab04/system-browser/20261128-171501/summary.json

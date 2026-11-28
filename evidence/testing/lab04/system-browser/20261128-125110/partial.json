@@ -1,0 +1,3107 @@
+[
+  {
+    "browser": "chrome",
+    "version": "157.0.8103.79",
+    "viewport": {
+      "height": 1080,
+      "width": 1920
+    },
+    "status": "passed",
+    "flow": [
+      "anonymous redirect",
+      "register",
+      "login",
+      "home/profile/news",
+      "search",
+      "service/slot",
+      "booking",
+      "admin confirm",
+      "no automatic completion",
+      "admin complete",
+      "invitation",
+      "review"
+    ],
+    "pages": [
+      "/",
+      "/auth/profile",
+      "/announcements",
+      "/services"
+    ],
+    "database": {
+      "users": 4,
+      "bookings": 1,
+      "occupied": 1,
+      "capacity": 3,
+      "invitations": 1,
+      "reviews": 1
+    },
+    "screenshot": "screenshots/chrome-1920x1080-system.png",
+    "http": [
+      {
+        "method": "GET",
+        "path": "/health",
+        "upstream_status": 200,
+        "response_bytes": 119,
+        "response_dropped": false,
+        "at": 262706.125
+      },
+      {
+        "method": "GET",
+        "path": "/bookings",
+        "upstream_status": 302,
+        "response_bytes": 239,
+        "response_dropped": false,
+        "at": 262706.187
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2799,
+        "response_dropped": false,
+        "at": 262706.203
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 200,
+        "response_bytes": 22287,
+        "response_dropped": false,
+        "at": 262706.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 200,
+        "response_bytes": 9289,
+        "response_dropped": false,
+        "at": 262706.468
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 200,
+        "response_bytes": 232111,
+        "response_dropped": false,
+        "at": 262706.468
+      },
+      {
+        "method": "GET",
+        "path": "/auth/register",
+        "upstream_status": 200,
+        "response_bytes": 4055,
+        "response_dropped": false,
+        "at": 262706.562
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262706.578
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262706.578
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262706.578
+      },
+      {
+        "method": "POST",
+        "path": "/auth/register",
+        "upstream_status": 200,
+        "response_bytes": 37,
+        "response_dropped": false,
+        "at": 262706.843
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2808,
+        "response_dropped": false,
+        "at": 262706.859
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262706.875
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262706.875
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262706.875
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262707.437
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5495,
+        "response_dropped": false,
+        "at": 262707.468
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.5
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.5
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.5
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5401,
+        "response_dropped": false,
+        "at": 262707.64
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.656
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.656
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.656
+      },
+      {
+        "method": "GET",
+        "path": "/auth/profile",
+        "upstream_status": 200,
+        "response_bytes": 2936,
+        "response_dropped": false,
+        "at": 262707.703
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.781
+      },
+      {
+        "method": "GET",
+        "path": "/announcements",
+        "upstream_status": 200,
+        "response_bytes": 3014,
+        "response_dropped": false,
+        "at": 262707.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.859
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.859
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.859
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4648,
+        "response_dropped": false,
+        "at": 262707.921
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.937
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.937
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262707.953
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 3124,
+        "response_dropped": false,
+        "at": 262708.0
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.015
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.015
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.015
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4648,
+        "response_dropped": false,
+        "at": 262708.046
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.062
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.062
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.062
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4202,
+        "response_dropped": false,
+        "at": 262708.156
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.171
+      },
+      {
+        "method": "GET",
+        "path": "/services/1537",
+        "upstream_status": 200,
+        "response_bytes": 2591,
+        "response_dropped": false,
+        "at": 262708.281
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.281
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.296
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.296
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/new",
+        "upstream_status": 200,
+        "response_bytes": 4375,
+        "response_dropped": false,
+        "at": 262708.39
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.39
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.406
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.421
+      },
+      {
+        "method": "POST",
+        "path": "/bookings/new",
+        "upstream_status": 200,
+        "response_bytes": 73,
+        "response_dropped": false,
+        "at": 262708.531
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/348",
+        "upstream_status": 200,
+        "response_bytes": 2924,
+        "response_dropped": false,
+        "at": 262708.562
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.578
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.578
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262708.578
+      },
+      {
+        "method": "POST",
+        "path": "/auth/logout",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262709.093
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5226,
+        "response_dropped": false,
+        "at": 262709.109
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.125
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.125
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.125
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2702,
+        "response_dropped": false,
+        "at": 262709.156
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.171
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 199,
+        "response_dropped": false,
+        "at": 262709.406
+      },
+      {
+        "method": "GET",
+        "path": "/admin",
+        "upstream_status": 200,
+        "response_bytes": 3323,
+        "response_dropped": false,
+        "at": 262709.421
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.453
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 4241,
+        "response_dropped": false,
+        "at": 262709.515
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.531
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.531
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.531
+      },
+      {
+        "method": "POST",
+        "path": "/admin/bookings/348/status",
+        "upstream_status": 302,
+        "response_bytes": 217,
+        "response_dropped": false,
+        "at": 262709.64
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 3985,
+        "response_dropped": false,
+        "at": 262709.64
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.671
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.671
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.687
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 4245,
+        "response_dropped": false,
+        "at": 262709.734
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.75
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.75
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.75
+      },
+      {
+        "method": "POST",
+        "path": "/admin/bookings/348/status",
+        "upstream_status": 302,
+        "response_bytes": 217,
+        "response_dropped": false,
+        "at": 262709.843
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 3597,
+        "response_dropped": false,
+        "at": 262709.859
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.89
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.89
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262709.89
+      },
+      {
+        "method": "POST",
+        "path": "/auth/logout",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262710.015
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5226,
+        "response_dropped": false,
+        "at": 262710.015
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.031
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.031
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.031
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2702,
+        "response_dropped": false,
+        "at": 262710.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.093
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262710.328
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5495,
+        "response_dropped": false,
+        "at": 262710.343
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.375
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.375
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.375
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/348",
+        "upstream_status": 200,
+        "response_bytes": 2525,
+        "response_dropped": false,
+        "at": 262710.421
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.437
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.437
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.437
+      },
+      {
+        "method": "GET",
+        "path": "/reviews",
+        "upstream_status": 200,
+        "response_bytes": 2182,
+        "response_dropped": false,
+        "at": 262710.5
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.515
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.515
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.515
+      },
+      {
+        "method": "GET",
+        "path": "/reviews/86",
+        "upstream_status": 200,
+        "response_bytes": 2909,
+        "response_dropped": false,
+        "at": 262710.609
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.625
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.625
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.625
+      },
+      {
+        "method": "POST",
+        "path": "/reviews/86",
+        "upstream_status": 302,
+        "response_bytes": 203,
+        "response_dropped": false,
+        "at": 262710.75
+      },
+      {
+        "method": "GET",
+        "path": "/reviews",
+        "upstream_status": 200,
+        "response_bytes": 2516,
+        "response_dropped": false,
+        "at": 262710.765
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262710.781
+      }
+    ],
+    "xss_browser_execution": "not executed",
+    "real_idle_timeout": {
+      "test_seconds": 1,
+      "waited_seconds": 1.2,
+      "cookie_expiry_changed": false,
+      "redirect": "/auth/login"
+    }
+  },
+  {
+    "browser": "chrome",
+    "version": "157.0.8103.79",
+    "viewport": {
+      "height": 768,
+      "width": 1366
+    },
+    "status": "passed",
+    "flow": [
+      "anonymous redirect",
+      "register",
+      "login",
+      "home/profile/news",
+      "search",
+      "service/slot",
+      "booking",
+      "admin confirm",
+      "no automatic completion",
+      "admin complete",
+      "invitation",
+      "review"
+    ],
+    "pages": [
+      "/",
+      "/auth/profile",
+      "/announcements",
+      "/services"
+    ],
+    "database": {
+      "users": 4,
+      "bookings": 1,
+      "occupied": 1,
+      "capacity": 3,
+      "invitations": 1,
+      "reviews": 1
+    },
+    "screenshot": "screenshots/chrome-1366x768-system.png",
+    "http": [
+      {
+        "method": "GET",
+        "path": "/health",
+        "upstream_status": 200,
+        "response_bytes": 119,
+        "response_dropped": false,
+        "at": 262712.406
+      },
+      {
+        "method": "GET",
+        "path": "/bookings",
+        "upstream_status": 302,
+        "response_bytes": 239,
+        "response_dropped": false,
+        "at": 262712.453
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2799,
+        "response_dropped": false,
+        "at": 262712.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.468
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.468
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.468
+      },
+      {
+        "method": "GET",
+        "path": "/auth/register",
+        "upstream_status": 200,
+        "response_bytes": 4055,
+        "response_dropped": false,
+        "at": 262712.515
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.531
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.531
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.531
+      },
+      {
+        "method": "POST",
+        "path": "/auth/register",
+        "upstream_status": 200,
+        "response_bytes": 37,
+        "response_dropped": false,
+        "at": 262712.781
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2808,
+        "response_dropped": false,
+        "at": 262712.796
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.812
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.812
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262712.812
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262713.359
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5495,
+        "response_dropped": false,
+        "at": 262713.359
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.39
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.39
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.406
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5401,
+        "response_dropped": false,
+        "at": 262713.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.468
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.468
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.468
+      },
+      {
+        "method": "GET",
+        "path": "/auth/profile",
+        "upstream_status": 200,
+        "response_bytes": 2936,
+        "response_dropped": false,
+        "at": 262713.5
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.515
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.515
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.515
+      },
+      {
+        "method": "GET",
+        "path": "/announcements",
+        "upstream_status": 200,
+        "response_bytes": 3014,
+        "response_dropped": false,
+        "at": 262713.578
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.593
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.593
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.609
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4648,
+        "response_dropped": false,
+        "at": 262713.656
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.671
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.671
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.671
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 3124,
+        "response_dropped": false,
+        "at": 262713.718
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.734
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.734
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.734
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4648,
+        "response_dropped": false,
+        "at": 262713.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.781
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4202,
+        "response_dropped": false,
+        "at": 262713.875
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.89
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.89
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262713.89
+      },
+      {
+        "method": "GET",
+        "path": "/services/1541",
+        "upstream_status": 200,
+        "response_bytes": 2591,
+        "response_dropped": false,
+        "at": 262713.984
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.0
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.0
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.0
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/new",
+        "upstream_status": 200,
+        "response_bytes": 4375,
+        "response_dropped": false,
+        "at": 262714.093
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.093
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.109
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.109
+      },
+      {
+        "method": "POST",
+        "path": "/bookings/new",
+        "upstream_status": 200,
+        "response_bytes": 73,
+        "response_dropped": false,
+        "at": 262714.203
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/349",
+        "upstream_status": 200,
+        "response_bytes": 2924,
+        "response_dropped": false,
+        "at": 262714.25
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.265
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.265
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.265
+      },
+      {
+        "method": "POST",
+        "path": "/auth/logout",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262714.765
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5226,
+        "response_dropped": false,
+        "at": 262714.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.781
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.796
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2702,
+        "response_dropped": false,
+        "at": 262714.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.859
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.859
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262714.859
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 199,
+        "response_dropped": false,
+        "at": 262715.156
+      },
+      {
+        "method": "GET",
+        "path": "/admin",
+        "upstream_status": 200,
+        "response_bytes": 3323,
+        "response_dropped": false,
+        "at": 262715.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.203
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.203
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.203
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 4241,
+        "response_dropped": false,
+        "at": 262715.296
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.312
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.312
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.312
+      },
+      {
+        "method": "POST",
+        "path": "/admin/bookings/349/status",
+        "upstream_status": 302,
+        "response_bytes": 217,
+        "response_dropped": false,
+        "at": 262715.421
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 3985,
+        "response_dropped": false,
+        "at": 262715.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.484
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.484
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.484
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 4245,
+        "response_dropped": false,
+        "at": 262715.531
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.546
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.546
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.546
+      },
+      {
+        "method": "POST",
+        "path": "/admin/bookings/349/status",
+        "upstream_status": 302,
+        "response_bytes": 217,
+        "response_dropped": false,
+        "at": 262715.671
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 3597,
+        "response_dropped": false,
+        "at": 262715.671
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.703
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.703
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.703
+      },
+      {
+        "method": "POST",
+        "path": "/auth/logout",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262715.812
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5226,
+        "response_dropped": false,
+        "at": 262715.828
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.843
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2702,
+        "response_dropped": false,
+        "at": 262715.89
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.906
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.906
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262715.906
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262716.125
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5495,
+        "response_dropped": false,
+        "at": 262716.14
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.171
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/349",
+        "upstream_status": 200,
+        "response_bytes": 2525,
+        "response_dropped": false,
+        "at": 262716.203
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.218
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.218
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.218
+      },
+      {
+        "method": "GET",
+        "path": "/reviews",
+        "upstream_status": 200,
+        "response_bytes": 2182,
+        "response_dropped": false,
+        "at": 262716.296
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.312
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.312
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.312
+      },
+      {
+        "method": "GET",
+        "path": "/reviews/87",
+        "upstream_status": 200,
+        "response_bytes": 2909,
+        "response_dropped": false,
+        "at": 262716.406
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.421
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.421
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.421
+      },
+      {
+        "method": "POST",
+        "path": "/reviews/87",
+        "upstream_status": 302,
+        "response_bytes": 203,
+        "response_dropped": false,
+        "at": 262716.515
+      },
+      {
+        "method": "GET",
+        "path": "/reviews",
+        "upstream_status": 200,
+        "response_bytes": 2516,
+        "response_dropped": false,
+        "at": 262716.515
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.546
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.546
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.562
+      }
+    ],
+    "xss_browser_execution": "not executed"
+  },
+  {
+    "browser": "chrome",
+    "version": "157.0.8103.79",
+    "viewport": {
+      "height": 667,
+      "width": 375
+    },
+    "status": "passed",
+    "flow": [
+      "anonymous redirect",
+      "register",
+      "login",
+      "home/profile/news",
+      "search",
+      "service/slot",
+      "booking",
+      "admin confirm",
+      "no automatic completion",
+      "admin complete",
+      "invitation",
+      "review"
+    ],
+    "pages": [
+      "/",
+      "/auth/profile",
+      "/announcements",
+      "/services"
+    ],
+    "database": {
+      "users": 4,
+      "bookings": 1,
+      "occupied": 1,
+      "capacity": 3,
+      "invitations": 1,
+      "reviews": 1
+    },
+    "screenshot": "screenshots/chrome-375x667-system.png",
+    "http": [
+      {
+        "method": "GET",
+        "path": "/health",
+        "upstream_status": 200,
+        "response_bytes": 119,
+        "response_dropped": false,
+        "at": 262716.781
+      },
+      {
+        "method": "GET",
+        "path": "/bookings",
+        "upstream_status": 302,
+        "response_bytes": 239,
+        "response_dropped": false,
+        "at": 262716.828
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2799,
+        "response_dropped": false,
+        "at": 262716.828
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.843
+      },
+      {
+        "method": "GET",
+        "path": "/auth/register",
+        "upstream_status": 200,
+        "response_bytes": 4055,
+        "response_dropped": false,
+        "at": 262716.89
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.906
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.906
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262716.906
+      },
+      {
+        "method": "POST",
+        "path": "/auth/register",
+        "upstream_status": 200,
+        "response_bytes": 37,
+        "response_dropped": false,
+        "at": 262717.109
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2808,
+        "response_dropped": false,
+        "at": 262717.156
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.171
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.171
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262717.687
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5495,
+        "response_dropped": false,
+        "at": 262717.703
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.718
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.718
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.734
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5401,
+        "response_dropped": false,
+        "at": 262717.796
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.812
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.812
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.812
+      },
+      {
+        "method": "GET",
+        "path": "/auth/profile",
+        "upstream_status": 200,
+        "response_bytes": 2934,
+        "response_dropped": false,
+        "at": 262717.875
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.875
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.875
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.89
+      },
+      {
+        "method": "GET",
+        "path": "/announcements",
+        "upstream_status": 200,
+        "response_bytes": 3014,
+        "response_dropped": false,
+        "at": 262717.953
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.953
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.953
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262717.953
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4648,
+        "response_dropped": false,
+        "at": 262718.031
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.031
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.031
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.031
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 3124,
+        "response_dropped": false,
+        "at": 262718.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.093
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.093
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.093
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4648,
+        "response_dropped": false,
+        "at": 262718.125
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.14
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.14
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.14
+      },
+      {
+        "method": "GET",
+        "path": "/services",
+        "upstream_status": 200,
+        "response_bytes": 4202,
+        "response_dropped": false,
+        "at": 262718.234
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.25
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.25
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.25
+      },
+      {
+        "method": "GET",
+        "path": "/services/1545",
+        "upstream_status": 200,
+        "response_bytes": 2591,
+        "response_dropped": false,
+        "at": 262718.343
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.343
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.359
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.359
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/new",
+        "upstream_status": 200,
+        "response_bytes": 4374,
+        "response_dropped": false,
+        "at": 262718.437
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.468
+      },
+      {
+        "method": "POST",
+        "path": "/bookings/new",
+        "upstream_status": 200,
+        "response_bytes": 73,
+        "response_dropped": false,
+        "at": 262718.562
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/350",
+        "upstream_status": 200,
+        "response_bytes": 2924,
+        "response_dropped": false,
+        "at": 262718.578
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.593
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.593
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262718.593
+      },
+      {
+        "method": "POST",
+        "path": "/auth/logout",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262719.187
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5226,
+        "response_dropped": false,
+        "at": 262719.218
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.234
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.234
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.234
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2702,
+        "response_dropped": false,
+        "at": 262719.265
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.281
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.281
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.281
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 199,
+        "response_dropped": false,
+        "at": 262719.515
+      },
+      {
+        "method": "GET",
+        "path": "/admin",
+        "upstream_status": 200,
+        "response_bytes": 3322,
+        "response_dropped": false,
+        "at": 262719.531
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.562
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.578
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.578
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 4240,
+        "response_dropped": false,
+        "at": 262719.625
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.64
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.64
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.656
+      },
+      {
+        "method": "POST",
+        "path": "/admin/bookings/350/status",
+        "upstream_status": 302,
+        "response_bytes": 217,
+        "response_dropped": false,
+        "at": 262719.796
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 3984,
+        "response_dropped": false,
+        "at": 262719.812
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.843
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.843
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 4244,
+        "response_dropped": false,
+        "at": 262719.89
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.906
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.921
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262719.921
+      },
+      {
+        "method": "POST",
+        "path": "/admin/bookings/350/status",
+        "upstream_status": 302,
+        "response_bytes": 217,
+        "response_dropped": false,
+        "at": 262720.031
+      },
+      {
+        "method": "GET",
+        "path": "/admin/bookings",
+        "upstream_status": 200,
+        "response_bytes": 3596,
+        "response_dropped": false,
+        "at": 262720.046
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.078
+      },
+      {
+        "method": "POST",
+        "path": "/auth/logout",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262720.234
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5226,
+        "response_dropped": false,
+        "at": 262720.25
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.265
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.265
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.265
+      },
+      {
+        "method": "GET",
+        "path": "/auth/login",
+        "upstream_status": 200,
+        "response_bytes": 2702,
+        "response_dropped": false,
+        "at": 262720.796
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.812
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262720.812
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 200,
+        "response_bytes": 232111,
+        "response_dropped": false,
+        "at": 262720.812
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "upstream_status": 302,
+        "response_bytes": 189,
+        "response_dropped": false,
+        "at": 262721.031
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "upstream_status": 200,
+        "response_bytes": 5495,
+        "response_dropped": false,
+        "at": 262721.062
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.078
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.078
+      },
+      {
+        "method": "GET",
+        "path": "/bookings/350",
+        "upstream_status": 200,
+        "response_bytes": 2525,
+        "response_dropped": false,
+        "at": 262721.125
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.14
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.14
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.14
+      },
+      {
+        "method": "GET",
+        "path": "/reviews",
+        "upstream_status": 200,
+        "response_bytes": 2182,
+        "response_dropped": false,
+        "at": 262721.218
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.218
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.234
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.234
+      },
+      {
+        "method": "GET",
+        "path": "/reviews/88",
+        "upstream_status": 200,
+        "response_bytes": 2909,
+        "response_dropped": false,
+        "at": 262721.296
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.312
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.312
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.312
+      },
+      {
+        "method": "POST",
+        "path": "/reviews/88",
+        "upstream_status": 302,
+        "response_bytes": 203,
+        "response_dropped": false,
+        "at": 262721.421
+      },
+      {
+        "method": "GET",
+        "path": "/reviews",
+        "upstream_status": 200,
+        "response_bytes": 2516,
+        "response_dropped": false,
+        "at": 262721.437
+      },
+      {
+        "method": "GET",
+        "path": "/static/css/site.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/js/site.js",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.453
+      },
+      {
+        "method": "GET",
+        "path": "/static/vendor/bootstrap.min.css",
+        "upstream_status": 304,
+        "response_bytes": 0,
+        "response_dropped": false,
+        "at": 262721.453
+      }
+    ],
+    "xss_browser_execution": "not executed"
+  }
+]

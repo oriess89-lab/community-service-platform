@@ -1,0 +1,11 @@
+﻿course,lab,report_material,status,key_assets
+construction,1,reports/construction/lab01.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+construction,2,reports/construction/lab02.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+construction,3,reports/construction/lab03.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+construction,4,reports/construction/lab04.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+construction,5,reports/construction/lab05.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+testing,1,reports/testing/lab01.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+testing,2,reports/testing/lab02.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+testing,3,reports/testing/lab03.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+testing,4,reports/testing/lab04.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md
+testing,5,reports/testing/lab05-management.md,实际素材完成，待统一生成Word,docs/diagrams及对应报告引用的既有真实截图/原始日志；C5/T4/T5见stage05-acceptance.md

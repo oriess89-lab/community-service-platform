@@ -1,0 +1,8 @@
+﻿scenario,users,spawned_users,run_time_setting,duration_seconds,requests,average_ms,p90_ms,requests_per_second,failures,error_rate,final_bookings,over_capacity_slots,duplicate_active_groups,meets_requirements
+query,50,50,30,33.33,2700,195.0,250.0,99.36,0,0.0,0,0,0,True
+query,100,100,30,31.58,5512,404.0,550.0,190.42,0,0.0,0,0,0,True
+query,200,200,30,32.36,5465,983.0,1100.0,183.26,0,0.0,0,0,0,True
+booking,50,50,30,31.51,2383,607.0,710.0,81.61,0,0.0,2383,0,0,True
+booking,100,100,30,32.14,2453,1176.0,1300.0,82.13,0,0.0,2453,0,0,True
+booking,200,200,30,33.41,2573,2200.0,2500.0,83.46,0,0.0,2573,0,0,True
+mixed,100,100,30,31.78,4069,660.0,970.0,139.85,0,0.0,1067,0,0,True

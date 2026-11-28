@@ -19,9 +19,9 @@ TC-BB-NET-01,BR-16,网络异常,明确testing/community_test及合成前置数�
 TC-BB-NET-02,BR-16,响应丢失,明确testing/community_test及合成前置数据,写入成功但客户端未收到响应,按原56条详细设计实际浏览器执行并核对HTTP/DB,返回同一结果且不二次占位,通过：真实浏览器,evidence/testing/lab01/execution.csv,1,对应原用例全部通过；网络两项包含在预约10项中，索引条目不可相加
 TC-WB-01,T2-2,白盒分析,等待实际核心代码,真实控制流,计算复杂度并设计四类覆盖,路径数和覆盖映射可复核,正式完成：实际代码复核、五路径追踪及分范围覆盖,docs/lab03-whitebox-formal.md;evidence/construction/lab03/summary.json,0,4判定/V5；函数9/9语句8/8分支；领域153/153、66/66；全app690/709、163/176
 TC-INT-01,T3-3,集成点,实际六模块、CSRF、登录、独立测试库,登录状态/服务数据/后台记录/评价邀请,正常及五类异常接口验证,四个集成点一致且CSRF与权限有效,通过：四个Web集成点,evidence/testing/lab03/web-integration.csv,23,23条Web参数化自动用例，22个请求验收观察点，均通过；与208项及浏览器存在重叠
-TC-SYS-CONC-01,BR-17,并发一致性,独立perf或test库,临界容量和同用户并发及异常事务,并发提交后数据库核对,不超额不重复容量一致回滚无残留,C3/C4前置验证通过；正式系统测试阶段仍待执行,docs/lab04-test-summary.md,0,已有真实业务不变量/闲置/并发证据，不冒充正式系统性能、安全及兼容性测试
-TC-SYS-CAP-01,BR-07,完成不释放容量,业务尚未实现,完成/取消/拒绝,转换状态并核对名额,仅取消拒绝按规则释放,C3/C4前置验证通过；正式系统测试阶段仍待执行,docs/lab04-test-summary.md,0,已有真实业务不变量/闲置/并发证据，不冒充正式系统性能、安全及兼容性测试
-TC-SYS-IDLE-01,BR-13,真正闲置超时,业务尚未实现,测试短时钟及仍有效Cookie,对比活跃续期与闲置过期,服务端拒绝超时会话,C3/C4前置验证通过；正式系统测试阶段仍待执行,docs/lab04-test-summary.md,0,已有真实业务不变量/闲置/并发证据，不冒充正式系统性能、安全及兼容性测试
-TC-SYS-PERF-01,NFR-PERF-01,性能,Waitress及隔离数据,50/100/200并发,查询预约混合负载保留原始数据,各档平均≤3秒且错误率≤1%并如实分类,未执行,,0,
-TC-SYS-COMPAT-01,NFR-COMPAT-01,兼容性,完整业务后执行,三浏览器乘三分辨率,完整9组合页面与功能验证,无影响操作的布局或功能问题,未执行,,0,
-TC-SYS-SEC-01,NFR-SEC-01,安全,本地授权系统,SQL注入/XSS/CSRF/权限/越权/闲置,执行允许拒绝对照及数据库断言,攻击被阻止合法业务不受影响,未执行,,0,
+TC-SYS-CONC-01,BR-17,并发一致性,最终重构版本，测试/性能专用库,临界容量和同用户并发及异常事务,并发提交后数据库核对,不超额不重复容量一致回滚无残留,通过：正式系统验证,reports/testing/lab04.md;evidence/construction/lab05/summary.json,0,正式九组合、同版本安全及真实七档性能证据，具体范围详报告
+TC-SYS-CAP-01,BR-07,完成不释放容量,最终重构版本，测试/性能专用库,完成/取消/拒绝,转换状态并核对名额,仅取消拒绝按规则释放,通过：正式系统验证,reports/testing/lab04.md;evidence/construction/lab05/summary.json,0,正式九组合、同版本安全及真实七档性能证据，具体范围详报告
+TC-SYS-IDLE-01,BR-13,真正闲置超时,最终重构版本，测试/性能专用库,测试短时钟及仍有效Cookie,对比活跃续期与闲置过期,服务端拒绝超时会话,通过：正式系统验证,reports/testing/lab04.md;evidence/construction/lab05/summary.json,0,正式九组合、同版本安全及真实七档性能证据，具体范围详报告
+TC-SYS-PERF-01,NFR-PERF-01,性能,最终重构版本，测试/性能专用库,50/100/200并发,查询预约混合负载保留原始数据,各档平均≤3秒且错误率≤1%并如实分类,通过：正式系统验证,reports/testing/lab04.md;evidence/construction/lab05/summary.json,0,正式九组合、同版本安全及真实七档性能证据，具体范围详报告
+TC-SYS-COMPAT-01,NFR-COMPAT-01,兼容性,最终重构版本，测试/性能专用库,三浏览器乘三分辨率,完整9组合页面与功能验证,无影响操作的布局或功能问题,通过：正式系统验证,reports/testing/lab04.md;evidence/construction/lab05/summary.json,0,正式九组合、同版本安全及真实七档性能证据，具体范围详报告
+TC-SYS-SEC-01,NFR-SEC-01,安全,最终重构版本，测试/性能专用库,SQL注入/XSS/CSRF/权限/越权/闲置,执行允许拒绝对照及数据库断言,攻击被阻止合法业务不受影响,通过：正式系统验证,reports/testing/lab04.md;evidence/construction/lab05/summary.json,0,正式九组合、同版本安全及真实七档性能证据，具体范围详报告
