@@ -1,0 +1,182 @@
+[
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/admin",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots?sort=asc",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots?sort=desc",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots?sort=desc&service=12&status=active",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots?sort=starts_at;DROP",
+    "status": 400,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": false,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/auth/login",
+    "status": 200,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": false,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 302,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": "/",
+    "server_session_present": true,
+    "csrf_supplied": true,
+    "csrf_token_recorded": false
+  },
+  {
+    "method": "GET",
+    "path": "/admin/slots?sort=desc",
+    "status": 403,
+    "database_after_response": {
+      "user_count": 5,
+      "bookings": [],
+      "invitations": [],
+      "reviews": []
+    },
+    "location": null,
+    "server_session_present": true,
+    "csrf_supplied": null,
+    "csrf_token_recorded": false
+  }
+]

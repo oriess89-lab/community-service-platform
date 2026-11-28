@@ -1,0 +1,61 @@
+diff --git a/app/services/admin.py b/app/services/admin.py
+index 35bd717..7437519 100644
+--- a/app/services/admin.py
++++ b/app/services/admin.py
+@@ -1,10 +1,9 @@
+ """管理操作的事务边界；预约状态始终交给BookingService。"""
+-from datetime import datetime, timezone
+-
+-from sqlalchemy import func, select
++from sqlalchemy import select
+ from sqlalchemy.exc import IntegrityError
+ 
+-from app.domain.booking import RuleViolation, count_occupied
++from app.domain.booking import RuleViolation
++from app.domain.slot_edit import SlotUpdate, utc_naive
+ from app.models import Announcement, BookingRecord, BookingSlot, ServiceCategory, ServiceItem, User
+ from app.services.booking import lock_users, record_snapshot, require_user
+ 
+@@ -20,12 +19,6 @@ def require_admin(session, actor_id):
+     return actor
+ 
+ 
+-def utc_naive(value):
+-    if not isinstance(value, datetime) or value.tzinfo is None:
+-        raise RuleViolation("INVALID_TIME")
+-    return value.astimezone(timezone.utc).replace(tzinfo=None)
+-
+-
+ class AdminService:
+     def __init__(self, sessions):
+         self.sessions = sessions
+@@ -78,11 +71,7 @@ class AdminService:
+             return service.id
+ 
+     def save_slot(self, actor_id, service_id, starts_at, ends_at, capacity, active, slot_id=None):
+-        if type(capacity) is not int or capacity < 0 or type(active) is not bool:
+-            raise RuleViolation("INVALID_CAPACITY")
+-        start, end = utc_naive(starts_at), utc_naive(ends_at)
+-        if start >= end:
+-            raise RuleViolation("INVALID_TIME_RANGE")
++        update = SlotUpdate.from_input(service_id, starts_at, ends_at, capacity, active)
+         try:
+             with self.sessions.begin() as session:
+                 require_admin(session, actor_id)
+@@ -97,13 +86,9 @@ class AdminService:
+                 if slot_id and slot.service_id != old_service_id:
+                     raise RuleViolation("CONCURRENT_UPDATE")
+                 records = session.scalars(select(BookingRecord).where(BookingRecord.slot_id == slot_id)).all() if slot_id else []
+-                if records and (slot.service_id != service_id or slot.starts_at != start or slot.ends_at != end):
+-                    raise RuleViolation("SLOT_HAS_HISTORY")
+-                consumed = count_occupied(tuple(record_snapshot(row) for row in records), slot_id) if slot_id else 0
+-                if capacity < consumed:
+-                    raise RuleViolation("CAPACITY_BELOW_OCCUPIED")
+-                slot.service_id, slot.starts_at, slot.ends_at = service_id, start, end
+-                slot.capacity, slot.active = capacity, active
++                update.validate_existing(slot_id, slot.service_id, slot.starts_at, slot.ends_at, tuple(record_snapshot(row) for row in records))
++                slot.service_id, slot.starts_at, slot.ends_at = update.service_id, update.starts_at, update.ends_at
++                slot.capacity, slot.active = update.capacity, update.active
+                 session.add(slot)
+                 session.flush()
+                 return slot.id
